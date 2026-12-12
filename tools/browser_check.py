@@ -2,15 +2,16 @@
 import argparse
 from contextlib import contextmanager
 from functools import partial
-from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from http.server import ThreadingHTTPServer
 from pathlib import Path
 from threading import Thread
 import json
 
 from playwright.sync_api import sync_playwright
+from RangeHTTPServer import RangeRequestHandler
 
 
-class QuietHandler(SimpleHTTPRequestHandler):
+class QuietHandler(RangeRequestHandler):
     def log_message(self, *args):
         pass
 
@@ -103,11 +104,17 @@ def run(args):
                         if not response.ok:
                             failures.append([width, rel, "media HTTP", target, response.status])
                         media_checks += 1
+                    source = page.locator("video source").get_attribute("src")
+                    probe = page.request.get(f"{base}/case-studies/{source}", headers={"Range": "bytes=0-1"})
+                    if probe.status != 206 or len(probe.body()) != 2:
+                        failures.append([width, rel, "video byte range", probe.status])
+                    probe.dispose()
                     video_metadata = page.locator("video").evaluate("""async video => {
-                        const supported = video.canPlayType('video/mp4; codecs="avc1.42E01E"');
+                        const supported = video.canPlayType('video/mp4; codecs="avc1.4D0420"');
                         if (!supported) return {supported: false};
                         return await new Promise(resolve => {
-                            const timer = setTimeout(() => finish({error: "metadata timeout"}), 12000);
+                            const timer = setTimeout(() => finish({error: "metadata timeout",
+                                readyState: video.readyState, networkState: video.networkState}), 15000);
                             function finish(data) { clearTimeout(timer); resolve({supported: true, ...data}); }
                             video.addEventListener("error", () => finish({error: "media error"}), {once: true});
                             video.addEventListener("loadedmetadata", () => finish({

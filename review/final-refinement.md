@@ -38,6 +38,8 @@ Review baseline `5f46432fb781a38f11786aada304f5e4858e286e` Â· 12 December 2026 Â
 
 Lighthouse 12.8.2 ran against a loopback HTTP server in headless Chrome. For reproduction, serve the repository root, run `npx lighthouse@12.8.2 http://127.0.0.1:8000/ --only-categories=performance,accessibility,best-practices,seo --output=json --chrome-flags="--headless --disable-gpu --no-first-run"`, and repeat with `--preset=desktop`. Scores describe one simulated cold navigation per form factor. Actual hosting, network conditions and physical devices can yield different results.
 
+Hosted Chromium and Firefox passed on the first PR run. The initial Linux WebKit job timed out reading the MP4 metadata. The recording stores its metadata near the end of the file. The test server now advertises and serves byte ranges, and the suite explicitly verifies a two-byte HTTP 206 response before requesting native video metadata. The hosted run for the latest revision is linked from the PR checks tab.
+
 ## Remaining evidence and publication limits
 
 - Editable CV sources and issuer-verifiable credential records were unavailable in the reviewed materials. The matrix proposes text for owner review, and the original download files are preserved.
