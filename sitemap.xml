@@ -1,8 +1,2 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://roaa-838.github.io/</loc></url>
-  <url><loc>https://roaa-838.github.io/case-studies/sumoflow.html</loc></url>
-  <url><loc>https://roaa-838.github.io/case-studies/trustrag.html</loc></url>
-  <url><loc>https://roaa-838.github.io/case-studies/multimodal.html</loc></url>
-  <url><loc>https://roaa-838.github.io/case-studies/astats.html</loc></url>
-</urlset>
+<?xml version='1.0' encoding='utf-8'?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://roaa-838.github.io/</loc></url><url><loc>https://roaa-838.github.io/case-studies/astats.html</loc></url><url><loc>https://roaa-838.github.io/case-studies/bp-adam.html</loc></url><url><loc>https://roaa-838.github.io/case-studies/deepfake.html</loc></url><url><loc>https://roaa-838.github.io/case-studies/glucose-bmi.html</loc></url><url><loc>https://roaa-838.github.io/case-studies/interior-point.html</loc></url><url><loc>https://roaa-838.github.io/case-studies/loan-default.html</loc></url><url><loc>https://roaa-838.github.io/case-studies/multimodal.html</loc></url><url><loc>https://roaa-838.github.io/case-studies/sumoflow.html</loc></url><url><loc>https://roaa-838.github.io/case-studies/trustrag.html</loc></url><url><loc>https://roaa-838.github.io/case-studies/urban-twin.html</loc></url></urlset>

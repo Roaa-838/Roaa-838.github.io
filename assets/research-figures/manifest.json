@@ -1,0 +1,111 @@
+{
+  "deepfake": {
+    "source": "Deepfake_Optimization_and_Explainability.pdf",
+    "figures": [
+      {
+        "file": "deepfake-p4-page.png",
+        "page": 4,
+        "label": "Original report page with figure/table caption",
+        "kind": "page"
+      },
+      {
+        "file": "deepfake-p5-page.png",
+        "page": 5,
+        "label": "Original report page with figure/table caption",
+        "kind": "page"
+      }
+    ]
+  },
+  "interior-point": {
+    "source": "Primal_Dual_Interior_Point_Algorithms.pdf",
+    "figures": [
+      {
+        "file": "interior-point-p3-page.png",
+        "page": 3,
+        "label": "Original report page with figure/table caption",
+        "kind": "page"
+      },
+      {
+        "file": "interior-point-p4-page.png",
+        "page": 4,
+        "label": "Original report page with figure/table caption",
+        "kind": "page"
+      }
+    ]
+  },
+  "bp-adam": {
+    "source": "BP_Adam.pdf",
+    "figures": [
+      {
+        "file": "bp-adam-p3-image-8.png",
+        "page": 3,
+        "label": "Original embedded report visual",
+        "kind": "image",
+        "xref": 8
+      },
+      {
+        "file": "bp-adam-p3-image-9.png",
+        "page": 3,
+        "label": "Original embedded report visual",
+        "kind": "image",
+        "xref": 9
+      },
+      {
+        "file": "bp-adam-p3-image-10.png",
+        "page": 3,
+        "label": "Original embedded report visual",
+        "kind": "image",
+        "xref": 10
+      }
+    ]
+  },
+  "loan-default": {
+    "source": "Loan_Default_Prediction_Explainability.pdf",
+    "figures": [
+      {
+        "file": "loan-default-p4-image-8.png",
+        "page": 4,
+        "label": "SHAP summary: debt-settlement flag dominates the original model explanation",
+        "kind": "image",
+        "xref": 8
+      },
+      {
+        "file": "loan-default-p4-image-11.png",
+        "page": 4,
+        "label": "Global surrogate tree: debt-settlement flag is the root split",
+        "kind": "image",
+        "xref": 11
+      },
+      {
+        "file": "loan-default-p4-image-9.png",
+        "page": 4,
+        "label": "Original embedded report visual",
+        "kind": "image",
+        "xref": 9
+      }
+    ]
+  },
+  "glucose-bmi": {
+    "source": "Glucose_BMI_Diabetes_Statistical_Inference.pdf",
+    "figures": [
+      {
+        "file": "glucose-bmi-p2-page.png",
+        "page": 2,
+        "label": "Original report page with figure/table caption",
+        "kind": "page"
+      },
+      {
+        "file": "glucose-bmi-p3-page.png",
+        "page": 3,
+        "label": "Original report page with figure/table caption",
+        "kind": "page"
+      },
+      {
+        "file": "glucose-bmi-p4-page.png",
+        "page": 4,
+        "label": "Original report page with figure/table caption",
+        "kind": "page"
+      }
+    ]
+  }
+}
