@@ -68,6 +68,24 @@ def check_site(external=False):
                             failures.append(f"{path.name}: PDF locator {href}")
 
     manifest = json.loads((ROOT / "review/evidence-manifest.json").read_text(encoding="utf8"))
+    for media in manifest["featured_media"]:
+        for key in ("original", "display"):
+            source = media[key]
+            if source.startswith("https://"):
+                urls.add(source)
+            elif not (ROOT / source).is_file():
+                failures.append(f"Missing featured media: {source}")
+    homepage = documents[ROOT / "index.html"]
+    social = homepage.find("meta", property="og:image")["content"]
+    for tag in homepage.select("img[srcset]"):
+        for candidate in tag["srcset"].split(","):
+            image_path, width = candidate.strip().split()
+            with Image.open(ROOT / image_path) as img:
+                if width != f"{img.width}w":
+                    failures.append(f"Unexpected srcset width: {image_path}")
+    with Image.open(ROOT / urlsplit(social).path.lstrip("/")) as card:
+        if card.size != (1200, 630):
+            failures.append("Unexpected social preview dimensions")
     for snapshot in manifest["table_index"]:
         table = documents[ROOT / snapshot["page"]].select("table")[snapshot["table"] - 1]
         actual = [[cell.get_text(" ", strip=True) for cell in row.select("th, td")]
@@ -142,9 +160,9 @@ def check_site(external=False):
     if external:
         with ThreadPoolExecutor(max_workers=6) as pool:
             external_results = dict(pool.map(request, sorted(urls)))
-        failures.extend(f"{url}: {status}" for url, status in external_results.items() if status != 200)
+    unconfirmed = {url: status for url, status in external_results.items() if status != 200}
     return {"html_files": len(pages), "internal_references": refs, "pdfs": len(manifest["pdf_inventory"]),
-            "evidence_records": len(manifest["claims"]), "failures": failures, "external": external_results}
+            "evidence_records": len(manifest["claims"]), "failures": failures, "external_unconfirmed": unconfirmed, "external": external_results}
 
 
 if __name__ == "__main__":
@@ -157,4 +175,4 @@ if __name__ == "__main__":
     if args.output:
         args.output.write_text(out + "\n", encoding="utf8")
     print(out)
-    raise SystemExit(bool(result["failures"]))
+    raise SystemExit(bool(result["failures"] or result["external_unconfirmed"]))

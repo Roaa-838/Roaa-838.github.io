@@ -1127,5 +1127,37 @@
   "figure_manifests": [
     "assets/research-figures/manifest.json",
     "assets/research-figures/curated/manifest.json"
+  ],
+  "featured_media": [
+    {
+      "project": "sumoflow",
+      "display": "assets/sumoflow-demo-preview.webp",
+      "original": "assets/sumoflow-demo.mp4",
+      "locator": "00:30 comparison dashboard, lateral borders trimmed"
+    },
+    {
+      "project": "urban-twin",
+      "display": "assets/urban-time-loss-preview.webp",
+      "original": "assets/urban-twin/controlled_simulation_time_loss.png",
+      "locator": "Full controlled-simulation plot, resized"
+    },
+    {
+      "project": "multimodal",
+      "display": "assets/multimodal-index-detail.webp",
+      "original": "assets/multimodal-rag-architecture.png",
+      "locator": "Architecture detail, vertical interval 48–62% of original"
+    },
+    {
+      "project": "deepfake",
+      "display": "assets/research-figures/curated/deepfake-gradcam-qualitative.webp",
+      "original": "assets/Deepfake_Optimization_and_Explainability.pdf",
+      "locator": "PDF page 5, Figure 2"
+    },
+    {
+      "project": "trustrag",
+      "display": "index.html",
+      "original": "https://github.com/Roaa-838/TrustRAG-Bench#offline-end-to-end-smoke-test-no-api-key-or-gpu",
+      "locator": "Conceptual HTML diagram of the offline demo"
+    }
   ]
 }

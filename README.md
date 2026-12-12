@@ -18,9 +18,10 @@ Install the development dependencies with `python -m pip install -r requirements
 python tools/sync_evidence.py --check
 python tools/validate.py
 python tools/validate.py --external --output review/links.json
-python -m playwright install chromium firefox
+python -m playwright install chromium firefox webkit
 python tools/browser_check.py --engine chromium --axe /path/to/axe.min.js --output review/chrome.json
 python tools/browser_check.py --engine firefox --output review/firefox.json
+python tools/browser_check.py --engine webkit --output review/webkit-final.json
 ```
 
 Use the [axe-core 4.10.3 distribution](https://cdn.jsdelivr.net/npm/axe-core@4.10.3/axe.min.js) for the recorded accessibility configuration. A system Chrome executable can be passed through `--executable`. The tests serve the checkout on loopback, traverse the pages at four widths, activate skip links and disclosures, check reduced motion and inspect document overflow. The external check returns a nonzero exit for unreachable or unconfirmed links and records the URL and response.
@@ -28,3 +29,7 @@ Use the [axe-core 4.10.3 distribution](https://cdn.jsdelivr.net/npm/axe-core@4.1
 ## Review materials
 
 The [implementation report](review/implementation-report.md) includes screenshots, findings, validation results and proposed follow-up experiments. The [source inventory](review/source-inventory.json) covers the starting repository and the physical pages in its PDFs.
+
+The [PR workflow](.github/workflows/portfolio-review.yml) checks static HTML, internal links and evidence before running a three-engine browser matrix. External URLs run separately as an advisory job. The browser logs record image decoding, the first viewport at 390px and native video metadata where the engine supports H.264.
+
+The [final refinement report](review/final-refinement.md) includes the local Lighthouse measurements, screenshot comparisons and [proposed CV corrections](review/cv-discrepancies.md).

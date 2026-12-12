@@ -1,0 +1,85 @@
+name: Portfolio review checks
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  static:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - run: python tools/sync_evidence.py --check
+      - run: python tools/validate.py
+
+  pages-preview:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/jekyll-build-pages@v1
+        with:
+          source: ./
+          destination: ./_site
+      - name: Check the publication file set
+        run: |
+          for path in index.html engineering.html research.html case-studies/sumoflow.html assets/roaa-portfolio-social.jpg; do
+            test -s "_site/$path" || exit 1
+          done
+          for path in review tools requirements.txt README.md DEPLOYMENT.md; do
+            test ! -e "_site/$path" || exit 1
+          done
+
+  browser:
+    needs: static
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        engine: [chromium, firefox, webkit]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - run: python -m playwright install --with-deps ${{ matrix.engine }}
+      - name: Get checksum-pinned axe-core
+        if: matrix.engine == 'chromium'
+        run: |
+          curl --fail --retry 3 --silent --show-error https://cdn.jsdelivr.net/npm/axe-core@4.10.3/axe.min.js -o "$RUNNER_TEMP/axe.min.js"
+          echo "880970c081707360e64f34cea25ff91892f5bc95675b0776925b9709dd8a68bb  $RUNNER_TEMP/axe.min.js" | sha256sum -c -
+      - name: Check navigation, images, viewport and native controls
+        run: |
+          flags=()
+          if [[ "${{ matrix.engine }}" == chromium ]]; then flags+=(--axe "$RUNNER_TEMP/axe.min.js"); fi
+          python tools/browser_check.py --engine ${{ matrix.engine }} "${flags[@]}" --output "$RUNNER_TEMP/browser.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: browser-${{ matrix.engine }}
+          path: ${{ runner.temp }}/browser.json
+  external-links:
+    runs-on: ubuntu-24.04
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - run: python tools/validate.py --external --output "$RUNNER_TEMP/external.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: external-link-status
+          path: ${{ runner.temp }}/external.json
