@@ -1,26 +1,27 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>BP-Adam: biologically motivated learning | Roaa Raafat</title>
-<meta name="description" content="A 24-run CIFAR-10 experiment found architecture-dependent optimizer effects. Fixed random feedback supported above-chance generalization; no universal superiority is claimed.">
-<link rel="canonical" href="https://roaa-838.github.io/case-studies/bp-adam.html">
-<meta property="og:type" content="article">
-<meta property="og:title" content="BP-Adam: biologically motivated learning | Roaa Raafat">
-<meta property="og:description" content="A 24-run CIFAR-10 experiment found architecture-dependent optimizer effects. Fixed random feedback supported above-chance generalization; no universal superiority is claimed.">
-<meta property="og:url" content="https://roaa-838.github.io/case-studies/bp-adam.html">
-<meta property="og:image" content="https://roaa-838.github.io/assets/profile.png">
-<meta name="twitter:card" content="summary">
-<link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../styles.css">
+<meta content="A 24-run CIFAR-10 experiment found architecture-dependent optimizer effects. Fixed random feedback supported above-chance generalization; no universal superiority is claimed." name="description"/>
+<link href="https://roaa-838.github.io/case-studies/bp-adam.html" rel="canonical"/>
+<meta content="article" property="og:type"/>
+<meta content="BP-Adam: biologically motivated learning | Roaa Raafat" property="og:title"/>
+<meta content="A 24-run CIFAR-10 experiment found architecture-dependent optimizer effects. Fixed random feedback supported above-chance generalization; no universal superiority is claimed." property="og:description"/>
+<meta content="https://roaa-838.github.io/case-studies/bp-adam.html" property="og:url"/>
+<meta content="https://roaa-838.github.io/assets/research-figures/bp-adam-p3-image-8.png" property="og:image"/>
+<meta content="summary" name="twitter:card"/>
+<link href="../favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="../styles.css" rel="stylesheet"/>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
 <header class="site-header">
-<nav class="wrap nav" aria-label="Main navigation">
+<nav aria-label="Main navigation" class="wrap nav">
 <a class="brand" href="../index.html">
-<span class="monogram" aria-hidden="true">RR</span>
+<span aria-hidden="true" class="monogram">RR</span>
 <span>Roaa Raafat</span>
 </a>
 <div class="navlinks">
@@ -32,7 +33,7 @@
 </div>
 </nav>
 </header>
-<main id="main" class="wrap case-main">
+<main class="wrap case-main" id="main">
 <p class="breadcrumb">
 <a href="../index.html#research">← Research reports</a>
 </p>
@@ -59,20 +60,13 @@
 </div>
 </div>
 <p>A 24-run CIFAR-10 experiment found architecture-dependent optimizer effects. Fixed random feedback supported above-chance generalization; no universal superiority is claimed.</p>
-</section>
+<p class="callout"><strong>Architecture matters:</strong> The original figures show that exact backpropagation with Adam is strongest in the CNN comparison, while exact backpropagation with SGD leads the MLP comparison. Feedback alignment with adaptive moments remains below the strongest exact-gradient configuration. The 24 runs compare two architectures, two gradient mechanisms, two optimizers and three seeds; no universal optimizer advantage is established.</p></section>
 <section class="section">
 <h2>My individual contribution</h2>
 <p class="contribution">Formulated an error-modulated local learning rule, integrated adaptive moment estimation, designed layer-wise training and conducted experiments and analysis.</p>
 <p class="scope">The study and results are collaborative. This section identifies my reported contribution without claiming sole authorship.</p>
 </section>
-<section class="section">
-<h2>Original report evidence</h2>
-<p>Selected visuals are extracted from the linked report when available. For the full experimental context, captions, authorship and methodology, use the PDF.</p>
-<div class="evidence-gallery"><figure class="figure"><a href="../assets/research-figures/bp-adam-p3-image-8.png"><img src="../assets/research-figures/bp-adam-p3-image-8.png" alt="Original embedded report visual, page 3" loading="lazy" decoding="async"></a><figcaption>Original embedded report visual · <a href="../assets/BP_Adam.pdf#page=3">Source PDF, p. 3</a> · <a href="../assets/research-figures/bp-adam-p3-image-8.png">Full size</a></figcaption></figure><figure class="figure"><a href="../assets/research-figures/bp-adam-p3-image-9.png"><img src="../assets/research-figures/bp-adam-p3-image-9.png" alt="Original embedded report visual, page 3" loading="lazy" decoding="async"></a><figcaption>Original embedded report visual · <a href="../assets/BP_Adam.pdf#page=3">Source PDF, p. 3</a> · <a href="../assets/research-figures/bp-adam-p3-image-9.png">Full size</a></figcaption></figure><figure class="figure"><a href="../assets/research-figures/bp-adam-p3-image-10.png"><img src="../assets/research-figures/bp-adam-p3-image-10.png" alt="Original embedded report visual, page 3" loading="lazy" decoding="async"></a><figcaption>Original embedded report visual · <a href="../assets/BP_Adam.pdf#page=3">Source PDF, p. 3</a> · <a href="../assets/research-figures/bp-adam-p3-image-10.png">Full size</a></figcaption></figure></div>
-<p>
-<a class="text-link" href="../assets/BP_Adam.pdf">Read the complete source report (PDF)</a>
-</p>
-</section>
+<section class="section"><h2>Original report figures</h2><p>Selected original figures, cropped only to remove surrounding prose or whitespace. The source PDF provides full context.</p><div class="evidence-gallery curated-gallery"><figure class="figure curated-figure wide-figure"><a href="../assets/research-figures/bp-adam-p3-image-8.png"><img alt="Validation accuracy over 20 epochs: MLP versus CNN under four learning configurations." decoding="async" height="432" loading="lazy" src="../assets/research-figures/bp-adam-p3-image-8.png" width="1101"/></a><figcaption>Validation accuracy over 20 epochs: MLP versus CNN under four learning configurations. <a href="../assets/BP_Adam.pdf#page=3">Original PDF, p. 3</a> · <a href="../assets/research-figures/bp-adam-p3-image-8.png">Full size</a></figcaption></figure><figure class="figure curated-figure wide-figure"><a href="../assets/research-figures/bp-adam-p3-image-9.png"><img alt="Held-out test accuracy by architecture and learning configuration; error bars shown in original figure." decoding="async" height="286" loading="lazy" src="../assets/research-figures/bp-adam-p3-image-9.png" width="725"/></a><figcaption>Held-out test accuracy by architecture and learning configuration; error bars shown in original figure. <a href="../assets/BP_Adam.pdf#page=3">Original PDF, p. 3</a> · <a href="../assets/research-figures/bp-adam-p3-image-9.png">Full size</a></figcaption></figure><figure class="figure curated-figure wide-figure"><a href="../assets/research-figures/bp-adam-p3-image-10.png"><img alt="Train–test accuracy gaps by architecture and learning configuration." decoding="async" height="286" loading="lazy" src="../assets/research-figures/bp-adam-p3-image-10.png" width="725"/></a><figcaption>Train–test accuracy gaps by architecture and learning configuration. <a href="../assets/BP_Adam.pdf#page=3">Original PDF, p. 3</a> · <a href="../assets/research-figures/bp-adam-p3-image-10.png">Full size</a></figcaption></figure></div></section>
 <section class="section">
 <h2>Methods &amp; tools</h2>
 <p>Factorial comparison of optimizer, gradient mechanism, architecture and seed; Adam moment estimates with local pseudo-gradients and fixed random feedback alignment.</p>

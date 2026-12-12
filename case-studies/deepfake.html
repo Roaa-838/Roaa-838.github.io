@@ -1,26 +1,27 @@
-<!doctype html>
+<!DOCTYPE html>
+
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Deepfake detection &amp; explanation faithfulness | Roaa Raafat</title>
-<meta name="description" content="Mean held-out accuracy increased from 86.77% to 88.13% with simulated annealing on a balanced, deduplicated 7,000-image CIFAKE subset. Cross-generator transfer remained weak; ACO feature selection did not outperform matched-size controls.">
-<link rel="canonical" href="https://roaa-838.github.io/case-studies/deepfake.html">
-<meta property="og:type" content="article">
-<meta property="og:title" content="Deepfake detection &amp; explanation faithfulness | Roaa Raafat">
-<meta property="og:description" content="Mean held-out accuracy increased from 86.77% to 88.13% with simulated annealing on a balanced, deduplicated 7,000-image CIFAKE subset. Cross-generator transfer remained weak; ACO feature selection did not outperform matched-size controls.">
-<meta property="og:url" content="https://roaa-838.github.io/case-studies/deepfake.html">
-<meta property="og:image" content="https://roaa-838.github.io/assets/profile.png">
-<meta name="twitter:card" content="summary">
-<link rel="icon" href="../favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../styles.css">
+<meta content="Mean held-out accuracy increased from 86.77% to 88.13% with simulated annealing on a balanced, deduplicated 7,000-image CIFAKE subset. Cross-generator transfer remained weak; ACO feature selection did not outperform matched-size controls." name="description"/>
+<link href="https://roaa-838.github.io/case-studies/deepfake.html" rel="canonical"/>
+<meta content="article" property="og:type"/>
+<meta content="Deepfake detection &amp; explanation faithfulness | Roaa Raafat" property="og:title"/>
+<meta content="Mean held-out accuracy increased from 86.77% to 88.13% with simulated annealing on a balanced, deduplicated 7,000-image CIFAKE subset. Cross-generator transfer remained weak; ACO feature selection did not outperform matched-size controls." property="og:description"/>
+<meta content="https://roaa-838.github.io/case-studies/deepfake.html" property="og:url"/>
+<meta content="https://roaa-838.github.io/assets/research-figures/curated/deepfake-search-and-robustness.webp" property="og:image"/>
+<meta content="summary" name="twitter:card"/>
+<link href="../favicon.svg" rel="icon" type="image/svg+xml"/>
+<link href="../styles.css" rel="stylesheet"/>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
 <header class="site-header">
-<nav class="wrap nav" aria-label="Main navigation">
+<nav aria-label="Main navigation" class="wrap nav">
 <a class="brand" href="../index.html">
-<span class="monogram" aria-hidden="true">RR</span>
+<span aria-hidden="true" class="monogram">RR</span>
 <span>Roaa Raafat</span>
 </a>
 <div class="navlinks">
@@ -32,7 +33,7 @@
 </div>
 </nav>
 </header>
-<main id="main" class="wrap case-main">
+<main class="wrap case-main" id="main">
 <p class="breadcrumb">
 <a href="../index.html#research">← Research reports</a>
 </p>
@@ -63,7 +64,7 @@
 </div>
 </div>
 <p>Mean held-out accuracy increased from 86.77% to 88.13% with simulated annealing on a balanced, deduplicated 7,000-image CIFAKE subset. Cross-generator transfer remained weak; ACO feature selection did not outperform matched-size controls.</p>
-<figure class="chart" aria-label="Held-out mean accuracy: baseline 86.77 percent; simulated annealing 88.13 percent">
+<figure aria-label="Held-out mean accuracy: baseline 86.77 percent; simulated annealing 88.13 percent" class="chart">
 <h3>Mean held-out accuracy</h3>
 <div class="bar-row">
 <span>Baseline</span>
@@ -87,20 +88,13 @@
 </div>
 <figcaption>Summary visualization of reported values, not an original PDF figure. Absolute difference: +1.36 percentage points.</figcaption>
 </figure>
-</section>
+<div class="table-wrap"><table><caption>Clean results: mean ± sample SD across three training seeds; corruption and cross-generator tests are distinct conditions (PDF pp. 4–5).</caption><thead><tr><th scope="col">Configuration / test</th><th scope="col">Reported accuracy</th></tr></thead><tbody><tr><th scope="row">Default CNN, clean</th><td>86.77 ± 0.81%</td></tr><tr><th scope="row">Random search, clean</th><td>87.73 ± 0.15%</td></tr><tr><th scope="row">Simulated annealing, clean</th><td>88.13 ± 1.63%</td></tr><tr><th scope="row">Gaussian blur</th><td>59.43%</td></tr><tr><th scope="row">BigGAN transfer</th><td>47.50%</td></tr><tr><th scope="row">Midjourney transfer</th><td>52.50%</td></tr></tbody></table></div><p class="callout"><strong>What this experiment reveals:</strong> Simulated annealing improved the clean baseline, but its advantage over random search was uncertain. Under matched-cardinality retraining, ACO reached 77.80% versus 81.90% for random masks. Firefly-tuned Grid-LIME improved stability by 0.054 and held-out surrogate R² by 0.017; Grad-CAM tuning traded deletion against insertion performance. <a href="../assets/Deepfake_Optimization_and_Explainability.pdf#page=4">Tables III–V</a>.</p></section>
 <section class="section">
 <h2>My individual contribution</h2>
-<p class="contribution">Implemented simulated annealing, tabu search, hill climbing, PSO, ACO and cuckoo search; optimized Grad-CAM, LIME and SHAP using nature-inspired methods.</p>
+<p class="contribution">Designed and implemented simulated annealing, tabu search, hill climbing and particle swarm hyperparameter searches; formulated ACO spatial selection and cuckoo-search PSO coefficient tuning; implemented whale optimization for Grad-CAM, firefly optimization for LIME and bat optimization for SHAP.</p>
 <p class="scope">The study and results are collaborative. This section identifies my reported contribution without claiming sole authorship.</p>
-</section>
-<section class="section">
-<h2>Original report evidence</h2>
-<p>Selected visuals are extracted from the linked report when available. For the full experimental context, captions, authorship and methodology, use the PDF.</p>
-<div class="evidence-gallery"><figure class="figure page-preview"><a href="../assets/research-figures/deepfake-p4-page.png"><img src="../assets/research-figures/deepfake-p4-page.png" alt="Original report page with figure/table caption, page 4" loading="lazy" decoding="async"></a><figcaption>Original report page with figure/table caption · <a href="../assets/Deepfake_Optimization_and_Explainability.pdf#page=4">Source PDF, p. 4</a> · <a href="../assets/research-figures/deepfake-p4-page.png">Full size</a></figcaption></figure><figure class="figure page-preview"><a href="../assets/research-figures/deepfake-p5-page.png"><img src="../assets/research-figures/deepfake-p5-page.png" alt="Original report page with figure/table caption, page 5" loading="lazy" decoding="async"></a><figcaption>Original report page with figure/table caption · <a href="../assets/Deepfake_Optimization_and_Explainability.pdf#page=5">Source PDF, p. 5</a> · <a href="../assets/research-figures/deepfake-p5-page.png">Full size</a></figcaption></figure></div>
-<p>
-<a class="text-link" href="../assets/Deepfake_Optimization_and_Explainability.pdf">Read the complete source report (PDF)</a>
-</p>
-</section>
+<p class="scope"><a href="../assets/Deepfake_Optimization_and_Explainability.pdf#page=5">Verify my work in the original author-contribution statement (p. 5).</a></p></section>
+<section class="section"><h2>Original report figures</h2><p>Selected original figures, cropped only to remove surrounding prose or whitespace. The source PDF provides full context.</p><div class="evidence-gallery curated-gallery"><figure class="figure curated-figure"><a href="../assets/research-figures/curated/deepfake-search-and-robustness.webp"><img alt="Fig. 1 — Validation search trajectories and held-out corruption performance." decoding="async" height="257" loading="lazy" src="../assets/research-figures/curated/deepfake-search-and-robustness.webp" width="408"/></a><figcaption>Fig. 1 — Validation search trajectories and held-out corruption performance. <a href="../assets/Deepfake_Optimization_and_Explainability.pdf#page=4">Original PDF, p. 4</a> · <a href="../assets/research-figures/curated/deepfake-search-and-robustness.webp">Full size</a></figcaption></figure><figure class="figure curated-figure"><a href="../assets/research-figures/curated/deepfake-gradcam-qualitative.webp"><img alt="Fig. 2 — Original input, Grad-CAM and WOA post-processing on two held-out examples." decoding="async" height="338" loading="lazy" src="../assets/research-figures/curated/deepfake-gradcam-qualitative.webp" width="408"/></a><figcaption>Fig. 2 — Original input, Grad-CAM and WOA post-processing on two held-out examples. <a href="../assets/Deepfake_Optimization_and_Explainability.pdf#page=5">Original PDF, p. 5</a> · <a href="../assets/research-figures/curated/deepfake-gradcam-qualitative.webp">Full size</a></figcaption></figure></div></section>
 <section class="section">
 <h2>Methods &amp; tools</h2>
 <p>Fixed-budget hyperparameter search, multiple seeds, feature selection and held-out evaluation of explanation tuning.</p>
