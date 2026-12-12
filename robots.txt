@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://roaa-838.github.io/sitemap.xml
