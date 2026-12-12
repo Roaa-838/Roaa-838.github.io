@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Primal–dual interior-point optimization | Roaa Raafat</title>
+<meta name="description" content="Adaptive methods converged in 5–11 updates versus 48–63 for fixed centering on bounded cases. Divergence guards did not reliably distinguish infeasible and unbounded cases.">
+<link rel="canonical" href="https://roaa-838.github.io/case-studies/interior-point.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Primal–dual interior-point optimization | Roaa Raafat">
+<meta property="og:description" content="Adaptive methods converged in 5–11 updates versus 48–63 for fixed centering on bounded cases. Divergence guards did not reliably distinguish infeasible and unbounded cases.">
+<meta property="og:url" content="https://roaa-838.github.io/case-studies/interior-point.html">
+<meta property="og:image" content="https://roaa-838.github.io/assets/profile.png">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="site-header">
+<nav class="wrap nav" aria-label="Main navigation">
+<a class="brand" href="../index.html">
+<span class="monogram" aria-hidden="true">RR</span>
+<span>Roaa Raafat</span>
+</a>
+<div class="navlinks">
+<a href="../index.html#selected">Selected work</a>
+<a href="../index.html#engineering">Engineering</a>
+<a href="../index.html#research">Research</a>
+<a href="../index.html#education">About</a>
+<a href="../index.html#contact">Contact</a>
+</div>
+</nav>
+</header>
+<main id="main" class="wrap case-main">
+<p class="breadcrumb">
+<a href="../index.html#research">← Research reports</a>
+</p>
+<header class="case-hero">
+<p class="eyebrow">Numerical optimization · Scientific computing · Dec 2025</p>
+<p class="status">Collaborative undergraduate report</p>
+<h1>Primal–dual interior-point optimization</h1>
+<p class="lead">How do fixed centering, adaptive centering and predictor–corrector strategies compare on linear programs with different solution structures?</p>
+<div class="actions">
+<a class="btn primary" href="../assets/Primal_Dual_Interior_Point_Algorithms.pdf">Original report PDF</a>
+<a class="btn" href="../index.html#contact">Contact Roaa</a>
+</div>
+</header>
+<section class="section">
+<h2>Reported finding</h2>
+<div class="metrics">
+<div class="metric">
+<strong>5–11</strong>
+<span>Adaptive updates</span>
+</div>
+<div class="metric">
+<strong>48–63</strong>
+<span>Fixed-centering updates</span>
+</div>
+</div>
+<p>Adaptive methods converged in 5–11 updates versus 48–63 for fixed centering on bounded cases. Divergence guards did not reliably distinguish infeasible and unbounded cases.</p>
+<figure class="chart" aria-label="Reported iteration ranges: adaptive 5 to 11, fixed centering 48 to 63">
+<h3>Reported update-count ranges</h3>
+<div class="bar-row">
+<span>Adaptive</span>
+<div class="bar-track range">
+<span style="left:7.69%;width:9.23%">
+</span>
+</div>
+<strong>5–11</strong>
+</div>
+<div class="bar-row">
+<span>Fixed centering</span>
+<div class="bar-track range">
+<span style="left:73.85%;width:23.08%">
+</span>
+</div>
+<strong>48–63</strong>
+</div>
+<div class="axis">
+<span>0</span>
+<span>65 updates</span>
+</div>
+<figcaption>Summary of reported bounded cases. Ranges are not matched per-case results or runtime measurements.</figcaption>
+</figure>
+</section>
+<section class="section">
+<h2>My individual contribution</h2>
+<p class="contribution">Designed analytical benchmarks and dual certificates, implemented three solvers and a common stopping framework, and analyzed convergence.</p>
+<p class="scope">The study and results are collaborative. This section identifies my reported contribution without claiming sole authorship.</p>
+</section>
+<section class="section">
+<h2>Original report evidence</h2>
+<p>Selected visuals are extracted from the linked report when available. For the full experimental context, captions, authorship and methodology, use the PDF.</p>
+<!-- FIGURE_GALLERY:interior-point -->
+<p>
+<a class="text-link" href="../assets/Primal_Dual_Interior_Point_Algorithms.pdf">Read the complete source report (PDF)</a>
+</p>
+</section>
+<section class="section">
+<h2>Methods &amp; tools</h2>
+<p>Fixed and adaptive centering, Mehrotra predictor–corrector and SciPy HiGHS comparisons across bounded, degenerate, infeasible and unbounded linear programs.</p>
+<div class="tags">
+<span>Linear programming</span>
+<span>Primal–dual methods</span>
+<span>SciPy HiGHS</span>
+<span>Convergence</span>
+</div>
+</section>
+<section class="section">
+<h2>Limitations &amp; proposed next step</h2>
+<p>Ranges describe the reported bounded cases, not a universal speedup or pairwise result. Update count is not wall-clock runtime. Divergence guards are not reliable certificates of infeasibility or unboundedness.</p>
+<p>
+<strong>Proposed follow-up:</strong> Extend the benchmark to larger and ill-conditioned problems and validate explicit infeasibility certificates.</p>
+</section>
+<section class="section">
+<h2>Explore more work</h2>
+<div class="actions">
+<a class="btn" href="../index.html#research">All research reports</a>
+<a class="btn" href="../index.html#selected">Selected work</a>
+</div>
+</section>
+</main>
+<footer class="footer">
+<div class="wrap footer-inner">
+<span>© Roaa Raafat · AI engineering &amp; applied research</span>
+<a href="#main">Back to top ↑</a>
+</div>
+</footer>
+</body>
+</html>
