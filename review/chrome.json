@@ -1,0 +1,14 @@
+{
+  "browser": "chromium",
+  "version": "159.0.8154.58",
+  "widths": [
+    320,
+    390,
+    768,
+    1440
+  ],
+  "pages": 17,
+  "axe": true,
+  "functional_failures": [],
+  "axe_violations": []
+}

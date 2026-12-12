@@ -1,0 +1,160 @@
+"""Validate published HTML, local resources, claim references and links."""
+from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
+from hashlib import sha256
+from pathlib import Path
+from urllib.parse import urlsplit, unquote
+import argparse
+import json
+import re
+
+from bs4 import BeautifulSoup
+import html5lib
+from PIL import Image
+import pymupdf
+import requests
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def check_site(external=False):
+    pages = [*ROOT.glob("*.html"), *ROOT.glob("case-studies/*.html"), *ROOT.glob("site/**/*.html")]
+    documents = {}
+    failures = []
+    urls = set()
+    refs = 0
+    for path in pages:
+        markup = path.read_text(encoding="utf-8-sig")
+        parser = html5lib.HTMLParser()
+        parser.parse(markup)
+        failures.extend(f"{path.name} {error}" for error in parser.errors)
+        doc = BeautifulSoup(markup, "html.parser")
+        documents[path] = doc
+        if not doc.title or not doc.html.get("lang") or len(doc.select("main h1")) != 1:
+            failures.append(f"{path.name}: document structure")
+        ids = Counter(tag["id"] for tag in doc.select("[id]"))
+        if any(count > 1 for count in ids.values()):
+            failures.append(f"{path.name}: duplicate fragment ID")
+
+    for path, doc in documents.items():
+        for tag in doc.select("[href], [src], [poster]"):
+            for attr in ("href", "src", "poster"):
+                if attr not in tag.attrs:
+                    continue
+                href = tag[attr]
+                parsed = urlsplit(href)
+                if parsed.netloc:
+                    if tag.name == "a":
+                        urls.add(href)
+                    continue
+                if parsed.scheme == "mailto":
+                    continue
+                refs += 1
+                target = (path.parent / unquote(parsed.path)).resolve() if parsed.path else path
+                if target.is_dir():
+                    target = target / "index.html"
+                if not target.is_file():
+                    failures.append(f"{path.name}: missing {href}")
+                    continue
+                if parsed.fragment and target in documents and not documents[target].find(id=unquote(parsed.fragment)):
+                    failures.append(f"{path.name}: missing fragment {href}")
+                if tag.name == "img":
+                    with Image.open(target) as img:
+                        if not tag.get("alt") or img.size != (int(tag.get("width", 0)), int(tag.get("height", 0))):
+                            failures.append(f"{path.name}: image dimensions or alt text {href}")
+                if target.suffix == ".pdf" and parsed.fragment.startswith("page="):
+                    with pymupdf.open(target) as pdf:
+                        if not 1 <= int(parsed.fragment[5:]) <= len(pdf):
+                            failures.append(f"{path.name}: PDF locator {href}")
+
+    manifest = json.loads((ROOT / "review/evidence-manifest.json").read_text(encoding="utf8"))
+    for snapshot in manifest["table_index"]:
+        table = documents[ROOT / snapshot["page"]].select("table")[snapshot["table"] - 1]
+        actual = [[cell.get_text(" ", strip=True) for cell in row.select("th, td")]
+                  for row in table.select("tbody tr")]
+        if actual != snapshot["rows"]:
+            failures.append(f"Evidence table changed: {snapshot['page']} table {snapshot['table']}")
+    for item in manifest["pdf_inventory"]:
+        if sha256((ROOT / item["path"]).read_bytes()).hexdigest() != item["sha256"]:
+            failures.append(f"PDF changed: {item['path']}")
+    for claim in manifest["claims"]:
+        for item in claim["sources"]:
+            artifact = item["artifact"]
+            if artifact.startswith("https://"):
+                urls.add(artifact)
+            elif artifact.endswith(".pdf"):
+                with pymupdf.open(ROOT / artifact) as pdf:
+                    if not all(1 <= p <= len(pdf) for p in item["pages"]):
+                        failures.append(f"{claim['id']}: source page")
+            elif not (ROOT / artifact).is_file():
+                failures.append(f"{claim['id']}: missing source {artifact}")
+    thesis = documents[ROOT / "case-studies/sumoflow.html"]
+    numeric = lambda text: float(text.strip().replace("−", "-").rstrip("%"))
+    traffic = [[numeric(td.get_text(strip=True)) for td in row.select("td")]
+               for row in thesis.select("#results tbody tr")]
+    headline = [numeric(tag.get_text(strip=True)) for tag in thesis.select("#results .metric strong")]
+    if len(traffic) != 4 or headline != [round(sum(col) / len(col), 1) for col in zip(*traffic)]:
+        failures.append("Thesis headline does not match the mean of the profile changes")
+    with pymupdf.open(ROOT / "assets/SUMOFlowAI_Thesis.pdf") as thesis_pdf:
+        table = thesis_pdf[61].get_text().replace("−", "-")
+    for row in traffic:
+        for value in row:
+            if f"{value:.1f}%" not in table:
+                failures.append(f"Unmatched thesis Table 7.1 change: {value}")
+    dashboard = thesis.select_one("#results .callout").get_text(" ", strip=True)
+    means = [float(x) for x in re.findall(r"(\d+\.\d+) s\b", dashboard)]
+    difference = re.search(r"([\d.]+)%", dashboard)
+    if len(means) < 2 or not difference or round(100 * (1 - means[1] / means[0]), 1) != float(difference[1]):
+        failures.append("Dashboard comparison differs from its displayed means")
+
+    deepfake = documents[ROOT / "case-studies/deepfake.html"]
+    scores = [float(tag.get_text(strip=True).strip("+%").split()[0])
+              for tag in deepfake.select(".metrics .metric strong")[:3]]
+    if len(scores) != 3 or round(scores[1] - scores[0], 2) != scores[2]:
+        failures.append("Deepfake clean accuracy difference")
+    for slug, file, source_pages in [
+        ("bp-adam", "BP_Adam.pdf", [3]),
+        ("glucose-bmi", "Glucose_BMI_Diabetes_Statistical_Inference.pdf", [3, 4]),
+        ("interior-point", "Primal_Dual_Interior_Point_Algorithms.pdf", [2]),
+        ("deepfake", "Deepfake_Optimization_and_Explainability.pdf", [1, 3, 4])
+    ]:
+        with pymupdf.open(ROOT / "assets" / file) as pdf:
+            page_text = " ".join(pdf[p - 1].get_text() for p in source_pages)
+        for cell in documents[ROOT / f"case-studies/{slug}.html"].select("table tbody td"):
+            for value in re.findall(r"(?<![\d.])\d+(?:\.\d+)?", cell.get_text()):
+                if not re.search(r"(?<![\d.])" + re.escape(value) + r"(?![\d.])", page_text):
+                    failures.append(f"{slug}: table value {value} missing from source pages")
+
+    def request(url):
+        try:
+            with requests.get(url, stream=True, timeout=18) as response:
+                status = response.status_code
+                fragment = unquote(urlsplit(url).fragment)
+                if status == 200 and fragment and "github.com/" in url:
+                    html = BeautifulSoup(response.content, "html.parser")
+                    if not any(html.find(id=name) for name in (fragment, "user-content-" + fragment)):
+                        return url, "fragment unconfirmed"
+                return url, status
+        except requests.RequestException as error:
+            return url, type(error).__name__
+
+    external_results = {}
+    if external:
+        with ThreadPoolExecutor(max_workers=6) as pool:
+            external_results = dict(pool.map(request, sorted(urls)))
+        failures.extend(f"{url}: {status}" for url, status in external_results.items() if status != 200)
+    return {"html_files": len(pages), "internal_references": refs, "pdfs": len(manifest["pdf_inventory"]),
+            "evidence_records": len(manifest["claims"]), "failures": failures, "external": external_results}
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--external", action="store_true")
+    parser.add_argument("--output", type=Path)
+    args = parser.parse_args()
+    result = check_site(args.external)
+    out = json.dumps(result, ensure_ascii=False, indent=2)
+    if args.output:
+        args.output.write_text(out + "\n", encoding="utf8")
+    print(out)
+    raise SystemExit(bool(result["failures"]))

@@ -1,0 +1,1131 @@
+{
+  "schema_version": 1,
+  "baseline_commit": "e7aec00",
+  "review_date": "2026-12-12",
+  "page_numbering": "1-based physical PDF page numbers",
+  "public_pages": {
+    "profile": "index.html",
+    "sumoflow": "case-studies/sumoflow.html",
+    "urban-twin": "case-studies/urban-twin.html",
+    "deepfake": "case-studies/deepfake.html",
+    "multimodal": "case-studies/multimodal.html",
+    "trustrag": "case-studies/trustrag.html",
+    "bp-adam": "case-studies/bp-adam.html",
+    "interior-point": "case-studies/interior-point.html",
+    "loan-default": "case-studies/loan-default.html",
+    "glucose-bmi": "case-studies/glucose-bmi.html",
+    "code-commenter": "case-studies/code-commenter.html",
+    "astats": "case-studies/astats.html",
+    "knowledgelens": "case-studies/knowledgelens.html",
+    "cxr-intelligence": "case-studies/cxr-intelligence.html",
+    "movement-loader": "case-studies/movement-loader.html"
+  },
+  "pdf_inventory": [
+    {
+      "path": "assets/BP_Adam.pdf",
+      "sha256": "40f078713c7b9fc48f95edc7de177e2d7167a2377aa751bae73ba0b840e0805c"
+    },
+    {
+      "path": "assets/Deepfake_Optimization_and_Explainability.pdf",
+      "sha256": "0a8f6dbbeac1794c9fa5de3a54b916347b733732f24228a5f3118b3bc03c4001"
+    },
+    {
+      "path": "assets/Glucose_BMI_Diabetes_Statistical_Inference.pdf",
+      "sha256": "ce9cb2e30734ade72fa7d55813d801408a48f07fd11d0534fc1a586352d5ebcf"
+    },
+    {
+      "path": "assets/Loan_Default_Prediction_Explainability.pdf",
+      "sha256": "8d6315002f65d603f8c98d532d1f01a49cca21527dba2615d0d3621d72668146"
+    },
+    {
+      "path": "assets/Primal_Dual_Interior_Point_Algorithms.pdf",
+      "sha256": "ebeb60c1d93c1f15cc35ece75941ca019b23742970e037b3957aa5601759d2bd"
+    },
+    {
+      "path": "assets/Roaa_Raafat_Academic_CV.pdf",
+      "sha256": "20932b11461cfc4b866510b162c19c66e6e03dba7cc60d76b5b2f589f38667fc"
+    },
+    {
+      "path": "assets/Roaa_Raafat_Industry_CV.pdf",
+      "sha256": "93dec8e9126dae59ff6abf93de3abc5e026e9d04dab1c5ceddd17b994eaad513"
+    },
+    {
+      "path": "assets/SUMOFlowAI_Thesis.pdf",
+      "sha256": "779188d1d6ca0d00854c708710551ea2a8d7409e49f0c381e4edfea280f1ffe9"
+    }
+  ],
+  "claims": [
+    {
+      "id": "profile.education",
+      "project": "profile",
+      "claim": "B.Sc. Data Science and Artificial Intelligence, Zewail City, 2022–2026; June 2026 award; Fall 2022 Provost’s Honors Roll.",
+      "scope": "CV-reported education",
+      "sources": [
+        {
+          "artifact": "assets/Roaa_Raafat_Academic_CV.pdf",
+          "pages": [
+            1
+          ],
+          "locator": "Education"
+        },
+        {
+          "artifact": "assets/Roaa_Raafat_Industry_CV.pdf",
+          "pages": [
+            1
+          ],
+          "locator": "Education"
+        }
+      ]
+    },
+    {
+      "id": "profile.experience",
+      "project": "profile",
+      "claim": "GTC remote internship, summer 2025; seven-person team, 10 classes; quality checks, CNN/ResNet-50/ViT comparison, evaluation, reporting and Streamlit inference support.",
+      "scope": "CV-reported experience",
+      "sources": [
+        {
+          "artifact": "assets/Roaa_Raafat_Industry_CV.pdf",
+          "pages": [
+            1
+          ],
+          "locator": "Professional Experience"
+        },
+        {
+          "artifact": "assets/Roaa_Raafat_Academic_CV.pdf",
+          "pages": [
+            2
+          ],
+          "locator": "Research Experience"
+        }
+      ]
+    },
+    {
+      "id": "profile.training",
+      "project": "profile",
+      "claim": "Machine Learning and Deep Learning specializations and IBM generative AI and agentic AI training are listed in the CVs.",
+      "scope": "Training listed; issuer verification absent",
+      "sources": [
+        {
+          "artifact": "assets/Roaa_Raafat_Academic_CV.pdf",
+          "pages": [
+            2
+          ],
+          "locator": "Professional Development"
+        }
+      ]
+    },
+    {
+      "id": "profile.skills",
+      "project": "profile",
+      "claim": "Python, SQL, PyTorch, scikit-learn, FastAPI, Streamlit, MLflow, DVC and GitHub Actions.",
+      "scope": "CV-listed competencies with selected project examples",
+      "sources": [
+        {
+          "artifact": "assets/Roaa_Raafat_Industry_CV.pdf",
+          "pages": [
+            1
+          ],
+          "locator": "Technical Skills"
+        },
+        {
+          "artifact": "https://github.com/Roaa-838/UrbanTwin-AI",
+          "locator": "Research engineering and tooling"
+        }
+      ]
+    },
+    {
+      "id": "sumo.design",
+      "project": "sumoflow",
+      "claim": "Collaborative thesis, June 2026. SUMO reconstruction, YOLOv8s detector, 30-second BiLSTM forecast, seven independent dueling Double DQN agents, FastAPI and React. DQN used a 37-dimensional state and a clipped reward with terms for changes in waiting, emissions and throughput.",
+      "scope": "Team system; simulation",
+      "sources": [
+        {
+          "artifact": "assets/SUMOFlowAI_Thesis.pdf",
+          "pages": [
+            1,
+            2,
+            3,
+            20,
+            28,
+            40,
+            42,
+            43,
+            44,
+            45,
+            46,
+            48,
+            54,
+            55
+          ],
+          "locator": "Cover, abstract, Chapters 4–6"
+        },
+        {
+          "artifact": "assets/SUMOFlowAI_Thesis.pdf",
+          "pages": [
+            44,
+            45
+          ],
+          "locator": "State vector, reward and training configuration"
+        }
+      ]
+    },
+    {
+      "id": "sumo.traffic",
+      "project": "sumoflow",
+      "claim": "Profile wait/CO2 changes in percent: morning −86.5/−58.6, evening −17.4/−36.3, midday +17.3/+14.2, night −14.2/+9.1. Arithmetic means of reported profile percentage changes: −25.2 and −17.9.",
+      "scope": "Team simulation versus fixed time; rounded source values",
+      "sources": [
+        {
+          "artifact": "assets/SUMOFlowAI_Thesis.pdf",
+          "pages": [
+            3,
+            62,
+            63,
+            83
+          ],
+          "locator": "Abstract, Table 7.1, Figs. 7.1–7.2, Table B.4"
+        },
+        {
+          "artifact": "assets/sumoflow-demo.mp4",
+          "locator": "Around 00:30, comparison view displays profile deltas and mean wait cards"
+        }
+      ]
+    },
+    {
+      "id": "sumo.aggregation",
+      "project": "sumoflow",
+      "claim": "Dashboard mean waiting times 478.0 s and 341.6 s imply a separate 28.5% decrease when compared directly.",
+      "scope": "Reconstructed from displayed means, rounded to one decimal",
+      "sources": [
+        {
+          "artifact": "assets/sumoflow-demo.mp4",
+          "locator": "Around 00:30, comparison KPI cards"
+        },
+        {
+          "artifact": "assets/SUMOFlowAI_Thesis.pdf",
+          "pages": [
+            62
+          ],
+          "locator": "Table 7.1, profile percentages"
+        }
+      ]
+    },
+    {
+      "id": "sumo.detector",
+      "project": "sumoflow",
+      "claim": "Thesis RetinaNet 41.7% mAP@0.5 and 13.4 FPS; authored DVC checkpoint 0.4130 mAP and 9.4 FPS. Protocol equivalence is unverified. Selected YOLOv8s: 48.3% mAP@0.5 and 208 FPS.",
+      "scope": "Separate team benchmark and commit-reported checkpoint",
+      "sources": [
+        {
+          "artifact": "assets/SUMOFlowAI_Thesis.pdf",
+          "pages": [
+            40,
+            61
+          ],
+          "locator": "Table 5.3 and §7.1"
+        },
+        {
+          "artifact": "https://github.com/ranna-waleed/sumoflow-ai-traffic-optimization/commit/a855e80d5c020599e58459f040d7adac0da32716",
+          "locator": "DVC checkpoint commit message"
+        }
+      ]
+    },
+    {
+      "id": "sumo.ownership",
+      "project": "sumoflow",
+      "claim": "Figure 5.8 credits Roaa with RetinaNet training and evaluation, BiLSTM predictor training, the live-simulation interface, and SUMO traffic zones, configuration, output devices and visualization. Simulation testing and DQN development are shared team responsibilities. Authored patches document split handling and detector evaluation.",
+      "scope": "Authored detector patches and CV-reported system contributions",
+      "sources": [
+        {
+          "artifact": "assets/SUMOFlowAI_Thesis.pdf",
+          "pages": [
+            53
+          ],
+          "locator": "Figure 5.8, team responsibilities"
+        },
+        {
+          "artifact": "https://github.com/ranna-waleed/sumoflow-ai-traffic-optimization/commit/c7a0e3624052106e85492605d3fc40a3a7a2a7d1",
+          "locator": "Loader, split, evaluation and training edits"
+        },
+        {
+          "artifact": "https://github.com/ranna-waleed/sumoflow-ai-traffic-optimization/commit/fa98cbe6dbaf9733a3a591e1bf053422ac6be37b",
+          "locator": "TorchMetrics label remapping"
+        },
+        {
+          "artifact": "https://github.com/ranna-waleed/sumoflow-ai-traffic-optimization/commit/290e67f22883620798297bdae73b95ca6f5ef568",
+          "locator": "Backbone learning rate, NaN-gradient protection"
+        },
+        {
+          "artifact": "https://github.com/ranna-waleed/sumoflow-ai-traffic-optimization/commit/0e01db5cdf696f629614dfa8923e9c3438182fc0",
+          "locator": "Gradient clipping"
+        },
+        {
+          "artifact": "assets/Roaa_Raafat_Industry_CV.pdf",
+          "pages": [
+            2
+          ],
+          "locator": "Thesis contribution"
+        }
+      ]
+    },
+    {
+      "id": "sumo.limits",
+      "project": "sumoflow",
+      "claim": "Simulation only, no pedestrian phases, poor two-wheeler detection, unshared inter-agent messages.",
+      "scope": "Team-study limitations",
+      "sources": [
+        {
+          "artifact": "assets/SUMOFlowAI_Thesis.pdf",
+          "pages": [
+            61,
+            66,
+            67,
+            72
+          ],
+          "locator": "Detection and limitations"
+        }
+      ]
+    },
+    {
+      "id": "urban.measured",
+      "project": "urban-twin",
+      "claim": "6,618 intervals, 142 directional segments, 30 survey dates; 1,207 joint-holdout rows and zero inferred-site overlap. Grouped CV selected a combined-feature random forest, whose MAE was 366.41 with site bootstrap interval 273.05–479.15. Persistence uses previous observed counts and a different denominator.",
+      "scope": "Repository-reported measured evaluation; combined site/date shift",
+      "sources": [
+        {
+          "artifact": "https://github.com/Roaa-838/UrbanTwin-AI/blob/6486fae59b941a2d71a309b99ee45e64d2ef2ed5/docs/observed_traffic_case_study.md",
+          "locator": "Provenance, split, evaluation table and baselines"
+        }
+      ]
+    },
+    {
+      "id": "urban.geo",
+      "project": "urban-twin",
+      "claim": "Grouped WorldCover agreement uses historic pseudo-labels. Random forest with bands plus indices yields macro F1 0.5573 ± 0.0195 and weighted F1 0.9220 ± 0.0034.",
+      "scope": "Grouped split mean ± SD; pseudo-label agreement",
+      "sources": [
+        {
+          "artifact": "https://github.com/Roaa-838/UrbanTwin-AI/blob/6486fae59b941a2d71a309b99ee45e64d2ef2ed5/docs/geoai_spatial_validation.md",
+          "locator": "Grouped evaluation"
+        },
+        {
+          "artifact": "assets/urban-twin/geoai_worldcover_agreement.png",
+          "locator": "Original project plot"
+        },
+        {
+          "artifact": "https://github.com/Roaa-838/UrbanTwin-AI/blob/6486fae59b941a2d71a309b99ee45e64d2ef2ed5/README.md",
+          "locator": "Original grouped split means and standard deviations"
+        }
+      ]
+    },
+    {
+      "id": "urban.sim",
+      "project": "urban-twin",
+      "claim": "Three paired held-out seeds, synthetic demand. Medium-demand particle swarm changes completed-trip time loss by −4.65 ± 0.86 s versus fixed time. Other paired controller values appear in the case-study table.",
+      "scope": "Repository-reported simulation; matched search budgets and separate from observations",
+      "sources": [
+        {
+          "artifact": "https://github.com/Roaa-838/UrbanTwin-AI/blob/6486fae59b941a2d71a309b99ee45e64d2ef2ed5/README.md",
+          "locator": "Controlled simulation study"
+        },
+        {
+          "artifact": "assets/urban-twin/controlled_simulation_time_loss.png",
+          "locator": "Original project chart"
+        }
+      ]
+    },
+    {
+      "id": "urban.ownership",
+      "project": "urban-twin",
+      "claim": "Observed-count validation, projected features, grouped evaluation, source-separated provenance and matched-budget simulation.",
+      "scope": "Independent repository work",
+      "sources": [
+        {
+          "artifact": "https://github.com/Roaa-838/UrbanTwin-AI/blob/6486fae59b941a2d71a309b99ee45e64d2ef2ed5/README.md",
+          "locator": "Research contributions and reproducibility"
+        },
+        {
+          "artifact": "https://github.com/Roaa-838/UrbanTwin-AI/blob/6486fae59b941a2d71a309b99ee45e64d2ef2ed5/docs/observed_traffic_case_study.md",
+          "locator": "Research protocol"
+        }
+      ]
+    },
+    {
+      "id": "deepfake.design",
+      "project": "deepfake",
+      "claim": "Balanced 7,000-image pixel-deduplicated CIFAKE subset with untouched 1,000-image holdout. Eight candidate evaluations per search method, three training epochs per candidate, three seeds for final refits.",
+      "scope": "Collaborative report protocol",
+      "sources": [
+        {
+          "artifact": "assets/Deepfake_Optimization_and_Explainability.pdf",
+          "pages": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "locator": "Sections III–IV and Tables I–III"
+        }
+      ]
+    },
+    {
+      "id": "deepfake.results",
+      "project": "deepfake",
+      "claim": "Default 86.77 ± 0.81%, random 87.73 ± 0.15%, annealing 88.13 ± 1.63% clean accuracy. Difference +1.36 pp vs default. Gaussian blur 59.43% accuracy; BigGAN 47.50% and Midjourney 52.50% balanced accuracy.",
+      "scope": "Accuracy mean ± sample SD for clean runs; transfer uses balanced accuracy",
+      "sources": [
+        {
+          "artifact": "assets/Deepfake_Optimization_and_Explainability.pdf",
+          "pages": [
+            3,
+            4,
+            5
+          ],
+          "locator": "Table III, Fig. 1 and §IV-C"
+        }
+      ]
+    },
+    {
+      "id": "deepfake.explanations",
+      "project": "deepfake",
+      "claim": "Matched-cardinality ACO 77.80% vs random 81.90%; Grid-LIME stability +0.054 and R² +0.017; Grad-CAM deletion/insertion trade-off; Grid-SHAP query cost increased without significant fidelity gain.",
+      "scope": "Matched retraining and held-out explainer comparisons",
+      "sources": [
+        {
+          "artifact": "assets/Deepfake_Optimization_and_Explainability.pdf",
+          "pages": [
+            4,
+            5
+          ],
+          "locator": "Tables IV–V and Fig. 2"
+        }
+      ]
+    },
+    {
+      "id": "deepfake.ownership",
+      "project": "deepfake",
+      "claim": "Implemented simulated annealing, tabu, hill climbing, PSO, ACO spatial selection, cuckoo tuning and whale/firefly/bat explanation optimization.",
+      "scope": "Named author contribution",
+      "sources": [
+        {
+          "artifact": "assets/Deepfake_Optimization_and_Explainability.pdf",
+          "pages": [
+            5
+          ],
+          "locator": "Author Contributions"
+        }
+      ]
+    },
+    {
+      "id": "multimodal.system",
+      "project": "multimodal",
+      "claim": "PyMuPDF visual pages, ColQwen2 embeddings, in-memory MaxSim retrieval, Gemini citations, Streamlit and CLI evaluation. The supplied fixture contains 8 question/category entries without gold evidence pages or reference answers.",
+      "scope": "Course prototype with public source, query fixture and evaluation entry point",
+      "sources": [
+        {
+          "artifact": "https://github.com/Roaa-838/Multimodal-RAG",
+          "locator": "Architecture, quick start and setup"
+        },
+        {
+          "artifact": "assets/multimodal-rag-architecture.png",
+          "locator": "Original project diagram"
+        },
+        {
+          "artifact": "https://github.com/Roaa-838/Multimodal-RAG/blob/109687d3cb5157228cb94588faf107effa9c5832/eval/benchmark_queries.json",
+          "locator": "Question fixture at the model-loading revision"
+        }
+      ]
+    },
+    {
+      "id": "multimodal.ownership",
+      "project": "multimodal",
+      "claim": "GitHub credits Roaa with the initial course implementation, Streamlit changes and offline snapshot loading for the retrieval model.",
+      "scope": "Initial commit author verified through GitHub commit metadata and displayed diff. Follow-up patches inspected directly.",
+      "sources": [
+        {
+          "artifact": "https://github.com/Roaa-838/Multimodal-RAG/commit/578d67a52651ed9c06698abaed45ce467e85f94d",
+          "locator": "app.py"
+        },
+        {
+          "artifact": "https://github.com/Roaa-838/Multimodal-RAG/commit/109687d3cb5157228cb94588faf107effa9c5832",
+          "locator": "retrieval/embedder.py"
+        },
+        {
+          "artifact": "https://github.com/Roaa-838/Multimodal-RAG/commit/cd5441183e6ba6ce9ccdd92209dd48aa415bc818",
+          "locator": "GitHub commit author and file changes for the initial course implementation"
+        }
+      ]
+    },
+    {
+      "id": "trustrag.scope",
+      "project": "trustrag",
+      "claim": "65 synthetic QA items across eight fictional PDFs; offline BM25, LSA and hybrid LSA exercise the pipeline. Recall, MRR, nDCG, answer and abstention metrics are implemented; real-model runs and human grounding pending. The fixture contains 15 text, 15 table, 15 figure, 10 multi-section and 10 unanswerable items.",
+      "scope": "Independent benchmark framework and smoke corpus, not model performance",
+      "sources": [
+        {
+          "artifact": "https://github.com/Roaa-838/TrustRAG-Bench",
+          "locator": "README: components, synthetic corpus and real benchmark protocol"
+        }
+      ]
+    },
+    {
+      "id": "bp.results",
+      "project": "bp-adam",
+      "claim": "Eight conditions × three seeds over 20 epochs. MLP test means: exact SGD 49.45, exact Adam 43.26, FA SGD 45.77, FA Adam 42.50. CNN equivalents 62.18, 72.37, 46.31, 49.65 percent. Separate 50-epoch 98.19% is training accuracy.",
+      "scope": "Collaborative validation-selected held-out test, mean ± sample SD as detailed in Table II",
+      "sources": [
+        {
+          "artifact": "assets/BP_Adam.pdf",
+          "pages": [
+            2,
+            3,
+            4
+          ],
+          "locator": "Tables I–IV and Figs. 1–3"
+        }
+      ]
+    },
+    {
+      "id": "bp.method-owner",
+      "project": "bp-adam",
+      "claim": "Fixed random feedback substitutes a local error-modulated pseudo-gradient into Adam. Roaa formulated the rule, integrated adaptive moments, designed layer-wise training and ran CIFAR-10 experiments and analyses.",
+      "scope": "Named author contribution and mathematical method",
+      "sources": [
+        {
+          "artifact": "assets/BP_Adam.pdf",
+          "pages": [
+            1,
+            2,
+            4
+          ],
+          "locator": "Equations 1–7, Author Contributions"
+        }
+      ]
+    },
+    {
+      "id": "ip.results",
+      "project": "interior-point",
+      "claim": "Bounded update counts in fixed/adaptive/Mehrotra order: 54/6/6, 48/7/11, 54/6/6, 63/6/5. Objective error within 1.12×10⁻⁶. Pathological-case guards trigger after 61/6/6 without reliably classifying the cases.",
+      "scope": "Collaborative dense LP experiments; update counts are not runtime",
+      "sources": [
+        {
+          "artifact": "assets/Primal_Dual_Interior_Point_Algorithms.pdf",
+          "pages": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "locator": "Table I, §§II–V, Figure 1"
+        }
+      ]
+    },
+    {
+      "id": "ip.method-owner",
+      "project": "interior-point",
+      "claim": "Analytical benchmark construction, primal/dual certificates, three solvers, shared 10⁻⁸ stopping and trajectory figures.",
+      "scope": "Named author contribution and mathematical method",
+      "sources": [
+        {
+          "artifact": "assets/Primal_Dual_Interior_Point_Algorithms.pdf",
+          "pages": [
+            1,
+            2,
+            3
+          ],
+          "locator": "Equations 1–9 and Author Contributions"
+        }
+      ]
+    },
+    {
+      "id": "loan.results",
+      "project": "loan-default",
+      "claim": "50,000 records, 12 configurations; highest reported pre-ablation test accuracy 82.72%. The debt-settlement flag dominates SHAP and the GNB surrogate. Report mixes metric averaging conventions.",
+      "scope": "Collaborative leakage diagnosis; no valid point-in-time performance claim",
+      "sources": [
+        {
+          "artifact": "assets/Loan_Default_Prediction_Explainability.pdf",
+          "pages": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "locator": "Table I footnote, §V-B, Figs. 1 and 3"
+        }
+      ]
+    },
+    {
+      "id": "loan.ownership",
+      "project": "loan-default",
+      "claim": "Model comparisons, SHAP, LIME, permutation importance, Friedman H, PDP, ICE and surrogate interpretation.",
+      "scope": "Named author contribution, begins p. 4 and continues p. 5",
+      "sources": [
+        {
+          "artifact": "assets/Loan_Default_Prediction_Explainability.pdf",
+          "pages": [
+            4,
+            5
+          ],
+          "locator": "Author Contributions"
+        }
+      ]
+    },
+    {
+      "id": "glucose.results",
+      "project": "glucose-bmi",
+      "claim": "768 records; outcome contrasts 31.68 mg/dL [27.49,35.86] and 4.55 kg/m² [3.56,5.53]. Observed pooled r 0.233 [0.169,0.299]; subgroup r 0.123 [0.034,0.210] and 0.057 [−0.058,0.174].",
+      "scope": "Pointwise 95% intervals; descriptive, no causal or clinical claim",
+      "sources": [
+        {
+          "artifact": "assets/Glucose_BMI_Diabetes_Statistical_Inference.pdf",
+          "pages": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "locator": "Tables II–IV, Figs. 1–2"
+        }
+      ]
+    },
+    {
+      "id": "glucose.ownership",
+      "project": "glucose-bmi",
+      "claim": "Cleaning, zero recoding, imputation, IQR diagnostics, Welch tests, bootstrap correlation, subgroup analysis and interpretation.",
+      "scope": "Named author contribution",
+      "sources": [
+        {
+          "artifact": "assets/Glucose_BMI_Diabetes_Statistical_Inference.pdf",
+          "pages": [
+            4
+          ],
+          "locator": "Author Contributions"
+        }
+      ]
+    },
+    {
+      "id": "comment.ownership",
+      "project": "code-commenter",
+      "claim": "Authored evaluation endpoint and schemas, metrics pipeline, heuristics, visualizations and dataset-collection notebook.",
+      "scope": "Individual audited patches in collaborative project",
+      "sources": [
+        {
+          "artifact": "https://github.com/ahmed-khaled-4/ai-comment-generator/commit/61db3a74cd3c6dc3c524705d57bcec2d44a1a268",
+          "locator": "src/main.py and src/schemas.py"
+        },
+        {
+          "artifact": "https://github.com/ahmed-khaled-4/ai-comment-generator/commit/54ba2d604bb35793a5fc0c2ce776cee1bddb53dc",
+          "locator": "Evaluation, experiments and removed historical reports"
+        },
+        {
+          "artifact": "https://github.com/ahmed-khaled-4/ai-comment-generator/commit/01d17a287a1b622c51a62bf9e56dace98296355b",
+          "locator": "Evaluation pipeline and visualization"
+        },
+        {
+          "artifact": "https://github.com/ahmed-khaled-4/ai-comment-generator/commit/320b16e6122e9caafa8136327a57e1f5a5b470bf",
+          "locator": "Dataset collection notebook"
+        }
+      ]
+    },
+    {
+      "id": "comment.run",
+      "project": "code-commenter",
+      "claim": "Historical report on 100 Python samples, seven empty or failed generations. Differing BLEU summaries are excluded as performance claims.",
+      "scope": "Historical removed artifacts, not reproduced",
+      "sources": [
+        {
+          "artifact": "https://github.com/ahmed-khaled-4/ai-comment-generator/commit/54ba2d604bb35793a5fc0c2ce776cee1bddb53dc",
+          "locator": "Deleted results.json and results.html plus evaluator changes"
+        }
+      ]
+    },
+    {
+      "id": "astats.scope",
+      "project": "astats",
+      "claim": "Eight of eight synthetic routing scenarios; 11 implemented tests, with Iris and sleepstudy examples and human override.",
+      "scope": "Independent application proof of concept",
+      "sources": [
+        {
+          "artifact": "https://github.com/Roaa-838/INCF-AStats-cli-prototype",
+          "locator": "README: implemented tests, harness, examples and guardrails"
+        }
+      ]
+    },
+    {
+      "id": "knowledge.scope",
+      "project": "knowledgelens",
+      "claim": "Implemented text, CSV, PDF, web and directory loaders. The test file contains placeholders, and the provider example invokes Gemini and Groq separately. The public revision lists Chroma as a dependency. An integrated retrieval benchmark remains unverified.",
+      "scope": "Independent prototype; narrower than CV",
+      "sources": [
+        {
+          "artifact": "https://github.com/Roaa-838/knowledgelens-rag/commit/bc62eb5078d61620db96bf0c5135660362c8ed81",
+          "locator": "Loader groundwork"
+        },
+        {
+          "artifact": "https://github.com/Roaa-838/knowledgelens-rag/blob/bc62eb5078d61620db96bf0c5135660362c8ed81/main.py",
+          "locator": "Separate provider invocations"
+        },
+        {
+          "artifact": "https://github.com/Roaa-838/knowledgelens-rag/blob/bc62eb5078d61620db96bf0c5135660362c8ed81/tests/test_loaders.py",
+          "locator": "Placeholder test functions"
+        },
+        {
+          "artifact": "https://github.com/Roaa-838/knowledgelens-rag/blob/bc62eb5078d61620db96bf0c5135660362c8ed81/pyproject.toml",
+          "locator": "Dependency list"
+        }
+      ]
+    },
+    {
+      "id": "cxr.scope",
+      "project": "cxr-intelligence",
+      "claim": "Authored comparison outputs/visualizations; pipeline includes visual retrieval and MedGemma. Report is ten-sample mock mode, six valid report-generation cases.",
+      "scope": "Mock validation only; expected uplift is not an observed result",
+      "sources": [
+        {
+          "artifact": "https://github.com/Roaa-838/cxr-intelligence2/commit/13374a42fd536c22317d5aca434e19fc74892b5e",
+          "locator": "Results and graphics"
+        },
+        {
+          "artifact": "https://github.com/Roaa-838/cxr-intelligence2/blob/13374a42fd536c22317d5aca434e19fc74892b5e/results/comparison_report.md",
+          "locator": "Mock mode metadata and report-generation table"
+        },
+        {
+          "artifact": "https://github.com/Roaa-838/cxr-intelligence2/blob/13374a42fd536c22317d5aca434e19fc74892b5e/README.md",
+          "locator": "Architecture and setup"
+        }
+      ]
+    },
+    {
+      "id": "movement.scope",
+      "project": "movement-loader",
+      "claim": "Authored official results-API refactor; OCTRON tracking, xarray metadata and on-demand Zarr masks demonstrated on an 842-frame worm track.",
+      "scope": "Independent proof of concept, one dataset",
+      "sources": [
+        {
+          "artifact": "https://github.com/Roaa-838/NIU-movement-segmentation-poc/commit/bbc5d70b2db3476fd89f25f6000f76be9467ef45",
+          "locator": "Loader and validation refactor"
+        },
+        {
+          "artifact": "https://github.com/Roaa-838/NIU-movement-segmentation-poc/blob/bbc5d70b2db3476fd89f25f6000f76be9467ef45/README.md",
+          "locator": "Validation dataset and commands"
+        },
+        {
+          "artifact": "https://github.com/Roaa-838/NIU-movement-segmentation-poc/blob/bbc5d70b2db3476fd89f25f6000f76be9467ef45/docs/visual_validation_frame0.png",
+          "locator": "Original first-frame centroid overlay"
+        }
+      ]
+    },
+    {
+      "id": "deepfake.versions",
+      "project": "deepfake",
+      "claim": "The course README selects tabu search and lists 89.67% accuracy. The report separately gives 88.13% for simulated annealing on its three-seed clean holdout. The two results have different documented protocols.",
+      "scope": "Artifact discrepancy; use the PDF protocol for its own tables",
+      "sources": [
+        {
+          "artifact": "https://github.com/Roaa-838/NIC_Final_Project/blob/4b7694db0e01a9f481617bca168b36af39fe5369/README.md",
+          "locator": "Course README, Phase I and Phase II"
+        },
+        {
+          "artifact": "assets/Deepfake_Optimization_and_Explainability.pdf",
+          "pages": [
+            3,
+            4
+          ],
+          "locator": "Final refit study and Table III"
+        }
+      ]
+    }
+  ],
+  "open_issues": [
+    {
+      "id": "sumo-aggregation",
+      "detail": "Mean of profile percentage changes differs from the percentage change between dashboard means. The thesis detector benchmark and DVC checkpoint also differ in score, throughput and protocol specificity."
+    },
+    {
+      "id": "multimodal-attribution",
+      "detail": "The CV mentions FAISS. The inspected implementation documents in-memory MaxSim. Initial course commit authorship was confirmed in GitHub commit metadata despite the standalone patch returning HTTP 403."
+    },
+    {
+      "id": "knowledge-cv",
+      "detail": "Industry CV describes Chroma retrieval and contextual generation. Pinned public repo supports document-loader groundwork, placeholder tests and independent provider examples. Portfolio copy follows the repository."
+    },
+    {
+      "id": "credentials",
+      "detail": "No issuer IDs, award dates or verification links in repository. Keep CV-listed training separate from issuer-verified credentials."
+    },
+    {
+      "id": "cxr-scope",
+      "detail": "Comparison report contains expected improvement in prose but a mock run in its header and table. No numerical uplift or clinical effectiveness claim."
+    },
+    {
+      "id": "loan-metric",
+      "detail": "Pre-ablation cohort uses post-origination data and mixed classification metric averages. No point-in-time benchmark verified."
+    },
+    {
+      "id": "trustrag-evaluation",
+      "detail": "Synthetic corpus and offline smoke tests are implemented. Real-corpus baseline, model execution and human grounding accuracy remain pending."
+    },
+    {
+      "id": "academic-artifacts",
+      "detail": "The five reports document roles and protocols. The deepfake repository contains a different experiment version. Matched executable replication bundles for the five final reports remain unverified."
+    },
+    {
+      "id": "deepfake-versions",
+      "detail": "Course notebook and README are available, but their named winning search, metrics and explanation conclusions differ from the PDF. The matched notebook/environment for the final report remains unresolved."
+    }
+  ],
+  "table_index": [
+    {
+      "page": "case-studies/sumoflow.html",
+      "table": 1,
+      "evidence_id": "sumo.traffic",
+      "heading": "Results across four traffic profiles",
+      "columns": [
+        "Traffic profile",
+        "Waiting time",
+        "CO₂ emissions"
+      ],
+      "rows": [
+        [
+          "Morning rush",
+          "−86.5%",
+          "−58.6%"
+        ],
+        [
+          "Evening rush",
+          "−17.4%",
+          "−36.3%"
+        ],
+        [
+          "Midday",
+          "+17.3%",
+          "+14.2%"
+        ],
+        [
+          "Night",
+          "−14.2%",
+          "+9.1%"
+        ]
+      ]
+    },
+    {
+      "page": "case-studies/deepfake.html",
+      "table": 1,
+      "evidence_id": "deepfake.results",
+      "heading": "Reported finding",
+      "columns": [
+        "Configuration / test",
+        "Reported score"
+      ],
+      "rows": [
+        [
+          "Default CNN, clean",
+          "86.77 ± 0.81%"
+        ],
+        [
+          "Random search, clean",
+          "87.73 ± 0.15%"
+        ],
+        [
+          "Simulated annealing, clean",
+          "88.13 ± 1.63%"
+        ],
+        [
+          "Gaussian blur",
+          "59.43%"
+        ],
+        [
+          "BigGAN transfer",
+          "47.50% balanced accuracy"
+        ],
+        [
+          "Midjourney transfer",
+          "52.50% balanced accuracy"
+        ]
+      ]
+    },
+    {
+      "page": "case-studies/bp-adam.html",
+      "table": 1,
+      "evidence_id": "bp.results",
+      "heading": "Reported finding",
+      "columns": [
+        "Method",
+        "MLP",
+        "CNN"
+      ],
+      "rows": [
+        [
+          "Exact BP + SGD",
+          "49.45 ± 0.48%",
+          "62.18 ± 0.63%"
+        ],
+        [
+          "Exact BP + Adam",
+          "43.26 ± 1.50%",
+          "72.37 ± 0.39%"
+        ],
+        [
+          "Fixed feedback + SGD",
+          "45.77 ± 0.61%",
+          "46.31 ± 0.86%"
+        ],
+        [
+          "Fixed feedback + Adam",
+          "42.50 ± 0.83%",
+          "49.65 ± 3.01%"
+        ]
+      ]
+    },
+    {
+      "page": "case-studies/glucose-bmi.html",
+      "table": 1,
+      "evidence_id": "glucose.results",
+      "heading": "Reported finding",
+      "columns": [
+        "Estimate",
+        "Reported value",
+        "Pointwise 95% CI"
+      ],
+      "rows": [
+        [
+          "Glucose mean difference",
+          "31.68 mg/dL",
+          "27.49 to 35.86"
+        ],
+        [
+          "BMI mean difference",
+          "4.55 kg/m²",
+          "3.56 to 5.53"
+        ],
+        [
+          "Pooled Pearson r",
+          "0.233",
+          "0.169 to 0.299"
+        ],
+        [
+          "Outcome 0 Pearson r",
+          "0.123",
+          "0.034 to 0.210"
+        ],
+        [
+          "Outcome 1 Pearson r",
+          "0.057",
+          "−0.058 to 0.174"
+        ]
+      ]
+    },
+    {
+      "page": "case-studies/interior-point.html",
+      "table": 1,
+      "evidence_id": "ip.results",
+      "heading": "Reported finding",
+      "columns": [
+        "Benchmark",
+        "Fixed",
+        "Adaptive",
+        "Mehrotra"
+      ],
+      "rows": [
+        [
+          "Simple",
+          "54",
+          "6",
+          "6"
+        ],
+        [
+          "Scheduling",
+          "48",
+          "7",
+          "11"
+        ],
+        [
+          "Three-constraint",
+          "54",
+          "6",
+          "6"
+        ],
+        [
+          "Degenerate",
+          "63",
+          "6",
+          "5"
+        ]
+      ]
+    },
+    {
+      "page": "case-studies/urban-twin.html",
+      "table": 1,
+      "evidence_id": "urban.measured",
+      "heading": "Results: measured traffic",
+      "columns": [
+        "Measurement-free estimator",
+        "Holdout MAE",
+        "95% site-bootstrap interval"
+      ],
+      "rows": [
+        [
+          "Historical mean",
+          "468.13",
+          "314.07–678.99"
+        ],
+        [
+          "Random Forest (combined; selected in training)",
+          "366.41",
+          "273.05–479.15"
+        ],
+        [
+          "Histogram boosting (combined; descriptive)",
+          "348.25",
+          "239.46–487.46"
+        ]
+      ]
+    },
+    {
+      "page": "case-studies/urban-twin.html",
+      "table": 2,
+      "evidence_id": "urban.geo",
+      "heading": "Results: geospatial evaluation",
+      "columns": [
+        "Model / features",
+        "Macro-F1",
+        "Weighted-F1"
+      ],
+      "rows": [
+        [
+          "Random forest / bands",
+          "0.5572 ± 0.0244",
+          "0.9211 ± 0.0023"
+        ],
+        [
+          "Random forest / bands + indices",
+          "0.5573 ± 0.0195",
+          "0.9220 ± 0.0034"
+        ],
+        [
+          "Histogram boosting / bands",
+          "0.5516 ± 0.0114",
+          "0.9176 ± 0.0038"
+        ],
+        [
+          "Histogram boosting / bands + indices",
+          "0.5398 ± 0.0177",
+          "0.9158 ± 0.0028"
+        ]
+      ]
+    },
+    {
+      "page": "case-studies/urban-twin.html",
+      "table": 3,
+      "evidence_id": "urban.sim",
+      "heading": "Results: controlled simulation",
+      "columns": [
+        "Demand",
+        "Genetic algorithm",
+        "Particle swarm",
+        "Equal-budget random"
+      ],
+      "rows": [
+        [
+          "Low",
+          "−3.16 ± 1.65",
+          "−6.26 ± 1.88",
+          "−3.93 ± 2.00"
+        ],
+        [
+          "Medium",
+          "−3.75 ± 1.52",
+          "−4.65 ± 0.86",
+          "−3.11 ± 0.58"
+        ],
+        [
+          "High",
+          "−3.34 ± 1.30",
+          "−3.51 ± 1.05",
+          "−3.96 ± 0.56"
+        ]
+      ]
+    },
+    {
+      "page": "case-studies/trustrag.html",
+      "table": 1,
+      "evidence_id": "trustrag.scope",
+      "heading": "Research question",
+      "columns": [
+        "Evidence type",
+        "Items"
+      ],
+      "rows": [
+        [
+          "Text",
+          "15"
+        ],
+        [
+          "Table",
+          "15"
+        ],
+        [
+          "Figure",
+          "15"
+        ],
+        [
+          "Multi-section",
+          "10"
+        ],
+        [
+          "Unanswerable",
+          "10"
+        ]
+      ]
+    },
+    {
+      "page": "case-studies/trustrag.html",
+      "table": 2,
+      "evidence_id": "trustrag.scope",
+      "heading": "Implementation & scope",
+      "columns": [
+        "Component",
+        "Documented status"
+      ],
+      "rows": [
+        [
+          "BM25, LSA, BM25 + LSA",
+          "Offline smoke-test paths implemented"
+        ],
+        [
+          "Neural dense retrieval",
+          "Adapter implemented; real-model execution required"
+        ],
+        [
+          "Visual MaxSim retrieval",
+          "Adapter implemented; heavy-model verification required"
+        ],
+        [
+          "Neural hybrid retrieval",
+          "Requires real dense-model execution"
+        ],
+        [
+          "Recall@k, MRR, nDCG",
+          "Retrieval metrics implemented"
+        ],
+        [
+          "Answer and abstention metrics",
+          "Implemented for actual generator outputs; not measured in the generator-free smoke test"
+        ],
+        [
+          "Citation agreement",
+          "Gold-page agreement; not claim-level factual grounding"
+        ],
+        [
+          "Human grounding review",
+          "Review template; manual validation pending"
+        ]
+      ]
+    }
+  ],
+  "figure_manifests": [
+    "assets/research-figures/manifest.json",
+    "assets/research-figures/curated/manifest.json"
+  ]
+}

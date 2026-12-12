@@ -10,7 +10,19 @@
       480,
       672
     ],
-    "caption": "Fig. 1 — Validation search trajectories and held-out corruption performance."
+    "caption": "Fig. 1 — Validation search trajectories and held-out corruption performance.",
+    "render": {
+      "method": "PyMuPDF",
+      "scale": 3,
+      "clip_points": [
+        45.61490683229814,
+        262.944,
+        304.0993788819876,
+        425.7792
+      ],
+      "width": 777,
+      "height": 490
+    }
   },
   {
     "path": "assets/research-figures/curated/deepfake-gradcam-qualitative.webp",
@@ -23,7 +35,19 @@
       480,
       410
     ],
-    "caption": "Fig. 2 — Original input, Grad-CAM and WOA post-processing on two held-out examples."
+    "caption": "Fig. 2 — Original input, Grad-CAM and WOA post-processing on two held-out examples.",
+    "render": {
+      "method": "PyMuPDF",
+      "scale": 3,
+      "clip_points": [
+        45.61490683229814,
+        45.6192,
+        304.0993788819876,
+        259.776
+      ],
+      "width": 777,
+      "height": 644
+    }
   },
   {
     "path": "assets/research-figures/curated/interior-point-convergence-trajectories.webp",
@@ -36,7 +60,19 @@
       900,
       900
     ],
-    "caption": "Fig. 1 — Convergence trajectories, duality gap, complementarity and primal iterates for three bounded LPs."
+    "caption": "Fig. 1 — Convergence trajectories, duality gap, complementarity and primal iterates for three bounded LPs.",
+    "render": {
+      "method": "PyMuPDF",
+      "scale": 3,
+      "clip_points": [
+        45.61490683229814,
+        193.248,
+        570.1863354037267,
+        570.24
+      ],
+      "width": 1575,
+      "height": 1132
+    }
   },
   {
     "path": "assets/research-figures/curated/glucose-bmi-outcome-distributions.webp",
@@ -49,7 +85,19 @@
       900,
       865
     ],
-    "caption": "Fig. 1 — Glucose distributions and BMI histograms by diabetes outcome."
+    "caption": "Fig. 1 — Glucose distributions and BMI histograms by diabetes outcome.",
+    "render": {
+      "method": "PyMuPDF",
+      "scale": 3,
+      "clip_points": [
+        45.61490683229814,
+        369.3888,
+        570.1863354037267,
+        548.064
+      ],
+      "width": 1575,
+      "height": 537
+    }
   },
   {
     "path": "assets/research-figures/curated/glucose-bmi-bivariate-scatter.webp",
@@ -62,7 +110,19 @@
       900,
       342
     ],
-    "caption": "Fig. 2 — Age–glucose and BMI–glucose scatter plots, showing substantial group overlap."
+    "caption": "Fig. 2 — Age–glucose and BMI–glucose scatter plots, showing substantial group overlap.",
+    "render": {
+      "method": "PyMuPDF",
+      "scale": 3,
+      "clip_points": [
+        45.61490683229814,
+        44.352,
+        570.1863354037267,
+        216.6912
+      ],
+      "width": 1575,
+      "height": 518
+    }
   },
   {
     "path": "assets/research-figures/bp-adam-p3-image-8.png",
