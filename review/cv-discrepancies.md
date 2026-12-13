@@ -1,5 +1,17 @@
 # CV discrepancy matrix
 
+## Release check · 13 December 2026
+
+**Publication is blocked on the source CVs.** The two portfolio PDFs entered Git as uploads. The earlier portfolio packages contain the PDFs. The editable academic and industry documents found in local preparation folders belong to different applications, including Passau and AMAN. An earlier preparation document contains a different CV. None matched these published documents. A matching source pair or the original Overleaf export is needed to apply the corrections below and validate the rebuilt CVs. Both original PDFs remain recoverable at [the review baseline](https://github.com/Roaa-838/Roaa-838.github.io/tree/55f6f2a826163561992938958ba9e5dc871accdc/assets). Their SHA-256 hashes match the PDF inventory.
+
+**Credential evidence recovered.** IBM awarded Roaa Raafat Nasr the Generative AI Engineering Professional Certificate on 21 October 2026 and the RAG and Agentic AI Professional Certificate on 4 November 2026. Both source PDFs agree with the rendered Coursera records on recipient, title and date. The homepage now links both awards. Their verification URLs and source PDF hashes are in the [manifest](evidence-manifest.json). [IBM Generative AI Engineering](https://www.coursera.org/verify/professional-cert/KH5KA9B5U7AC) · [IBM RAG and Agentic AI](https://www.coursera.org/verify/professional-cert/WJV9WATTKIL1)
+
+The local Machine Learning Specialization certificate uses a shorter recipient name, and its printed credential link opens Coursera’s missing-record page. No matching Deep Learning Specialization credential was located. Both programs retain the training wording.
+
+**Homepage and validation.** Both hero links download the existing PDFs directly. At 390 × 860 they share the contact row at y=379, and the simulation dashboard starts at y=653, the same position recorded before this update. The downloaded bytes match both tracked PDFs at all four test widths. Each document has two pages with selectable text. The static and three-engine browser checks passed. LinkedIn returned HTTP 999 during advisory external validation. [Release validation](release-validation.json)
+
+## Original review findings · 12 December 2026
+
 Reviewed both two-page CVs against the evidence manifest, the thesis and the project snapshots linked below. Page numbers refer to physical PDF pages. Proposed wording is for the owner’s next editable CV revision. The two source PDFs retain their original hashes.
 
 [Academic CV](../assets/Roaa_Raafat_Academic_CV.pdf) · [Industry CV](../assets/Roaa_Raafat_Industry_CV.pdf) · [Evidence manifest](evidence-manifest.json)

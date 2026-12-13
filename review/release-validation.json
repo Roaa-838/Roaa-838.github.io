@@ -1,0 +1,139 @@
+{
+  "review_baseline": "55f6f2a826163561992938958ba9e5dc871accdc",
+  "date": "2026-12-13",
+  "static": {
+    "html_files": 23,
+    "internal_references": 486,
+    "pdfs": 8,
+    "evidence_records": 37,
+    "failures": [],
+    "external_unconfirmed": {},
+    "external": {}
+  },
+  "browsers": {
+    "chromium": {
+      "version": "159.0.8154.58",
+      "widths": [
+        320,
+        390,
+        768,
+        1440
+      ],
+      "pages": 17,
+      "images_checked": 104,
+      "media_checks": 3,
+      "video_metadata": {
+        "supported": true,
+        "width": 1680,
+        "height": 720,
+        "seconds": 60.666667
+      },
+      "axe": true,
+      "functional_failures": [],
+      "axe_violations": []
+    },
+    "firefox": {
+      "version": "162.0",
+      "widths": [
+        320,
+        390,
+        768,
+        1440
+      ],
+      "pages": 17,
+      "images_checked": 104,
+      "media_checks": 3,
+      "video_metadata": {
+        "supported": true,
+        "width": 1680,
+        "height": 720,
+        "seconds": 60.666992
+      },
+      "axe": false,
+      "functional_failures": [],
+      "axe_violations": []
+    },
+    "webkit": {
+      "version": "27.2",
+      "widths": [
+        320,
+        390,
+        768,
+        1440
+      ],
+      "pages": 17,
+      "images_checked": 104,
+      "media_checks": 3,
+      "video_metadata": {
+        "supported": true,
+        "width": 1680,
+        "height": 720,
+        "seconds": 60.692
+      },
+      "axe": false,
+      "functional_failures": [],
+      "axe_violations": []
+    }
+  },
+  "downloads": {
+    "320": {
+      "Academic": {
+        "top": 503,
+        "page_count": 2,
+        "sha256": "20932b11461cfc4b866510b162c19c66e6e03dba7cc60d76b5b2f589f38667fc"
+      },
+      "Industry": {
+        "top": 503,
+        "page_count": 2,
+        "sha256": "93dec8e9126dae59ff6abf93de3abc5e026e9d04dab1c5ceddd17b994eaad513"
+      },
+      "dashboard_top": 859
+    },
+    "390": {
+      "Academic": {
+        "top": 379,
+        "page_count": 2,
+        "sha256": "20932b11461cfc4b866510b162c19c66e6e03dba7cc60d76b5b2f589f38667fc"
+      },
+      "Industry": {
+        "top": 379,
+        "page_count": 2,
+        "sha256": "93dec8e9126dae59ff6abf93de3abc5e026e9d04dab1c5ceddd17b994eaad513"
+      },
+      "dashboard_top": 653
+    },
+    "768": {
+      "Academic": {
+        "top": 391,
+        "page_count": 2,
+        "sha256": "20932b11461cfc4b866510b162c19c66e6e03dba7cc60d76b5b2f589f38667fc"
+      },
+      "Industry": {
+        "top": 391,
+        "page_count": 2,
+        "sha256": "93dec8e9126dae59ff6abf93de3abc5e026e9d04dab1c5ceddd17b994eaad513"
+      },
+      "dashboard_top": 724
+    },
+    "1440": {
+      "Academic": {
+        "top": 448,
+        "page_count": 2,
+        "sha256": "20932b11461cfc4b866510b162c19c66e6e03dba7cc60d76b5b2f589f38667fc"
+      },
+      "Industry": {
+        "top": 448,
+        "page_count": 2,
+        "sha256": "93dec8e9126dae59ff6abf93de3abc5e026e9d04dab1c5ceddd17b994eaad513"
+      },
+      "dashboard_top": 742
+    }
+  },
+  "external": {
+    "targets": 59,
+    "unconfirmed": {
+      "https://www.linkedin.com/in/Roaa-Raafat": 999
+    }
+  },
+  "cv_sources": "Matching editable originals not located. Existing published PDFs retained."
+}

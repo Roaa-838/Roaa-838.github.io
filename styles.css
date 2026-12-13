@@ -209,7 +209,7 @@ summary { color: var(--green); cursor: pointer; padding: .35rem 0; font-weight: 
   .home-hero .degree { margin-bottom: .4rem; }
   .home-hero .description { line-height: 1.45; font-size: .95rem; }
   .home-hero .actions { margin-top: .6rem; }
-  .profile-links { margin-top: .4rem; }
+  .profile-links { margin-top: .4rem; column-gap: .7rem; }
   .selected-work .section-head { margin-bottom: .8rem; }
   .thesis-feature { display: flex; flex-direction: column; align-items: stretch; gap: .4rem; }
   .thesis-copy { display: contents; }

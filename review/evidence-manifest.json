@@ -102,8 +102,8 @@
     {
       "id": "profile.training",
       "project": "profile",
-      "claim": "Machine Learning and Deep Learning specializations and IBM generative AI and agentic AI training are listed in the CVs.",
-      "scope": "Training listed; issuer verification absent",
+      "claim": "The academic CV lists the Machine Learning and Deep Learning specializations as training.",
+      "scope": "CV-listed training. The local Machine Learning certificate has an unresolved public verification link. No matching Deep Learning Specialization credential was located.",
       "sources": [
         {
           "artifact": "assets/Roaa_Raafat_Academic_CV.pdf",
@@ -111,6 +111,26 @@
             2
           ],
           "locator": "Professional Development"
+        }
+      ]
+    },
+    {
+      "id": "profile.ibm-credentials",
+      "project": "profile",
+      "claim": "IBM awarded Roaa Raafat Nasr Professional Certificates in IBM Generative AI Engineering on 21 October 2026 and IBM RAG and Agentic AI on 4 November 2026.",
+      "scope": "Award titles and dates checked against the original issuer PDFs and public owner-specific Coursera records on 13 December 2026.",
+      "sources": [
+        {
+          "artifact": "https://www.coursera.org/verify/professional-cert/WJV9WATTKIL1",
+          "locator": "IBM RAG and Agentic AI credential",
+          "issued": "2026-11-04",
+          "local_certificate_sha256": "cc8cb1f74be418bd821534acb65f078dc3088cab353127564b8b9c202984bece"
+        },
+        {
+          "artifact": "https://www.coursera.org/verify/professional-cert/KH5KA9B5U7AC",
+          "locator": "IBM Generative AI Engineering credential",
+          "issued": "2026-10-21",
+          "local_certificate_sha256": "c0871165cc771d4a7bc63f6273a07928d6b3f1b092bcdac2fd57c1d8030f7f3b"
         }
       ]
     },
