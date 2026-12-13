@@ -1,0 +1,58 @@
+% Reconstructed from the portfolio PDF at 0a37a28. Build with pdfLaTeX.
+\documentclass[11pt,a4paper]{article}
+\usepackage{cv-layout}
+\hypersetup{pdftitle={Roaa Raafat Nasr - Academic CV},pdfauthor={Roaa Raafat Nasr}}
+\begin{document}
+\cvheader{Academic CV \enspace|\enspace Machine learning and scientific computing}
+
+\cvsection{Research interests}
+How reliably do models transfer across data sources? How do retrieval metrics relate to the evidence behind an answer? I study these questions through controlled comparisons, statistical inference and numerical optimization.
+
+\cvsection{Education}
+\entry{B.Sc. in Data Science and Artificial Intelligence}{2022--June 2026}
+University of Science and Technology, Zewail City, Egypt. CGPA \textbf{3.1/4.0}. Completed 132 institutional credit hours in an English-medium program.
+\par Provost's Honors Roll, Fall 2022 (term GPA 3.6857/4.0).
+\itemline{Selected coursework}{Linear algebra, probability and statistics, statistical inference, linear and nonlinear programming, nature-inspired computation, AI interpretability, machine learning, deep learning, computer vision, speech recognition and algorithms.}
+
+\cvsection{Bachelor's thesis}
+\entry{SUMOFlowAI: Adaptive signal control in Cairo}{2025--2026}
+Three-student thesis supervised by Dr. Mohamed Maher Ata.
+\reportlink{SUMOFlowAI_Thesis}{Thesis} \enspace|\enspace
+\href{https://github.com/ranna-waleed/sumoflow-ai-traffic-optimization}{Code}
+\par Tested whether adaptive control reduced waiting time and emissions relative to fixed-time signals in a SUMO reconstruction of El-Tahrir Square.
+\par Trained the RetinaNet detector and a 30-second BiLSTM flow predictor, prepared synthetic annotations, corrected detector split leakage, and built the live simulation view. Configured traffic zones and output devices. Tracked experiments with MLflow and versioned artifacts with DVC.
+\par The team shared DQN training and evaluation. Across four simulated profiles, the unweighted mean of the profile-level changes was $-$25.2\% for waiting time and $-$17.9\% for CO2 emissions. Midday waiting time increased 17.3\%.
+
+\cvsection{Collaborative undergraduate research}
+\entry{\reportlink{Deepfake_Optimization_and_Explainability}{Deepfake detection under distribution shift}}{December 2025}
+With Mariam Zakary. Designed matched-budget searches on 7,000 deduplicated CIFAKE images. Implemented annealing, tabu search, hill climbing, particle swarm, ant-colony selection and cuckoo tuning, and optimized Grad-CAM, LIME and SHAP explanations.
+\par On a clean 1,000-image holdout, mean accuracy across three seeds was 88.13\% for simulated annealing and 86.77\% for the default CNN. BigGAN transfer reached 47.50\% balanced accuracy. Ant-colony selection underperformed a matched-size random control.
+\entry{\reportlink{Primal_Dual_Interior_Point_Algorithms}{Primal--dual interior-point methods for linear programming}}{December 2025}
+With Nehal Mohamed. Constructed benchmarks and analytic dual certificates. Implemented fixed and adaptive centering and Mehrotra predictor--corrector using a common stopping rule, with SciPy HiGHS as a reference. On four bounded problems, the adaptive methods took 5--11 updates versus 48--63 for fixed centering. Divergence guards did not reliably classify pathological cases.
+
+\newpage
+\cvsection{Collaborative undergraduate research (continued)}
+\entry{\reportlink{BP_Adam}{BP-Adam: Local learning with fixed random feedback}}{December 2025}
+Formulated an error-modulated local update with Adam moments and implemented layer-wise training. Ran 24 CIFAR-10 experiments across eight conditions and three seeds. With fixed feedback, mean test accuracy for Adam was 42.50\% on the MLP and 49.65\% on the CNN. The effect of optimizer choice depended on architecture.
+\entry{\reportlink{Loan_Default_Prediction_Explainability}{Loan-default prediction and target leakage}}{May 2025}
+Led interpretation across 12 configurations on 50,000 LendingClub records using SHAP, LIME, permutation importance, the Friedman H-statistic, partial dependence, ICE and surrogate trees. A post-origination debt-settlement flag compromised the tuned random forest's reported 82.72\% pre-ablation accuracy.
+\entry{\reportlink{Glucose_BMI_Diabetes_Statistical_Inference}{Glucose, BMI and diabetes status}}{December 2024}
+Cleaned 768 Pima records, recoded physiologically implausible zeros, and used Welch tests, multiplicity correction and bootstrap correlations. Across 752 complete glucose--BMI pairs, pooled $r=0.233$ (95\% CI 0.169--0.299). The analysis estimates association in this cohort.
+
+\cvsection{Research software}
+\entry{\href{https://github.com/Roaa-838/TrustRAG-Bench}{TrustRAG-Bench}}{2026}
+Built an offline comparison of BM25, latent semantic analysis (LSA) and hybrid retrieval over 65 synthetic questions and eight fictional PDFs. Implemented Recall@k, MRR, nDCG, answer and abstention scoring. Designed retrieval-depth and evidence-removal ablations. Real-document evaluation and human review of claim grounding remain open.
+\entry{\href{https://github.com/Roaa-838/Multimodal-RAG}{Multimodal document retrieval}}{2026}
+Implemented visual page retrieval with the ColPali-family ColQwen2 model, using multi-vector embeddings and exact in-memory MaxSim ranking. Integrated Gemini page citations, Streamlit and offline model loading. The eight-query fixture lacks gold evidence pages.
+\itemline{\href{https://github.com/Roaa-838/INCF-AStats-cli-prototype}{AStats}}{Built assumption-aware routing across 11 tests, with effect sizes, post-hoc comparisons, multiplicity correction and human overrides. All eight synthetic routing scenarios passed.}
+\itemline{\href{https://github.com/Roaa-838/NIU-movement-segmentation-poc}{Movement segmentation}}{Refactored the results API loader to read xarray metadata and load Zarr masks on demand. Demonstrated on an 842-frame worm track.}
+
+\cvsection{Experience and tools}
+\entry{Data Science and Machine Learning Intern, GTC (remote)}{Summer 2025}
+Contributed to data checks, CNN/ResNet-50/ViT comparison, reporting and Streamlit inference for a seven-person team studying ten satellite land-cover classes during a one-month internship.
+\par \textbf{Tools.} Python, SQL, C++, Java, PyTorch, TensorFlow/Keras, scikit-learn, NumPy, pandas, SciPy, Git, Docker and FastAPI. Retrieval and agent tooling includes LangChain, CrewAI and Ollama.
+
+\cvsection{Professional development}
+\credentials
+\languages
+\end{document}

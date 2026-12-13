@@ -19,6 +19,33 @@ jobs:
       - run: python -m pip install -r requirements.txt
       - run: python tools/sync_evidence.py --check
       - run: python tools/validate.py
+      - run: python tools/validate_cvs.py
+
+  cv-rebuild:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - name: Install the LaTeX toolchain
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends texlive-latex-base texlive-latex-recommended lmodern
+      - name: Rebuild and compare both CVs
+        run: |
+          mkdir "$RUNNER_TEMP/cvs"
+          cd cv-source
+          for src in Roaa_Raafat_*_CV.tex; do
+            for pass in 1 2; do
+              pdflatex -no-shell-escape -halt-on-error -interaction=nonstopmode -output-directory="$RUNNER_TEMP/cvs" "$src"
+            done
+          done
+          if grep -E 'Overfull|Missing character' "$RUNNER_TEMP/cvs/"*.log; then exit 1; fi
+          cd ..
+          python tools/validate_cvs.py --pdf-dir "$RUNNER_TEMP/cvs" --compare assets
 
   pages-preview:
     runs-on: ubuntu-24.04
@@ -30,10 +57,10 @@ jobs:
           destination: ./_site
       - name: Check the publication file set
         run: |
-          for path in index.html engineering.html research.html case-studies/sumoflow.html assets/roaa-portfolio-social.jpg; do
+          for path in index.html engineering.html research.html case-studies/sumoflow.html assets/roaa-portfolio-social.jpg assets/Roaa_Raafat_Academic_CV.pdf assets/Roaa_Raafat_Industry_CV.pdf; do
             test -s "_site/$path" || exit 1
           done
-          for path in review tools requirements.txt README.md DEPLOYMENT.md; do
+          for path in cv-source review tools requirements.txt README.md DEPLOYMENT.md; do
             test ! -e "_site/$path" || exit 1
           done
 

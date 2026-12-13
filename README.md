@@ -33,3 +33,5 @@ The [implementation report](review/implementation-report.md) includes screenshot
 The [PR workflow](.github/workflows/portfolio-review.yml) checks static HTML, internal links and evidence before running a three-engine browser matrix. External URLs run separately as an advisory job. The browser logs record image decoding, the first viewport at 390px and native video metadata where the engine supports H.264.
 
 The [final refinement report](review/final-refinement.md) includes the local Lighthouse measurements, screenshot comparisons and [proposed CV corrections](review/cv-discrepancies.md).
+
+The [editable portfolio CVs](cv-source/README.md) are maintained in LaTeX. [The reconstruction review](review/cv-reconstruction.md) maps the previous content to the new editions.

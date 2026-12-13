@@ -43,11 +43,81 @@
     },
     {
       "path": "assets/Roaa_Raafat_Academic_CV.pdf",
-      "sha256": "20932b11461cfc4b866510b162c19c66e6e03dba7cc60d76b5b2f589f38667fc"
+      "sha256": "01d95e73e1211385e056bc8857938fba724a964068c009148d13ef9d8fd4a0af",
+      "reconstructed_from": {
+        "commit": "0a37a2815a4828d7fbedacda65c68106f033aa06",
+        "sha256": "20932b11461cfc4b866510b162c19c66e6e03dba7cc60d76b5b2f589f38667fc"
+      },
+      "editable_source": "cv-source/Roaa_Raafat_Academic_CV.tex",
+      "page_claims": [
+        [
+          "profile.education",
+          "sumo.design",
+          "sumo.traffic",
+          "sumo.ownership",
+          "deepfake.design",
+          "deepfake.results",
+          "deepfake.ownership",
+          "deepfake.explanations",
+          "ip.results",
+          "ip.method-owner"
+        ],
+        [
+          "bp.results",
+          "bp.method-owner",
+          "loan.results",
+          "loan.ownership",
+          "glucose.results",
+          "glucose.ownership",
+          "trustrag.scope",
+          "multimodal.system",
+          "multimodal.ownership",
+          "astats.scope",
+          "movement.scope",
+          "profile.skills",
+          "profile.experience",
+          "profile.ibm-credentials",
+          "profile.training"
+        ]
+      ]
     },
     {
       "path": "assets/Roaa_Raafat_Industry_CV.pdf",
-      "sha256": "93dec8e9126dae59ff6abf93de3abc5e026e9d04dab1c5ceddd17b994eaad513"
+      "sha256": "625f1750c021383a880cb3043fc56f2fd2b8ca13e0a24c9ba291882bf3178e98",
+      "reconstructed_from": {
+        "commit": "0a37a2815a4828d7fbedacda65c68106f033aa06",
+        "sha256": "93dec8e9126dae59ff6abf93de3abc5e026e9d04dab1c5ceddd17b994eaad513"
+      },
+      "editable_source": "cv-source/Roaa_Raafat_Industry_CV.tex",
+      "page_claims": [
+        [
+          "multimodal.system",
+          "multimodal.ownership",
+          "trustrag.scope",
+          "comment.ownership",
+          "comment.run",
+          "knowledge.scope",
+          "profile.experience",
+          "profile.skills"
+        ],
+        [
+          "sumo.design",
+          "sumo.traffic",
+          "sumo.ownership",
+          "urban.measured",
+          "urban.ownership",
+          "cxr.scope",
+          "astats.scope",
+          "movement.scope",
+          "deepfake.results",
+          "deepfake.ownership",
+          "loan.results",
+          "loan.ownership",
+          "profile.education",
+          "profile.ibm-credentials",
+          "profile.training"
+        ]
+      ]
     },
     {
       "path": "assets/SUMOFlowAI_Thesis.pdf",
@@ -58,8 +128,8 @@
     {
       "id": "profile.education",
       "project": "profile",
-      "claim": "B.Sc. Data Science and Artificial Intelligence, Zewail City, 2022–2026; June 2026 award; Fall 2022 Provost’s Honors Roll.",
-      "scope": "CV-reported education",
+      "claim": "B.Sc. Data Science and Artificial Intelligence, Zewail City, 2022–2026; June 2026 award; Fall 2022 Provost’s Honors Roll. CGPA 3.1/4.0 (3.0883/4.0000 rounded to one decimal).",
+      "scope": "Education and CGPA checked against the issued English degree certificate and official transcript. No institutional 87/100 equivalence was established.",
       "sources": [
         {
           "artifact": "assets/Roaa_Raafat_Academic_CV.pdf",
@@ -71,7 +141,7 @@
         {
           "artifact": "assets/Roaa_Raafat_Industry_CV.pdf",
           "pages": [
-            1
+            2
           ],
           "locator": "Education"
         }
@@ -95,7 +165,7 @@
           "pages": [
             2
           ],
-          "locator": "Research Experience"
+          "locator": "Experience and tools"
         }
       ]
     },
@@ -131,6 +201,20 @@
           "locator": "IBM Generative AI Engineering credential",
           "issued": "2026-10-21",
           "local_certificate_sha256": "c0871165cc771d4a7bc63f6273a07928d6b3f1b092bcdac2fd57c1d8030f7f3b"
+        },
+        {
+          "artifact": "assets/Roaa_Raafat_Academic_CV.pdf",
+          "pages": [
+            2
+          ],
+          "locator": "Professional development"
+        },
+        {
+          "artifact": "assets/Roaa_Raafat_Industry_CV.pdf",
+          "pages": [
+            2
+          ],
+          "locator": "Professional development"
         }
       ]
     },

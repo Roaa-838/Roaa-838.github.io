@@ -86,6 +86,18 @@ def check_site(external=False):
     with Image.open(ROOT / urlsplit(social).path.lstrip("/")) as card:
         if card.size != (1200, 630):
             failures.append("Unexpected social preview dimensions")
+    known_claims = {record["id"] for record in manifest["claims"]}
+    for item in manifest["pdf_inventory"]:
+        if "editable_source" not in item:
+            continue
+        if not (ROOT / item["editable_source"]).is_file():
+            failures.append(f"Missing CV source: {item['editable_source']}")
+        with pymupdf.open(ROOT / item["path"]) as cv:
+            claim_pages = item["page_claims"]
+            if len(cv) != len(claim_pages) or any(set(page) - known_claims for page in claim_pages):
+                failures.append(f"Invalid CV page-to-evidence mapping: {item['path']}")
+            for page in cv:
+                urls.update(link["uri"] for link in page.get_links() if link.get("uri", "").startswith("https://"))
     for snapshot in manifest["table_index"]:
         table = documents[ROOT / snapshot["page"]].select("table")[snapshot["table"] - 1]
         actual = [[cell.get_text(" ", strip=True) for cell in row.select("th, td")]

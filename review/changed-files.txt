@@ -4,6 +4,8 @@ M	DEPLOYMENT.md
 M	README.md
 A	_config.yml
 D	apply_portfolio.py
+M	assets/Roaa_Raafat_Academic_CV.pdf
+M	assets/Roaa_Raafat_Industry_CV.pdf
 A	assets/code-commenter-architecture-preview.webp
 A	assets/cxr-architecture-preview.webp
 A	assets/movement-frame0.webp
@@ -35,6 +37,10 @@ M	case-studies/multimodal.html
 M	case-studies/sumoflow.html
 M	case-studies/trustrag.html
 M	case-studies/urban-twin.html
+A	cv-source/README.md
+A	cv-source/Roaa_Raafat_Academic_CV.tex
+A	cv-source/Roaa_Raafat_Industry_CV.tex
+A	cv-source/cv-layout.sty
 A	engineering.html
 M	index.html
 M	requirements.txt
@@ -43,6 +49,7 @@ A	review/changed-files.txt
 A	review/chrome-final.json
 A	review/chrome.json
 A	review/cv-discrepancies.md
+A	review/cv-reconstruction.md
 A	review/evidence-manifest.json
 A	review/external-final.json
 A	review/final-refinement.md
@@ -52,6 +59,7 @@ A	review/implementation-report.md
 A	review/lighthouse-final.json
 A	review/links.json
 A	review/refinement-changed-files.txt
+A	review/release-validation.json
 A	review/screenshots/after-home-1440.png
 A	review/screenshots/after-home-390.png
 A	review/screenshots/after-research-1440.png
@@ -86,3 +94,4 @@ A	tools/browser_check.py
 A	tools/render_figures.py
 A	tools/sync_evidence.py
 A	tools/validate.py
+A	tools/validate_cvs.py
