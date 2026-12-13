@@ -1,0 +1,14 @@
+{
+  "browser": "firefox",
+  "version": "162.0",
+  "widths": [
+    320,
+    390,
+    768,
+    1440
+  ],
+  "pages": 17,
+  "axe": false,
+  "functional_failures": [],
+  "axe_violations": []
+}

@@ -1,0 +1,36 @@
+% Shared typography and contact details for the reconstructed portfolio CVs.
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{cv-layout}
+\RequirePackage[T1]{fontenc}
+\RequirePackage[utf8]{inputenc}
+\RequirePackage{lmodern}
+\RequirePackage[a4paper,left=18mm,right=18mm,top=16mm,bottom=18mm,footskip=8mm]{geometry}
+\RequirePackage[hidelinks,unicode]{hyperref}
+\input{glyphtounicode}
+\pdfgentounicode=1
+\urlstyle{same}
+\pagestyle{plain}
+\raggedright
+\raggedbottom
+\setlength{\parindent}{0pt}
+\linespread{1.07}\setlength{\parskip}{3pt}
+\hyphenpenalty=7000
+\exhyphenpenalty=7000
+\newcommand{\cvheader}[1]{%
+  {\fontsize{23}{25}\selectfont\bfseries Roaa Raafat Nasr\par}
+  {\large #1\par}
+  Egypt \enspace|\enspace
+  \href{mailto:roaaraafatzahran2003@gmail.com}{roaaraafatzahran2003@gmail.com} \enspace|\enspace
+  \href{https://roaa-838.github.io/}{Portfolio} \enspace|\enspace
+  \href{https://github.com/Roaa-838}{GitHub} \enspace|\enspace
+  \href{https://www.linkedin.com/in/Roaa-Raafat}{LinkedIn}\par}
+\newcommand{\cvsection}[1]{\par\addvspace{9pt}{\large\bfseries #1\par}\nobreak\vspace{1pt}\hrule\nobreak\vspace{3pt}}
+\newcommand{\entry}[2]{\par\addvspace{6pt}\textbf{#1}\hfill{\small #2}\par\nobreak}
+\newcommand{\itemline}[2]{\par\textbf{#1.} #2\par}
+\newcommand{\reportlink}[2]{\href{https://roaa-838.github.io/assets/#1.pdf}{#2}}
+\newcommand{\credentials}{%
+  \href{https://www.coursera.org/verify/professional-cert/WJV9WATTKIL1}{IBM RAG and Agentic AI} \hfill 4 November 2026\par
+  \href{https://www.coursera.org/verify/professional-cert/KH5KA9B5U7AC}{IBM Generative AI Engineering} \hfill 21 October 2026\par
+  IBM Professional Certificates awarded through Coursera.\par
+  \textbf{Additional training.} Machine Learning Specialization and Deep Learning Specialization.\par}
+\newcommand{\languages}{\textbf{Languages.} Arabic (native), English (fluent), French (intermediate, self-assessed), German (beginner).}

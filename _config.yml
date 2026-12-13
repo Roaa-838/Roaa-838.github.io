@@ -1,0 +1,8 @@
+# Repository-only material excluded by GitHub Pages' branch-based Jekyll build.
+exclude:
+  - cv-source/
+  - review/
+  - tools/
+  - requirements.txt
+  - README.md
+  - DEPLOYMENT.md

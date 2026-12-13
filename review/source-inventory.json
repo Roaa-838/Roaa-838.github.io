@@ -1,0 +1,1163 @@
+{
+  "baseline": "e7aec00",
+  "files": [
+    {
+      "path": "DEPLOYMENT.md"
+    },
+    {
+      "path": "README.md"
+    },
+    {
+      "path": "apply_portfolio.py"
+    },
+    {
+      "path": "assets/BP_Adam.pdf",
+      "pages": 5,
+      "page_index": [
+        {
+          "page": 1,
+          "text_characters": 4644,
+          "images": 0,
+          "source_labels": []
+        },
+        {
+          "page": 2,
+          "text_characters": 4383,
+          "images": 0,
+          "source_labels": [
+            "TABLE I"
+          ]
+        },
+        {
+          "page": 3,
+          "text_characters": 2134,
+          "images": 3,
+          "source_labels": [
+            "Fig. 1. Validation accuracy trajectories over 20 epochs across MLP and CNN configurations on CIFAR-10. Solid lines show seed means across seeds 11, 22,",
+            "TABLE II",
+            "TABLE III",
+            "Fig. 2.",
+            "Fig. 3."
+          ]
+        },
+        {
+          "page": 4,
+          "text_characters": 5590,
+          "images": 0,
+          "source_labels": [
+            "TABLE IV",
+            "AUTHOR CONTRIBUTIONS"
+          ]
+        },
+        {
+          "page": 5,
+          "text_characters": 654,
+          "images": 0,
+          "source_labels": []
+        }
+      ]
+    },
+    {
+      "path": "assets/Deepfake_Optimization_and_Explainability.pdf",
+      "pages": 6,
+      "page_index": [
+        {
+          "page": 1,
+          "text_characters": 5251,
+          "images": 0,
+          "source_labels": []
+        },
+        {
+          "page": 2,
+          "text_characters": 5859,
+          "images": 0,
+          "source_labels": [
+            "TABLE I"
+          ]
+        },
+        {
+          "page": 3,
+          "text_characters": 5919,
+          "images": 0,
+          "source_labels": []
+        },
+        {
+          "page": 4,
+          "text_characters": 4465,
+          "images": 0,
+          "source_labels": [
+            "TABLE II",
+            "TABLE III",
+            "Fig. 1. Validation balanced accuracy trajectories across candidate evaluations",
+            "TABLE IV",
+            "TABLE V"
+          ]
+        },
+        {
+          "page": 5,
+          "text_characters": 5141,
+          "images": 6,
+          "source_labels": [
+            "Fig. 2.",
+            "AUTHOR CONTRIBUTIONS"
+          ]
+        },
+        {
+          "page": 6,
+          "text_characters": 4522,
+          "images": 0,
+          "source_labels": []
+        }
+      ]
+    },
+    {
+      "path": "assets/Glucose_BMI_Diabetes_Statistical_Inference.pdf",
+      "pages": 4,
+      "page_index": [
+        {
+          "page": 1,
+          "text_characters": 4763,
+          "images": 0,
+          "source_labels": []
+        },
+        {
+          "page": 2,
+          "text_characters": 5474,
+          "images": 0,
+          "source_labels": [
+            "TABLE I"
+          ]
+        },
+        {
+          "page": 3,
+          "text_characters": 2957,
+          "images": 0,
+          "source_labels": [
+            "TABLE II",
+            "TABLE III",
+            "Fig. 1. Distributions of plasma glucose (violin and boxplots) and BMI (within-group percentage histograms with common bin widths) stratified by diabetes",
+            "TABLE IV"
+          ]
+        },
+        {
+          "page": 4,
+          "text_characters": 3018,
+          "images": 0,
+          "source_labels": [
+            "Fig. 2. Bivariate scatter distributions of age versus glucose and BMI versus glucose across available complete pairs, illustrating substantial overlap between",
+            "AUTHOR CONTRIBUTIONS"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "assets/Loan_Default_Prediction_Explainability.pdf",
+      "pages": 5,
+      "page_index": [
+        {
+          "page": 1,
+          "text_characters": 5068,
+          "images": 0,
+          "source_labels": []
+        },
+        {
+          "page": 2,
+          "text_characters": 5338,
+          "images": 0,
+          "source_labels": [
+            "TABLE I"
+          ]
+        },
+        {
+          "page": 3,
+          "text_characters": 5762,
+          "images": 0,
+          "source_labels": []
+        },
+        {
+          "page": 4,
+          "text_characters": 1812,
+          "images": 4,
+          "source_labels": [
+            "Fig. 1. SHAP summary plots illustrating feature impact magnitude and directionality for (a) Random Forest and (b) Decision Tree.",
+            "Fig. 2.",
+            "AUTHOR CONTRIBUTIONS",
+            "Fig. 3."
+          ]
+        },
+        {
+          "page": 5,
+          "text_characters": 2022,
+          "images": 0,
+          "source_labels": []
+        }
+      ]
+    },
+    {
+      "path": "assets/Primal_Dual_Interior_Point_Algorithms.pdf",
+      "pages": 4,
+      "page_index": [
+        {
+          "page": 1,
+          "text_characters": 4416,
+          "images": 0,
+          "source_labels": []
+        },
+        {
+          "page": 2,
+          "text_characters": 4642,
+          "images": 0,
+          "source_labels": [
+            "TABLE I"
+          ]
+        },
+        {
+          "page": 3,
+          "text_characters": 4223,
+          "images": 0,
+          "source_labels": [
+            "AUTHOR CONTRIBUTIONS"
+          ]
+        },
+        {
+          "page": 4,
+          "text_characters": 943,
+          "images": 0,
+          "source_labels": [
+            "Fig. 1. Convergence trajectories from initialization to the 10−8 stopping criterion across the Simple LP (top row), Machine Scheduling LP (middle row),"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "assets/Roaa_Raafat_Academic_CV.pdf",
+      "pages": 2,
+      "page_index": [
+        {
+          "page": 1,
+          "text_characters": 3433,
+          "images": 0,
+          "source_labels": []
+        },
+        {
+          "page": 2,
+          "text_characters": 3899,
+          "images": 0,
+          "source_labels": []
+        }
+      ]
+    },
+    {
+      "path": "assets/Roaa_Raafat_Industry_CV.pdf",
+      "pages": 2,
+      "page_index": [
+        {
+          "page": 1,
+          "text_characters": 3203,
+          "images": 0,
+          "source_labels": []
+        },
+        {
+          "page": 2,
+          "text_characters": 2589,
+          "images": 0,
+          "source_labels": []
+        }
+      ]
+    },
+    {
+      "path": "assets/SUMOFlowAI_Thesis.pdf",
+      "pages": 84,
+      "page_index": [
+        {
+          "page": 1,
+          "text_characters": 584,
+          "images": 1,
+          "source_labels": []
+        },
+        {
+          "page": 2,
+          "text_characters": 15,
+          "images": 0,
+          "source_labels": []
+        },
+        {
+          "page": 3,
+          "text_characters": 1724,
+          "images": 0,
+          "source_labels": []
+        },
+        {
+          "page": 4,
+          "text_characters": 1718,
+          "images": 0,
+          "source_labels": []
+        },
+        {
+          "page": 5,
+          "text_characters": 4894,
+          "images": 0,
+          "source_labels": [
+            "Chapter 1: Introduction...........................................................................................................10",
+            "Chapter 2: Market Visibility and Business Case......................................................................14",
+            "Chapter 3: Literature Review and Needed Background...........................................................18",
+            "Chapter 4: System Design........................................................................................................23",
+            "Chapter 5: Implementation Details.......................................................................................... 37"
+          ]
+        },
+        {
+          "page": 6,
+          "text_characters": 4975,
+          "images": 0,
+          "source_labels": [
+            "Chapter 6: Testing and Evaluation........................................................................................... 57",
+            "Chapter 7: Results and Discussion...........................................................................................64",
+            "Chapter 8: Ethics, Compliance, and Standards........................................................................ 71",
+            "Chapter 9: Conclusions and Future Work................................................................................ 74",
+            "Appendix A: User Guide..........................................................................................................79",
+            "Appendix B: Supplementary Materials....................................................................................84"
+          ]
+        },
+        {
+          "page": 7,
+          "text_characters": 2432,
+          "images": 0,
+          "source_labels": [
+            "Chapter 1: Introduction"
+          ]
+        },
+        {
+          "page": 8,
+          "text_characters": 1772,
+          "images": 0,
+          "source_labels": []
+        },
+        {
+          "page": 9,
+          "text_characters": 1968,
+          "images": 0,
+          "source_labels": []
+        },
+        {
+          "page": 10,
+          "text_characters": 887,
+          "images": 0,
+          "source_labels": [
+            "Chapter 2 covers the market context and business case. Chapter 3 reviews related literature.",
+            "Chapter 4 presents the system design. Chapter 5 goes through the implementation details.",
+            "Chapter 6 describes the testing and evaluation approach. Chapter 7 discusses the results.",
+            "Chapter 8 covers ethics and compliance. Chapter 9 wraps up with conclusions and future"
+          ]
+        },
+        {
+          "page": 11,
+          "text_characters": 2164,
+          "images": 0,
+          "source_labels": [
+            "Chapter 2: Market Visibility and Business Case"
+          ]
+        },
+        {
+          "page": 12,
+          "text_characters": 2287,
+          "images": 0,
+          "source_labels": [
+            "Table 2.1: Competitive comparison between SUMOFlow AI and existing MENA ITS solutions"
+          ]
+        },
+        {
+          "page": 13,
+          "text_characters": 2276,
+          "images": 0,
+          "source_labels": []
+        },
+        {
+          "page": 14,
+          "text_characters": 450,
+          "images": 0,
+          "source_labels": []
+        },
+        {
+          "page": 15,
+          "text_characters": 2525,
+          "images": 0,
+          "source_labels": [
+            "Chapter 3: Literature Review and Needed Background"
+          ]
+        },
+        {
+          "page": 16,
+          "text_characters": 2493,
+          "images": 0,
+          "source_labels": []
+        },
+        {
+          "page": 17,
+          "text_characters": 2187,
+          "images": 0,
+          "source_labels": []
+        },
+        {
+          "page": 18,
+          "text_characters": 2312,
+          "images": 0,
+          "source_labels": [
+            "Table 3.1: How SUMOFlow AI compares to typical prior work in this area"
+          ]
+        },
+        {
+          "page": 19,
+          "text_characters": 50,
+          "images": 0,
+          "source_labels": []
+        },
+        {
+          "page": 20,
+          "text_characters": 1780,
+          "images": 0,
+          "source_labels": [
+            "Chapter 4: System Design",
+            "Table 4.1: SUMOFlow AI pipeline layers and update intervals"
+          ]
+        },
+        {
+          "page": 21,
+          "text_characters": 210,
+          "images": 2,
+          "source_labels": [
+            "Figure 4.1: OpenStreetMap export coordinates for El-Tahrir Square bounding box",
+            "Figure 4.2: El-Tahrir Square road network as rendered in OpenStreetMap"
+          ]
+        },
+        {
+          "page": 22,
+          "text_characters": 1079,
+          "images": 1,
+          "source_labels": [
+            "Figure 4.3: Satellite view of El-Tahrir Square (Google Earth) used for lane count verification"
+          ]
+        },
+        {
+          "page": 23,
+          "text_characters": 1997,
+          "images": 0,
+          "source_labels": []
+        },
+        {
+          "page": 24,
+          "text_characters": 2040,
+          "images": 0,
+          "source_labels": []
+        },
+        {
+          "page": 25,
+          "text_characters": 2272,
+          "images": 0,
+          "source_labels": []
+        },
+        {
+          "page": 26,
+          "text_characters": 1827,
+          "images": 0,
+          "source_labels": []
+        },
+        {
+          "page": 27,
+          "text_characters": 1020,
+          "images": 0,
+          "source_labels": []
+        },
+        {
+          "page": 28,
+          "text_characters": 815,
+          "images": 1,
+          "source_labels": [
+            "Figure 4.4: SUMOFlow AI complete system architecture ( from SUMO simulation through YOLOv8s detection"
+          ]
+        },
+        {
+          "page": 29,
+          "text_characters": 1804,
+          "images": 0,
+          "source_labels": [
+            "Table 4.3: Backend router-service structure"
+          ]
+        },
+        {
+          "page": 30,
+          "text_characters": 1665,
+          "images": 0,
+          "source_labels": [
+            "Table 4.4: Complete REST API endpoint mapping"
+          ]
+        },
+        {
+          "page": 31,
+          "text_characters": 1562,
+          "images": 0,
+          "source_labels": [
+            "Table 4.5: Seven-junction configuration for the Tahrir Square DQN agents"
+          ]
+        },
+        {
+          "page": 32,
+          "text_characters": 1848,
+          "images": 0,
+          "source_labels": [
+            "Table 4.6: Full technology stack"
+          ]
+        },
+        {
+          "page": 33,
+          "text_characters": 191,
+          "images": 0,
+          "source_labels": []
+        },
+        {
+          "page": 34,
+          "text_characters": 1382,
+          "images": 0,
+          "source_labels": [
+            "Chapter 5: Implementation Details"
+          ]
+        },
+        {
+          "page": 35,
+          "text_characters": 1548,
+          "images": 0,
+          "source_labels": []
+        },
+        {
+          "page": 36,
+          "text_characters": 1321,
+          "images": 0,
+          "source_labels": [
+            "Table 5.1: Vehicle composition per traffic profile"
+          ]
+        },
+        {
+          "page": 37,
+          "text_characters": 1356,
+          "images": 0,
+          "source_labels": [
+            "Table 5.2: Dataset split"
+          ]
+        },
+        {
+          "page": 38,
+          "text_characters": 1359,
+          "images": 1,
+          "source_labels": [
+            "Figure 5.1: YOLOv8s training curves over 60 epochs. Top row: training losses (box, cls, dfl) and metrics"
+          ]
+        },
+        {
+          "page": 39,
+          "text_characters": 1462,
+          "images": 1,
+          "source_labels": [
+            "Figure 5.2: SUMOFlow AI ModelComparison page showing YOLOv8s (selected), Faster R-CNN, and"
+          ]
+        },
+        {
+          "page": 40,
+          "text_characters": 764,
+          "images": 0,
+          "source_labels": [
+            "Table 5.3: Final detection model comparison (YOLOv8s selected for deployment)",
+            "Table 5.4: Per-class AP@0.5 across all three detection models"
+          ]
+        },
+        {
+          "page": 41,
+          "text_characters": 271,
+          "images": 2,
+          "source_labels": [
+            "Figure 5.3: YOLOv8s raw confusion matrix. Bus (522 TP) and truck (92the primary4 TP) show strong diagonal"
+          ]
+        },
+        {
+          "page": 42,
+          "text_characters": 1703,
+          "images": 0,
+          "source_labels": [
+            "Figure 5.4: Normalised confusion matrix. Bus achieves 0.96 recall. Motorcycle and bicycle are almost entirely"
+          ]
+        },
+        {
+          "page": 43,
+          "text_characters": 1864,
+          "images": 0,
+          "source_labels": []
+        },
+        {
+          "page": 44,
+          "text_characters": 1741,
+          "images": 0,
+          "source_labels": [
+            "Table 5.5: Thirty-seven-dimensional DQN state vector structure"
+          ]
+        },
+        {
+          "page": 45,
+          "text_characters": 1820,
+          "images": 0,
+          "source_labels": []
+        },
+        {
+          "page": 46,
+          "text_characters": 1698,
+          "images": 0,
+          "source_labels": [
+            "Table 5.6:AI behavior test suite (test_ai_behavior.py)"
+          ]
+        },
+        {
+          "page": 47,
+          "text_characters": 1716,
+          "images": 0,
+          "source_labels": []
+        },
+        {
+          "page": 48,
+          "text_characters": 1761,
+          "images": 0,
+          "source_labels": []
+        },
+        {
+          "page": 49,
+          "text_characters": 503,
+          "images": 1,
+          "source_labels": [
+            "Figure 5.5: Dashboard page — profile selector, four KPI cards, live simulation viewport, traffic signal status"
+          ]
+        },
+        {
+          "page": 50,
+          "text_characters": 939,
+          "images": 1,
+          "source_labels": [
+            "Figure 5.6: Live Simulation page — full-width simulation viewport with BiLSTM directional forecast panel,"
+          ]
+        },
+        {
+          "page": 51,
+          "text_characters": 435,
+          "images": 1,
+          "source_labels": [
+            "Figure 5.7: Model comparison page (Compare between the 3 models)"
+          ]
+        },
+        {
+          "page": 52,
+          "text_characters": 712,
+          "images": 1,
+          "source_labels": [
+            "Figure 5.6: Before vs After comparison page , four KPI summary cards, per-profile results table (all four"
+          ]
+        },
+        {
+          "page": 53,
+          "text_characters": 526,
+          "images": 1,
+          "source_labels": [
+            "Figure 5.8: About page , project overview, team responsibilities per member, and technology stack summary"
+          ]
+        },
+        {
+          "page": 54,
+          "text_characters": 1903,
+          "images": 0,
+          "source_labels": [
+            "Chapter 6: Testing and Evaluation"
+          ]
+        },
+        {
+          "page": 55,
+          "text_characters": 1713,
+          "images": 0,
+          "source_labels": []
+        },
+        {
+          "page": 56,
+          "text_characters": 1774,
+          "images": 0,
+          "source_labels": [
+            "Table 6.1: Unit test results (12 tests, all passed )"
+          ]
+        },
+        {
+          "page": 57,
+          "text_characters": 1779,
+          "images": 0,
+          "source_labels": []
+        },
+        {
+          "page": 58,
+          "text_characters": 2056,
+          "images": 0,
+          "source_labels": []
+        },
+        {
+          "page": 59,
+          "text_characters": 2139,
+          "images": 0,
+          "source_labels": []
+        },
+        {
+          "page": 60,
+          "text_characters": 281,
+          "images": 1,
+          "source_labels": [
+            "Figure 7.4: Taksim Square, Istanbul (OpenStreetMap) the second intersection used for generalisability testing."
+          ]
+        },
+        {
+          "page": 61,
+          "text_characters": 2186,
+          "images": 0,
+          "source_labels": [
+            "Chapter 7: Results and Discussion",
+            "Figure 5.4, meaning the model almost never misses a bus. Truck followed at 71.4%. Car and",
+            "Table 7.1 below shows the full comparison between the fixed-time baseline and the DQN"
+          ]
+        },
+        {
+          "page": 62,
+          "text_characters": 559,
+          "images": 1,
+          "source_labels": [
+            "Table 7.1: DQN vs fixed-time baseline , actual evaluation results from simulation graphs",
+            "Figure 7.1:DQN vs fixed-time baseline across all four traffic profiles"
+          ]
+        },
+        {
+          "page": 63,
+          "text_characters": 525,
+          "images": 2,
+          "source_labels": [
+            "Figure 7.2: Total CO2 emissions ,Fixed-Time vs DQN. Morning Rush: 4,581M to 1,897M mg (58.6% reduction).",
+            "Figure 7.3: DQN training learning curve over 350 episodes, 7 agents, 4 profiles. Exploration phase (eps=1.0 to"
+          ]
+        },
+        {
+          "page": 64,
+          "text_characters": 2413,
+          "images": 0,
+          "source_labels": []
+        },
+        {
+          "page": 65,
+          "text_characters": 2275,
+          "images": 0,
+          "source_labels": []
+        },
+        {
+          "page": 66,
+          "text_characters": 2240,
+          "images": 0,
+          "source_labels": []
+        },
+        {
+          "page": 67,
+          "text_characters": 459,
+          "images": 0,
+          "source_labels": []
+        },
+        {
+          "page": 68,
+          "text_characters": 1827,
+          "images": 0,
+          "source_labels": [
+            "Chapter 8: Ethics, Compliance, and Standards"
+          ]
+        },
+        {
+          "page": 69,
+          "text_characters": 1878,
+          "images": 0,
+          "source_labels": []
+        },
+        {
+          "page": 70,
+          "text_characters": 428,
+          "images": 0,
+          "source_labels": [
+            "Table 8.1:Standards followed in SUMOFlow AI"
+          ]
+        },
+        {
+          "page": 71,
+          "text_characters": 2205,
+          "images": 0,
+          "source_labels": [
+            "Chapter 9: Conclusions and Future Work"
+          ]
+        },
+        {
+          "page": 72,
+          "text_characters": 1954,
+          "images": 0,
+          "source_labels": []
+        },
+        {
+          "page": 73,
+          "text_characters": 1021,
+          "images": 0,
+          "source_labels": []
+        },
+        {
+          "page": 74,
+          "text_characters": 1780,
+          "images": 0,
+          "source_labels": []
+        },
+        {
+          "page": 75,
+          "text_characters": 1527,
+          "images": 0,
+          "source_labels": []
+        },
+        {
+          "page": 76,
+          "text_characters": 1008,
+          "images": 0,
+          "source_labels": [
+            "Appendix A: User Guide"
+          ]
+        },
+        {
+          "page": 77,
+          "text_characters": 1304,
+          "images": 0,
+          "source_labels": []
+        },
+        {
+          "page": 78,
+          "text_characters": 1318,
+          "images": 0,
+          "source_labels": []
+        },
+        {
+          "page": 79,
+          "text_characters": 1274,
+          "images": 0,
+          "source_labels": []
+        },
+        {
+          "page": 80,
+          "text_characters": 564,
+          "images": 0,
+          "source_labels": []
+        },
+        {
+          "page": 81,
+          "text_characters": 1531,
+          "images": 0,
+          "source_labels": [
+            "Appendix B: Supplementary Materials",
+            "Table B.1: GitHub repository structure summary"
+          ]
+        },
+        {
+          "page": 82,
+          "text_characters": 1863,
+          "images": 0,
+          "source_labels": [
+            "Table B.2: Training dataset description",
+            "Table B.3: Detailed system use cases"
+          ]
+        },
+        {
+          "page": 83,
+          "text_characters": 1501,
+          "images": 0,
+          "source_labels": [
+            "Table B.4: Complete DQN evaluation results across all four profiles"
+          ]
+        },
+        {
+          "page": 84,
+          "text_characters": 478,
+          "images": 0,
+          "source_labels": [
+            "Table B.5: Complete technology stack reference"
+          ]
+        }
+      ]
+    },
+    {
+      "path": "assets/ai-comment-generator-architecture.png",
+      "width": 3660,
+      "height": 8192,
+      "format": "PNG"
+    },
+    {
+      "path": "assets/cxrray-architecture.png",
+      "width": 3350,
+      "height": 8191,
+      "format": "PNG"
+    },
+    {
+      "path": "assets/multimodal-rag-architecture.png",
+      "width": 1739,
+      "height": 8192,
+      "format": "PNG"
+    },
+    {
+      "path": "assets/profile-web.webp",
+      "width": 600,
+      "height": 700,
+      "format": "WEBP"
+    },
+    {
+      "path": "assets/profile.png",
+      "width": 1161,
+      "height": 1354,
+      "format": "PNG"
+    },
+    {
+      "path": "assets/research-figures/bp-adam-p3-image-10.png",
+      "width": 725,
+      "height": 286,
+      "format": "PNG"
+    },
+    {
+      "path": "assets/research-figures/bp-adam-p3-image-8.png",
+      "width": 1101,
+      "height": 432,
+      "format": "PNG"
+    },
+    {
+      "path": "assets/research-figures/bp-adam-p3-image-9.png",
+      "width": 725,
+      "height": 286,
+      "format": "PNG"
+    },
+    {
+      "path": "assets/research-figures/curated/deepfake-gradcam-qualitative.webp",
+      "width": 777,
+      "height": 644,
+      "format": "WEBP"
+    },
+    {
+      "path": "assets/research-figures/curated/deepfake-search-and-robustness.webp",
+      "width": 777,
+      "height": 490,
+      "format": "WEBP"
+    },
+    {
+      "path": "assets/research-figures/curated/glucose-bmi-bivariate-scatter.webp",
+      "width": 1575,
+      "height": 518,
+      "format": "WEBP"
+    },
+    {
+      "path": "assets/research-figures/curated/glucose-bmi-outcome-distributions.webp",
+      "width": 1575,
+      "height": 537,
+      "format": "WEBP"
+    },
+    {
+      "path": "assets/research-figures/curated/interior-point-convergence-trajectories.webp",
+      "width": 1575,
+      "height": 1132,
+      "format": "WEBP"
+    },
+    {
+      "path": "assets/research-figures/curated/manifest.json"
+    },
+    {
+      "path": "assets/research-figures/deepfake-p4-page.png",
+      "width": 966,
+      "height": 1250,
+      "format": "PNG"
+    },
+    {
+      "path": "assets/research-figures/deepfake-p5-page.png",
+      "width": 966,
+      "height": 1250,
+      "format": "PNG"
+    },
+    {
+      "path": "assets/research-figures/glucose-bmi-p2-page.png",
+      "width": 966,
+      "height": 1250,
+      "format": "PNG"
+    },
+    {
+      "path": "assets/research-figures/glucose-bmi-p3-page.png",
+      "width": 966,
+      "height": 1250,
+      "format": "PNG"
+    },
+    {
+      "path": "assets/research-figures/glucose-bmi-p4-page.png",
+      "width": 966,
+      "height": 1250,
+      "format": "PNG"
+    },
+    {
+      "path": "assets/research-figures/interior-point-p3-page.png",
+      "width": 966,
+      "height": 1250,
+      "format": "PNG"
+    },
+    {
+      "path": "assets/research-figures/interior-point-p4-page.png",
+      "width": 966,
+      "height": 1250,
+      "format": "PNG"
+    },
+    {
+      "path": "assets/research-figures/loan-default-p4-image-11.png",
+      "width": 739,
+      "height": 393,
+      "format": "PNG"
+    },
+    {
+      "path": "assets/research-figures/loan-default-p4-image-8.png",
+      "width": 757,
+      "height": 713,
+      "format": "PNG"
+    },
+    {
+      "path": "assets/research-figures/loan-default-p4-image-9.png",
+      "width": 757,
+      "height": 713,
+      "format": "PNG"
+    },
+    {
+      "path": "assets/research-figures/manifest.json"
+    },
+    {
+      "path": "assets/sumoflow-architecture.jpeg",
+      "width": 1207,
+      "height": 1193,
+      "format": "JPEG"
+    },
+    {
+      "path": "assets/sumoflow-demo.mp4",
+      "media": {
+        "programs": [],
+        "stream_groups": [],
+        "streams": [
+          {
+            "codec_name": "h264",
+            "width": 1680,
+            "height": 720
+          },
+          {
+            "codec_name": "aac"
+          }
+        ],
+        "format": {
+          "duration": "60.666667",
+          "size": "18833982"
+        }
+      }
+    },
+    {
+      "path": "assets/sumoflow-results.png",
+      "width": 755,
+      "height": 817,
+      "format": "PNG"
+    },
+    {
+      "path": "assets/sumoflow-waiting-time.webp",
+      "width": 1088,
+      "height": 646,
+      "format": "WEBP"
+    },
+    {
+      "path": "assets/urban-twin/controlled_simulation_time_loss.png",
+      "width": 1784,
+      "height": 1047,
+      "format": "PNG"
+    },
+    {
+      "path": "assets/urban-twin/geoai_worldcover_agreement.png",
+      "width": 1530,
+      "height": 765,
+      "format": "PNG"
+    },
+    {
+      "path": "build_source.py"
+    },
+    {
+      "path": "case-studies/astats.html"
+    },
+    {
+      "path": "case-studies/bp-adam.html"
+    },
+    {
+      "path": "case-studies/code-commenter.html"
+    },
+    {
+      "path": "case-studies/deepfake.html"
+    },
+    {
+      "path": "case-studies/glucose-bmi.html"
+    },
+    {
+      "path": "case-studies/interior-point.html"
+    },
+    {
+      "path": "case-studies/loan-default.html"
+    },
+    {
+      "path": "case-studies/multimodal.html"
+    },
+    {
+      "path": "case-studies/sumoflow.html"
+    },
+    {
+      "path": "case-studies/trustrag.html"
+    },
+    {
+      "path": "case-studies/urban-twin.html"
+    },
+    {
+      "path": "favicon.svg"
+    },
+    {
+      "path": "index.html"
+    },
+    {
+      "path": "requirements.txt"
+    },
+    {
+      "path": "robots.txt"
+    },
+    {
+      "path": "site/case-studies/bp-adam.html"
+    },
+    {
+      "path": "site/case-studies/deepfake.html"
+    },
+    {
+      "path": "site/case-studies/glucose-bmi.html"
+    },
+    {
+      "path": "site/case-studies/interior-point.html"
+    },
+    {
+      "path": "site/case-studies/loan-default.html"
+    },
+    {
+      "path": "site/index.html"
+    },
+    {
+      "path": "site/report_manifest.json"
+    },
+    {
+      "path": "site/styles.css"
+    },
+    {
+      "path": "sitemap.xml"
+    },
+    {
+      "path": "styles.css"
+    }
+  ]
+}

@@ -17,28 +17,17 @@
 <link href="../styles.css" rel="stylesheet"/>
 </head>
 <body>
-<a class="skip" href="#main">Skip to main content</a>
-<header class="site-header">
-<nav aria-label="Main navigation" class="wrap nav">
-<a class="brand" href="../index.html">
-<span aria-hidden="true" class="monogram">RR</span>
-<span>Roaa Raafat</span>
-</a>
-<div class="navlinks">
-<a href="../index.html#selected">Selected work</a>
-<a href="../index.html#engineering">Engineering</a>
-<a href="../index.html#research">Research</a>
-<a href="../index.html#education">About</a>
-<a href="../index.html#contact">Contact</a>
-</div>
-</nav>
-</header>
+<a class="skip" href="#main" tabindex="0">Skip to main content</a>
+<header class="site-header"><nav aria-label="Main navigation" class="wrap nav">
+<a class="brand" href="../index.html">Roaa Raafat</a>
+<div class="navlinks"><a href="../research.html">Research</a><a href="../engineering.html">Engineering</a><a href="../index.html#education">About</a><a href="../index.html#contact">Contact</a></div>
+</nav></header>
 <main class="wrap case-main" id="main">
 <p class="breadcrumb">
-<a href="../index.html#research">← Research reports</a>
+<a href="../research.html">Research portfolio</a>
 </p>
 <header class="case-hero">
-<p class="eyebrow">Responsible ML · Financial risk · XAI · May 2025</p>
+<p class="eyebrow">May 2025 · Collaborative undergraduate report</p>
 <p class="status">Collaborative undergraduate report</p>
 <h1>Loan default prediction &amp; interpretable ML</h1>
 <p class="lead">Which model families and explanation techniques reveal useful or misleading predictors of loan default?</p>
@@ -46,8 +35,8 @@
 <a class="btn primary" href="../assets/Loan_Default_Prediction_Explainability.pdf">Original report PDF</a>
 <a class="btn" href="../index.html#contact">Contact Roaa</a>
 </div>
-</header>
-<section class="section">
+</header><nav aria-label="On this page" class="case-links"><a href="#research-question">Research question</a><a href="#reported-finding">Reported finding</a><a href="#my-individual-contribution">My individual contribution</a><a href="#original-report-figures">Original report figures</a><a href="#methods-tools">Methods &amp; tools</a><a href="#limitations-proposed-next-step">Limitations &amp; proposed next step</a><a href="#reproduction">Reproducibility</a></nav>
+<section class="section" id="research-question"><h2>Research question</h2><p>Can model explanations expose predictors that become available only after a loan is issued?</p></section><section class="section" id="reported-finding">
 <h2>Reported finding</h2>
 <div class="metrics">
 <div class="metric">
@@ -67,13 +56,13 @@
 <div class="callout">
 <strong>Key engineering lesson:</strong> Check feature availability at prediction time before trusting a high model score. The debt-settlement flag is post-origination information.</div>
 </section>
-<section class="section">
+<section class="section" id="my-individual-contribution">
 <h2>My individual contribution</h2>
 <p class="contribution">Model-family comparisons, SHAP, LIME, permutation importance, Friedman H-statistic, surrogate trees, PDP and ICE; cross-model interpretation.</p>
 <p class="scope">The study and results are collaborative. This section identifies my reported contribution without claiming sole authorship.</p>
-</section>
-<section class="section"><h2>Original report figures</h2><p>Selected original figures, cropped only to remove surrounding prose or whitespace. The source PDF provides full context.</p><div class="evidence-gallery curated-gallery"><figure class="figure curated-figure"><a href="../assets/research-figures/loan-default-p4-image-8.png"><img alt="SHAP summary: the post-origination debt-settlement flag dominates the model explanation." decoding="async" height="713" loading="lazy" src="../assets/research-figures/loan-default-p4-image-8.png" width="757"/></a><figcaption>SHAP summary: the post-origination debt-settlement flag dominates the model explanation. <a href="../assets/Loan_Default_Prediction_Explainability.pdf#page=4">Original PDF, p. 4</a> · <a href="../assets/research-figures/loan-default-p4-image-8.png">Full size</a></figcaption></figure><figure class="figure curated-figure"><a href="../assets/research-figures/loan-default-p4-image-11.png"><img alt="Gaussian naive Bayes surrogate tree: debt-settlement flag is the first split." decoding="async" height="393" loading="lazy" src="../assets/research-figures/loan-default-p4-image-11.png" width="739"/></a><figcaption>Gaussian naive Bayes surrogate tree: debt-settlement flag is the first split. <a href="../assets/Loan_Default_Prediction_Explainability.pdf#page=4">Original PDF, p. 4</a> · <a href="../assets/research-figures/loan-default-p4-image-11.png">Full size</a></figcaption></figure><figure class="figure curated-figure"><a href="../assets/research-figures/loan-default-p4-image-9.png"><img alt="Second SHAP summary: dominance of the debt-settlement flag is again visible." decoding="async" height="713" loading="lazy" src="../assets/research-figures/loan-default-p4-image-9.png" width="757"/></a><figcaption>Second SHAP summary: dominance of the debt-settlement flag is again visible. <a href="../assets/Loan_Default_Prediction_Explainability.pdf#page=4">Original PDF, p. 4</a> · <a href="../assets/research-figures/loan-default-p4-image-9.png">Full size</a></figcaption></figure></div></section>
-<section class="section">
+<p><a href="../assets/Loan_Default_Prediction_Explainability.pdf#page=4">Author contribution statement</a> (PDF p. 4–5).</p></section>
+<section class="section" id="original-report-figures"><h2>Original report figures</h2><p>Selected original figures, cropped only to remove surrounding prose or whitespace. The source PDF provides full context.</p><div class="evidence-gallery curated-gallery"><figure class="figure curated-figure"><a href="../assets/research-figures/loan-default-p4-image-8.png"><img alt="SHAP summary: the post-origination debt-settlement flag dominates the model explanation." decoding="async" height="713" loading="lazy" src="../assets/research-figures/loan-default-p4-image-8.png" width="757"/></a><figcaption>SHAP summary: the post-origination debt-settlement flag dominates the model explanation. <a href="../assets/Loan_Default_Prediction_Explainability.pdf#page=4">Original PDF, p. 4</a> · <a href="../assets/research-figures/loan-default-p4-image-8.png">Full size</a></figcaption></figure><figure class="figure curated-figure"><a href="../assets/research-figures/loan-default-p4-image-11.png"><img alt="Gaussian naive Bayes surrogate tree: debt-settlement flag is the first split." decoding="async" height="393" loading="lazy" src="../assets/research-figures/loan-default-p4-image-11.png" width="739"/></a><figcaption>Gaussian naive Bayes surrogate tree: debt-settlement flag is the first split. <a href="../assets/Loan_Default_Prediction_Explainability.pdf#page=4">Original PDF, p. 4</a> · <a href="../assets/research-figures/loan-default-p4-image-11.png">Full size</a></figcaption></figure><figure class="figure curated-figure"><a href="../assets/research-figures/loan-default-p4-image-9.png"><img alt="Second SHAP summary: dominance of the debt-settlement flag is again visible." decoding="async" height="713" loading="lazy" src="../assets/research-figures/loan-default-p4-image-9.png" width="757"/></a><figcaption>Second SHAP summary: dominance of the debt-settlement flag is again visible. <a href="../assets/Loan_Default_Prediction_Explainability.pdf#page=4">Original PDF, p. 4</a> · <a href="../assets/research-figures/loan-default-p4-image-9.png">Full size</a></figcaption></figure></div></section>
+<section class="section" id="methods-tools">
 <h2>Methods &amp; tools</h2>
 <p>Compared model families and used global and local explanation techniques to inspect feature effects and cross-model consistency.</p>
 <div class="tags">
@@ -83,21 +72,21 @@
 <span>Surrogate trees</span>
 <span>Risk modeling</span>
 </div>
-</section>
-<section class="section">
+<p>The research used an 80/20 stratified split and trained preprocessing on the training set. The strongest reported accuracy was 82.72% for tuned random forest in the pre-ablation test. Table I mixes positive-class, macro and weighted precision/recall, which prevents direct comparison of those columns.</p></section>
+<section class="section" id="limitations-proposed-next-step">
 <h2>Limitations &amp; proposed next step</h2>
 <p>The post-origination debt-settlement flag cannot be treated as an origination-time predictor. The original scores therefore must not be used as evidence of prospective underwriting performance.</p>
 <p>
 <strong>Proposed follow-up:</strong> Restrict inputs to information available at origination, use a temporal split, assess calibration and evaluate relevant subgroup performance. This is proposed, not completed.</p>
 </section>
-<section class="section">
+<section class="section" id="reproduction"><h2>Reproducibility</h2><p>Fit preprocessing on the 40,000-record training set, reserve the stratified 10,000-record test set, and audit feature availability at loan origination before any new benchmark. Use a consistent metric averaging scheme across models.</p><p><a href="../assets/Loan_Default_Prediction_Explainability.pdf#page=1">Experimental protocol</a> (PDF pp. 1–3). The project page includes the report and figure sources.</p></section><section class="section" id="explore-more-work">
 <h2>Explore more work</h2>
 <div class="actions">
 <a class="btn" href="../index.html#research">All research reports</a>
 <a class="btn" href="../index.html#selected">Selected work</a>
 </div>
 </section>
-</main>
+<details class="source-notes"><summary>Evidence and source notes</summary><ul><li id="evidence-loan.results"><p>50,000 records, 12 configurations; highest reported pre-ablation test accuracy 82.72%. The debt-settlement flag dominates SHAP and the GNB surrogate. Report mixes metric averaging conventions.</p><p class="scope"><a href="../assets/Loan_Default_Prediction_Explainability.pdf#page=1">Table I footnote, §V-B, Figs. 1 and 3 (PDF 1, 2, 3, 4)</a></p></li><li id="evidence-loan.ownership"><p>Model comparisons, SHAP, LIME, permutation importance, Friedman H, PDP, ICE and surrogate interpretation.</p><p class="scope"><a href="../assets/Loan_Default_Prediction_Explainability.pdf#page=4">Author Contributions (PDF 4, 5)</a></p></li></ul></details></main>
 <footer class="footer">
 <div class="wrap footer-inner">
 <span>© Roaa Raafat · AI engineering &amp; applied research</span>

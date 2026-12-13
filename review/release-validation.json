@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-13",
+  "review_baseline": "0a37a2815a4828d7fbedacda65c68106f033aa06",
+  "static": {
+    "html_files": 23,
+    "internal_references": 488,
+    "pdfs": 8,
+    "evidence_records": 37,
+    "failures": [],
+    "external_unconfirmed": {},
+    "external": {}
+  },
+  "browsers": {
+    "chromium": {
+      "version": "159.0.8154.58",
+      "widths": [
+        320,
+        390,
+        768,
+        1440
+      ],
+      "pages": 17,
+      "axe": true,
+      "functional_failures": [],
+      "axe_violations": []
+    },
+    "firefox": {
+      "version": "162.0",
+      "widths": [
+        320,
+        390,
+        768,
+        1440
+      ],
+      "pages": 17,
+      "axe": false,
+      "functional_failures": [],
+      "axe_violations": []
+    },
+    "webkit": {
+      "version": "27.2",
+      "widths": [
+        320,
+        390,
+        768,
+        1440
+      ],
+      "pages": 17,
+      "axe": false,
+      "functional_failures": [],
+      "axe_violations": []
+    }
+  },
+  "downloads": [
+    {
+      "width": 390,
+      "entry": "index.html",
+      "edition": "Academic",
+      "sha256": "01d95e73e1211385e056bc8857938fba724a964068c009148d13ef9d8fd4a0af"
+    },
+    {
+      "width": 390,
+      "entry": "index.html",
+      "edition": "Industry",
+      "sha256": "625f1750c021383a880cb3043fc56f2fd2b8ca13e0a24c9ba291882bf3178e98"
+    },
+    {
+      "width": 390,
+      "entry": "research.html",
+      "edition": "Academic",
+      "sha256": "01d95e73e1211385e056bc8857938fba724a964068c009148d13ef9d8fd4a0af"
+    },
+    {
+      "width": 390,
+      "entry": "engineering.html",
+      "edition": "Industry",
+      "sha256": "625f1750c021383a880cb3043fc56f2fd2b8ca13e0a24c9ba291882bf3178e98"
+    },
+    {
+      "width": 1440,
+      "entry": "index.html",
+      "edition": "Academic",
+      "sha256": "01d95e73e1211385e056bc8857938fba724a964068c009148d13ef9d8fd4a0af"
+    },
+    {
+      "width": 1440,
+      "entry": "index.html",
+      "edition": "Industry",
+      "sha256": "625f1750c021383a880cb3043fc56f2fd2b8ca13e0a24c9ba291882bf3178e98"
+    },
+    {
+      "width": 1440,
+      "entry": "research.html",
+      "edition": "Academic",
+      "sha256": "01d95e73e1211385e056bc8857938fba724a964068c009148d13ef9d8fd4a0af"
+    },
+    {
+      "width": 1440,
+      "entry": "engineering.html",
+      "edition": "Industry",
+      "sha256": "625f1750c021383a880cb3043fc56f2fd2b8ca13e0a24c9ba291882bf3178e98"
+    }
+  ],
+  "cvs": {
+    "Academic": {
+      "pages": 2,
+      "links_by_page": [
+        8,
+        9
+      ],
+      "embedded_unicode_fonts": 7,
+      "minimum_text_pt": 9.96
+    },
+    "Industry": {
+      "pages": 2,
+      "links_by_page": [
+        8,
+        10
+      ],
+      "embedded_unicode_fonts": 5,
+      "minimum_text_pt": 9.96
+    }
+  },
+  "pdf_https_links": {
+    "distinct": 20,
+    "unconfirmed": {
+      "https://www.linkedin.com/in/Roaa-Raafat": 999
+    }
+  },
+  "external": {
+    "targets": 66,
+    "unconfirmed": {
+      "https://www.linkedin.com/in/Roaa-Raafat": 999
+    }
+  }
+}

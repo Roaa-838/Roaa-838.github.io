@@ -1,0 +1,13 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:12.000
+The recording opens on the traffic dashboard with profile controls and traffic plots.
+
+00:00:12.000 --> 00:00:26.000
+The live simulation shows vehicles moving around the El-Tahrir Square road network.
+
+00:00:26.000 --> 00:00:40.000
+The comparison dashboard lists fixed-time and DQN average waits of 478.0 and 341.6 seconds and shows results for each traffic profile.
+
+00:00:40.000 --> 00:01:00.667
+The adaptive-control view shows the network, junction states, waiting-time and emissions comparisons, and the training curve.
