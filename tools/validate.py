@@ -4,6 +4,7 @@ from concurrent.futures import ThreadPoolExecutor
 from hashlib import sha256
 from pathlib import Path
 from urllib.parse import urlsplit, unquote
+from xml.etree import ElementTree
 import argparse
 import json
 import re
@@ -15,6 +16,33 @@ import pymupdf
 import requests
 
 ROOT = Path(__file__).resolve().parents[1]
+EDITORIAL_COPY = re.compile(
+    r"\b(?:reported (?:contribution|finding|evaluation)|self-reported results|pending verification|"
+    r"remains? unverified|could not be independently verified|based on available evidence|"
+    r"according to the provided materials|the candidate reports|without claiming sole authorship|"
+    r"requires further validation|evidence boundary|no unsupported numerical result)\b",
+    re.IGNORECASE,
+)
+
+
+def check_archive(documents, manifest, failures):
+    studies = {path.relative_to(ROOT).as_posix() for path in documents if path.parent == ROOT / "case-studies"}
+    listed = set()
+    for name in ("engineering.html", "research.html"):
+        links = documents[ROOT / name].select('main a[href^="case-studies/"]')
+        listed.update(urlsplit(link["href"]).path for link in links)
+    sitemap = ElementTree.parse(ROOT / "sitemap.xml")
+    published = {urlsplit(loc.text).path.lstrip("/") for loc in sitemap.iterfind(".//{*}loc")}
+    for name, covered in (("indexes", listed), ("sitemap", published),
+                          ("evidence manifest", set(manifest["public_pages"].values()))):
+        if missing := studies - covered:
+            failures.append(f"Case studies missing from {name}: {sorted(missing)}")
+
+    figures = ROOT / "assets/research-figures/coverage/manifest.json"
+    for record in json.loads(figures.read_text(encoding="utf8")):
+        asset = ROOT / record["display"]
+        if not asset.is_file() or sha256(asset.read_bytes()).hexdigest() != record["sha256"]:
+            failures.append(f"Changed evidence figure: {record['display']}")
 
 
 def check_site(external=False):
@@ -30,6 +58,11 @@ def check_site(external=False):
         failures.extend(f"{path.name} {error}" for error in parser.errors)
         doc = BeautifulSoup(markup, "html.parser")
         documents[path] = doc
+        public_text = [doc.get_text(" ", strip=True)]
+        public_text.extend(value for tag in doc.find_all(True) for attr, value in tag.attrs.items()
+                           if attr in {"alt", "aria-label", "title", "content"})
+        if match := EDITORIAL_COPY.search(" ".join(" ".join(public_text).split())):
+            failures.append(f"{path.name}: internal editorial wording: {match[0]}")
         if not doc.title or not doc.html.get("lang") or len(doc.select("main h1")) != 1:
             failures.append(f"{path.name}: document structure")
         ids = Counter(tag["id"] for tag in doc.select("[id]"))
@@ -68,6 +101,7 @@ def check_site(external=False):
                             failures.append(f"{path.name}: PDF locator {href}")
 
     manifest = json.loads((ROOT / "review/evidence-manifest.json").read_text(encoding="utf8"))
+    check_archive(documents, manifest, failures)
     for media in manifest["featured_media"]:
         for key in ("original", "display"):
             source = media[key]
@@ -91,11 +125,11 @@ def check_site(external=False):
         if "editable_source" not in item:
             continue
         if not (ROOT / item["editable_source"]).is_file():
-            failures.append(f"Missing CV source: {item['editable_source']}")
+            failures.append(f"Missing LaTeX source: {item['editable_source']}")
         with pymupdf.open(ROOT / item["path"]) as cv:
             claim_pages = item["page_claims"]
             if len(cv) != len(claim_pages) or any(set(page) - known_claims for page in claim_pages):
-                failures.append(f"Invalid CV page-to-evidence mapping: {item['path']}")
+                failures.append(f"Invalid PDF page-to-evidence mapping: {item['path']}")
             for page in cv:
                 urls.update(link["uri"] for link in page.get_links() if link.get("uri", "").startswith("https://"))
     for snapshot in manifest["table_index"]:
@@ -127,6 +161,11 @@ def check_site(external=False):
         failures.append("Thesis headline does not match the mean of the profile changes")
     with pymupdf.open(ROOT / "assets/SUMOFlowAI_Thesis.pdf") as thesis_pdf:
         table = thesis_pdf[61].get_text().replace("−", "-")
+        detectors = " ".join(thesis_pdf[39].get_text().split())
+    detector_rows = thesis.select("#contribution-evidence tbody tr")
+    for column in zip(*[[cell.get_text(strip=True) for cell in row.select("td")] for row in detector_rows]):
+        if " ".join(column) not in detectors:
+            failures.append(f"Detector results differ from thesis Table 5.3: {column}")
     for row in traffic:
         for value in row:
             if f"{value:.1f}%" not in table:
@@ -136,6 +175,13 @@ def check_site(external=False):
     difference = re.search(r"([\d.]+)%", dashboard)
     if len(means) < 2 or not difference or round(100 * (1 - means[1] / means[0]), 1) != float(difference[1]):
         failures.append("Dashboard comparison differs from its displayed means")
+
+    urban = documents[ROOT / "case-studies/urban-twin.html"]
+    baseline, selected = [numeric(cell.get_text()) for cell in urban.select("#measured-traffic tbody tr td:first-of-type")[:2]]
+    relative_mae = f"{100 * (baseline - selected) / baseline:.1f}%"
+    for page in (homepage, documents[ROOT / "research.html"], urban):
+        if relative_mae not in page.get_text():
+            failures.append(f"UrbanTwin relative MAE should be {relative_mae} on {page.title.get_text()}")
 
     deepfake = documents[ROOT / "case-studies/deepfake.html"]
     scores = [float(tag.get_text(strip=True).strip("+%").split()[0])

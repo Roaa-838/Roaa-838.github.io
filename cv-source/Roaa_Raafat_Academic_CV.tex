@@ -6,7 +6,7 @@
 \cvheader{Academic CV \enspace|\enspace Machine learning and scientific computing}
 
 \cvsection{Research interests}
-How reliably do models transfer across data sources? How do retrieval metrics relate to the evidence behind an answer? I study these questions through controlled comparisons, statistical inference and numerical optimization.
+I study how distribution shift and missing evidence affect predictions and retrieval, using controlled comparisons, statistical inference and numerical optimization.
 
 \cvsection{Education}
 \entry{B.Sc. in Data Science and Artificial Intelligence}{2022--June 2026}
@@ -19,9 +19,14 @@ University of Science and Technology, Zewail City, Egypt. CGPA \textbf{3.1/4.0}.
 Three-student thesis supervised by Dr. Mohamed Maher Ata.
 \reportlink{SUMOFlowAI_Thesis}{Thesis} \enspace|\enspace
 \href{https://github.com/ranna-waleed/sumoflow-ai-traffic-optimization}{Code}
-\par Tested whether adaptive control reduced waiting time and emissions relative to fixed-time signals in a SUMO reconstruction of El-Tahrir Square.
+\par Compared adaptive and fixed-time signals in a SUMO model of El-Tahrir Square.
 \par Trained the RetinaNet detector and a 30-second BiLSTM flow predictor, prepared synthetic annotations, corrected detector split leakage, and built the live simulation view. Configured traffic zones and output devices. Tracked experiments with MLflow and versioned artifacts with DVC.
 \par The team shared DQN training and evaluation. Across four simulated profiles, the unweighted mean of the profile-level changes was $-$25.2\% for waiting time and $-$17.9\% for CO2 emissions. Midday waiting time increased 17.3\%.
+
+\cvsection{Individual research}
+\entry{\href{https://github.com/Roaa-838/UrbanTwin-AI}{UrbanTwin-AI: Traffic prediction across sites}}{2026}
+Selected a random forest by grouped validation. On 1,207 held-out counts, MAE was 366.41 versus 468.13 vehicles per directional 20-minute interval for the historical mean. The point estimate was 21.7\% lower. Site-bootstrap intervals overlap.
+\itemline{\href{https://github.com/Roaa-838/GANS_Assignment1_AE_VAE}{Representation learning}}{Compared convolutional AE and VAE models on Medical MNIST. Per-pixel validation MSE was 0.00383 and 0.00874, respectively.}
 
 \cvsection{Collaborative undergraduate research}
 \entry{\reportlink{Deepfake_Optimization_and_Explainability}{Deepfake detection under distribution shift}}{December 2025}
@@ -35,17 +40,19 @@ With Nehal Mohamed. Constructed benchmarks and analytic dual certificates. Imple
 \entry{\reportlink{BP_Adam}{BP-Adam: Local learning with fixed random feedback}}{December 2025}
 Formulated an error-modulated local update with Adam moments and implemented layer-wise training. Ran 24 CIFAR-10 experiments across eight conditions and three seeds. With fixed feedback, mean test accuracy for Adam was 42.50\% on the MLP and 49.65\% on the CNN. The effect of optimizer choice depended on architecture.
 \entry{\reportlink{Loan_Default_Prediction_Explainability}{Loan-default prediction and target leakage}}{May 2025}
-Led interpretation across 12 configurations on 50,000 LendingClub records using SHAP, LIME, permutation importance, the Friedman H-statistic, partial dependence, ICE and surrogate trees. A post-origination debt-settlement flag compromised the tuned random forest's reported 82.72\% pre-ablation accuracy.
+Led interpretation across 12 configurations on 50,000 LendingClub records using SHAP, LIME, permutation importance, the Friedman H-statistic, partial dependence, ICE and surrogate trees. Traced target leakage to a post-origination settlement flag. The tuned random forest reached 82.72\% accuracy before ablation.
 \entry{\reportlink{Glucose_BMI_Diabetes_Statistical_Inference}{Glucose, BMI and diabetes status}}{December 2024}
 Cleaned 768 Pima records, recoded physiologically implausible zeros, and used Welch tests, multiplicity correction and bootstrap correlations. Across 752 complete glucose--BMI pairs, pooled $r=0.233$ (95\% CI 0.169--0.299). The analysis estimates association in this cohort.
 
 \cvsection{Research software}
 \entry{\href{https://github.com/Roaa-838/TrustRAG-Bench}{TrustRAG-Bench}}{2026}
-Built an offline comparison of BM25, latent semantic analysis (LSA) and hybrid retrieval over 65 synthetic questions and eight fictional PDFs. Implemented Recall@k, MRR, nDCG, answer and abstention scoring. Designed retrieval-depth and evidence-removal ablations. Real-document evaluation and human review of claim grounding remain open.
+Compared BM25, latent semantic analysis and hybrid retrieval offline across 65 synthetic questions and eight fictional PDFs. Implemented Recall@k, MRR and nDCG, plus answer and abstention scoring for generator outputs. Designed ablations that vary retrieval depth and remove supporting pages.
 \entry{\href{https://github.com/Roaa-838/Multimodal-RAG}{Multimodal document retrieval}}{2026}
-Implemented visual page retrieval with the ColPali-family ColQwen2 model, using multi-vector embeddings and exact in-memory MaxSim ranking. Integrated Gemini page citations, Streamlit and offline model loading. The eight-query fixture lacks gold evidence pages.
+Implemented visual page retrieval with the ColPali-family ColQwen2 model, using multi-vector embeddings and exact in-memory MaxSim ranking. Integrated Gemini page citations, Streamlit and offline model loading. The evaluation script processes eight category-labeled questions.
 \itemline{\href{https://github.com/Roaa-838/INCF-AStats-cli-prototype}{AStats}}{Built assumption-aware routing across 11 tests, with effect sizes, post-hoc comparisons, multiplicity correction and human overrides. All eight synthetic routing scenarios passed.}
 \itemline{\href{https://github.com/Roaa-838/NIU-movement-segmentation-poc}{Movement segmentation}}{Refactored the results API loader to read xarray metadata and load Zarr masks on demand. Demonstrated on an 842-frame worm track.}
+
+\itemline{\href{https://github.com/Roaa-838/SearchEngineWeb}{Lexical retrieval}}{Built a PyTerrier search application for TF-IDF, BM25 and WordNet expansion. Implemented relevance-based precision, recall and average precision.}
 
 \cvsection{Experience and tools}
 \entry{Data Science and Machine Learning Intern, GTC (remote)}{Summer 2025}

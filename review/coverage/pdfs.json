@@ -1,0 +1,28 @@
+{
+  "Academic": {
+    "pages": 2,
+    "links_by_page": [
+      10,
+      10
+    ],
+    "embedded_unicode_fonts": 7,
+    "minimum_text_pt": 9.96
+  },
+  "Industry": {
+    "pages": 2,
+    "links_by_page": [
+      10,
+      12
+    ],
+    "embedded_unicode_fonts": 5,
+    "minimum_text_pt": 9.96
+  },
+  "Statement": {
+    "pages": 1,
+    "links_by_page": [
+      12
+    ],
+    "embedded_unicode_fonts": 2,
+    "minimum_text_pt": 11.96
+  }
+}

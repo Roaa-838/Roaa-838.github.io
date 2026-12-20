@@ -4,12 +4,12 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>Deepfake detection &amp; explanation faithfulness | Roaa Raafat</title>
-<meta content="Mean held-out accuracy increased from 86.77% to 88.13% with simulated annealing on a balanced, deduplicated 7,000-image CIFAKE subset. Cross-generator transfer remained weak; ACO feature selection did not outperform matched-size controls." name="description"/>
+<title>Deepfake detection &amp; explanation faithfulness | Roaa Raafat Nasr</title>
+<meta content="I optimized a CNN for deepfake detection and tested how well its predictions and explanations held up under image corruption and generator shift." name="description"/>
 <link href="https://roaa-838.github.io/case-studies/deepfake.html" rel="canonical"/>
 <meta content="article" property="og:type"/>
-<meta content="Deepfake detection &amp; explanation faithfulness | Roaa Raafat" property="og:title"/>
-<meta content="Mean held-out accuracy increased from 86.77% to 88.13% with simulated annealing on a balanced, deduplicated 7,000-image CIFAKE subset. Cross-generator transfer remained weak; ACO feature selection did not outperform matched-size controls." property="og:description"/>
+<meta content="Deepfake detection &amp; explanation faithfulness | Roaa Raafat Nasr" property="og:title"/>
+<meta content="I optimized a CNN for deepfake detection and tested how well its predictions and explanations held up under image corruption and generator shift." property="og:description"/>
 <meta content="https://roaa-838.github.io/case-studies/deepfake.html" property="og:url"/>
 <meta content="https://roaa-838.github.io/assets/research-figures/curated/deepfake-search-and-robustness.webp" property="og:image"/>
 <meta content="summary" name="twitter:card"/>
@@ -19,7 +19,7 @@
 <body>
 <a class="skip" href="#main" tabindex="0">Skip to main content</a>
 <header class="site-header"><nav aria-label="Main navigation" class="wrap nav">
-<a class="brand" href="../index.html">Roaa Raafat</a>
+<a class="brand" href="../index.html">Roaa Raafat Nasr</a>
 <div class="navlinks"><a href="../research.html">Research</a><a href="../engineering.html">Engineering</a><a href="../index.html#education">About</a><a href="../index.html#contact">Contact</a></div>
 </nav></header>
 <main class="wrap case-main" id="main">
@@ -28,16 +28,15 @@
 </p>
 <header class="case-hero">
 <p class="eyebrow">December 2025 · Collaborative undergraduate report</p>
-<p class="status">Collaborative undergraduate report</p>
 <h1>Deepfake detection &amp; explanation faithfulness</h1>
-<p class="lead">Can fixed-budget optimization improve detection accuracy and explanation quality, and do improvements transfer beyond the training generator?</p>
+<p class="lead">I optimized a CNN for deepfake detection and tested how well its predictions and explanations held up under image corruption and generator shift.</p>
 <div class="actions">
-<a class="btn primary" href="../assets/Deepfake_Optimization_and_Explainability.pdf">Original report PDF</a>
+<a class="btn primary" href="../assets/Deepfake_Optimization_and_Explainability.pdf">Read the report (PDF)</a>
 <a class="btn" href="../index.html#contact">Contact Roaa</a>
 </div>
-</header><nav aria-label="On this page" class="case-links"><a href="#research-question">Research question</a><a href="#reported-finding">Reported finding</a><a href="#my-individual-contribution">My individual contribution</a><a href="#original-report-figures">Original report figures</a><a href="#methods-tools">Methods &amp; tools</a><a href="#limitations-proposed-next-step">Limitations &amp; proposed next step</a><a href="#reproduction">Reproducibility</a></nav>
+</header><nav aria-label="On this page" class="case-links"><a href="#research-question">Research question</a><a href="#reported-finding">Results</a><a href="#my-individual-contribution">My contribution</a><a href="#original-report-figures">Figures</a><a href="#methods-tools">Methods &amp; tools</a><a href="#limitations-proposed-next-step">Limitations and next steps</a><a href="#reproduction">Reproducibility</a></nav>
 <section class="section" id="research-question"><h2>Research question</h2><p>Can equal-budget search improve clean detection accuracy and explanation quality, and do those gains survive corruption and generator shift?</p></section><section class="section" id="reported-finding">
-<h2>Reported finding</h2>
+<h2>Results</h2>
 <div class="metrics">
 <div class="metric">
 <strong>86.77%</strong>
@@ -52,7 +51,7 @@
 <span>Absolute difference</span>
 </div>
 </div>
-<p>Mean held-out accuracy increased from 86.77% to 88.13% with simulated annealing on a balanced, deduplicated 7,000-image CIFAKE subset. Cross-generator transfer remained weak; ACO feature selection did not outperform matched-size controls.</p>
+<p>On a balanced, deduplicated subset of 7,000 CIFAKE images, simulated annealing raised mean clean holdout accuracy from 86.77% to 88.13%. Transfer to BigGAN reached 47.50% balanced accuracy.</p>
 <figure aria-label="Held-out mean accuracy: baseline 86.77 percent; simulated annealing 88.13 percent" class="chart">
 <h3>Reconstructed chart · Mean held-out accuracy</h3>
 <div class="bar-row">
@@ -75,18 +74,16 @@
 <span>0%</span>
 <span>100%</span>
 </div>
-<figcaption>Summary visualization of reported values, not an original PDF figure. Absolute difference: +1.36 percentage points.</figcaption>
+<figcaption>Simulated annealing gained 1.36 percentage points over the baseline on the clean holdout.</figcaption>
 </figure>
-<div aria-label="Clean results: mean ± sample SD across three training seeds; corruption and cross-generator tests are distinct conditions (PDF pp. 4–5)." class="table-wrap" role="region" tabindex="0"><table><caption>Clean results: mean ± sample SD across three training seeds; corruption and cross-generator tests are distinct conditions (PDF pp. 4–5).</caption><thead><tr><th scope="col">Configuration / test</th><th scope="col">Reported score</th></tr></thead><tbody><tr><th scope="row">Default CNN, clean</th><td>86.77 ± 0.81%</td></tr><tr><th scope="row">Random search, clean</th><td>87.73 ± 0.15%</td></tr><tr><th scope="row">Simulated annealing, clean</th><td>88.13 ± 1.63%</td></tr><tr><th scope="row">Gaussian blur</th><td>59.43%</td></tr><tr><th scope="row">BigGAN transfer</th><td>47.50% balanced accuracy</td></tr><tr><th scope="row">Midjourney transfer</th><td>52.50% balanced accuracy</td></tr></tbody></table></div><p class="callout"><strong>What this experiment reveals:</strong> Simulated annealing improved the clean baseline, but its advantage over random search was uncertain. Under matched-cardinality retraining, ACO reached 77.80% versus 81.90% for random masks. Firefly-tuned Grid-LIME improved stability by 0.054 and held-out surrogate R² by 0.017; Grad-CAM tuning traded deletion against insertion performance. <a href="../assets/Deepfake_Optimization_and_Explainability.pdf#page=4">Tables III–V</a>.</p></section>
+<div aria-label="Clean accuracy is the mean ± sample SD across three seeds. Corruption and cross-generator tests use separate evaluation sets." class="table-wrap" role="region" tabindex="0"><table><caption>Clean accuracy is the mean ± sample SD across three seeds. Corruption and cross-generator tests use separate evaluation sets.</caption><thead><tr><th scope="col">Configuration / test</th><th scope="col">Score</th></tr></thead><tbody><tr><th scope="row">Default CNN, clean</th><td>86.77 ± 0.81%</td></tr><tr><th scope="row">Random search, clean</th><td>87.73 ± 0.15%</td></tr><tr><th scope="row">Simulated annealing, clean</th><td>88.13 ± 1.63%</td></tr><tr><th scope="row">Gaussian blur</th><td>59.43%</td></tr><tr><th scope="row">BigGAN transfer</th><td>47.50% balanced accuracy</td></tr><tr><th scope="row">Midjourney transfer</th><td>52.50% balanced accuracy</td></tr></tbody></table></div><p class="callout">The advantage over random search was uncertain. With equal numbers of selected features, ant-colony masks reached 77.80% accuracy versus 81.90% for random masks. Firefly tuning increased Grid-LIME stability by 0.054 and held-out surrogate R² by 0.017. Grad-CAM tuning traded off deletion and insertion performance. <a href="../assets/Deepfake_Optimization_and_Explainability.pdf#page=4">Tables III–V</a></p></section>
 <section class="section" id="my-individual-contribution">
-<h2>My individual contribution</h2>
-<p class="contribution">Designed and implemented simulated annealing, tabu search, hill climbing and particle swarm hyperparameter searches; formulated ACO spatial selection and cuckoo-search PSO coefficient tuning; implemented whale optimization for Grad-CAM, firefly optimization for LIME and bat optimization for SHAP.</p>
-<p class="scope">The study and results are collaborative. This section identifies my reported contribution without claiming sole authorship.</p>
-<p class="scope"><a href="../assets/Deepfake_Optimization_and_Explainability.pdf#page=5">Verify my work in the original author-contribution statement (p. 5).</a></p></section>
-<section class="section" id="original-report-figures"><h2>Original report figures</h2><p>Selected original figures, cropped only to remove surrounding prose or whitespace. The source PDF provides full context.</p><div class="evidence-gallery curated-gallery"><figure class="figure curated-figure"><a href="../assets/research-figures/curated/deepfake-search-and-robustness.webp"><img alt="Fig. 1 — Validation search trajectories and held-out corruption performance." decoding="async" height="490" loading="lazy" src="../assets/research-figures/curated/deepfake-search-and-robustness.webp" width="777"/></a><figcaption>Fig. 1 — Validation search trajectories and held-out corruption performance. <a href="../assets/Deepfake_Optimization_and_Explainability.pdf#page=4">Original PDF, p. 4</a> · <a href="../assets/research-figures/curated/deepfake-search-and-robustness.webp">Full size</a></figcaption></figure><figure class="figure curated-figure"><a href="../assets/research-figures/curated/deepfake-gradcam-qualitative.webp"><img alt="Fig. 2 — Original input, Grad-CAM and WOA post-processing on two held-out examples." decoding="async" height="644" loading="lazy" src="../assets/research-figures/curated/deepfake-gradcam-qualitative.webp" width="777"/></a><figcaption>Fig. 2 — Original input, Grad-CAM and WOA post-processing on two held-out examples. <a href="../assets/Deepfake_Optimization_and_Explainability.pdf#page=5">Original PDF, p. 5</a> · <a href="../assets/research-figures/curated/deepfake-gradcam-qualitative.webp">Full size</a></figcaption></figure></div></section>
+<h2>My contribution</h2>
+<p class="contribution">I implemented simulated annealing, tabu search, hill climbing and particle swarm optimization. I also designed ant-colony spatial selection and cuckoo-search tuning for swarm coefficients. For explanations, I applied whale optimization to Grad-CAM, firefly optimization to LIME and bat optimization to SHAP.</p>
+</section>
+<section class="section" id="original-report-figures"><h2>Figures</h2><div class="evidence-gallery curated-gallery"><figure class="figure curated-figure"><a href="../assets/research-figures/curated/deepfake-search-and-robustness.webp"><img alt="Fig. 1 — Validation search trajectories and held-out corruption performance." decoding="async" height="490" loading="lazy" src="../assets/research-figures/curated/deepfake-search-and-robustness.webp" width="777"/></a><figcaption>Fig. 1 — Validation search trajectories and held-out corruption performance. <a href="../assets/Deepfake_Optimization_and_Explainability.pdf#page=4">Report, p. 4</a> · <a href="../assets/research-figures/curated/deepfake-search-and-robustness.webp">Full size</a></figcaption></figure><figure class="figure curated-figure"><a href="../assets/research-figures/curated/deepfake-gradcam-qualitative.webp"><img alt="Fig. 2 — Original input, Grad-CAM and WOA post-processing on two held-out examples." decoding="async" height="644" loading="lazy" src="../assets/research-figures/curated/deepfake-gradcam-qualitative.webp" width="777"/></a><figcaption>Fig. 2 — Original input, Grad-CAM and WOA post-processing on two held-out examples. <a href="../assets/Deepfake_Optimization_and_Explainability.pdf#page=5">Report, p. 5</a> · <a href="../assets/research-figures/curated/deepfake-gradcam-qualitative.webp">Full size</a></figcaption></figure></div></section>
 <section class="section" id="methods-tools">
 <h2>Methods &amp; tools</h2>
-<p>Fixed-budget hyperparameter search, multiple seeds, feature selection and held-out evaluation of explanation tuning.</p>
 <div class="tags">
 <span>CIFAKE</span>
 <span>Metaheuristics</span>
@@ -94,24 +91,23 @@
 <span>LIME</span>
 <span>SHAP</span>
 </div>
-<p>Five search methods received eight distinct candidate evaluations each. Candidate models trained for three epochs. The selected configuration and default baseline were compared on a 1,000-image holdout over three training seeds. Validation search used balanced accuracy. The clean-test table reports accuracy, and GenImage transfer reports balanced accuracy.</p></section>
+<p>Each of five search methods evaluated eight candidates with three epochs of training per candidate. We selected configurations by validation balanced accuracy, then refit the chosen model and the default CNN across three seeds for the 1,000-image holdout.</p></section>
 <section class="section" id="limitations-proposed-next-step">
-<h2>Limitations &amp; proposed next step</h2>
-<p>The +1.36 percentage-point gain is specific to this reported experiment; weak cross-generator transfer limits generalization. ACO did not outperform the matched-size comparison. No claim of universal improvement or external deployment.</p>
-<p>
-<strong>Proposed follow-up:</strong> Evaluate on independent generators and inspect explanation faithfulness with consistent budgets and uncertainty estimates.</p>
+<h2>Limitations and next steps</h2>
+<p>The detector reached 47.50% balanced accuracy on BigGAN images. Performance on clean CIFAKE images was a poor guide to cross-generator transfer.</p>
+<p>A follow-up study would compare additional generators under equal search budgets and estimate uncertainty in explanation faithfulness.</p>
 </section>
-<section class="section" id="reproduction"><h2>Reproducibility</h2><p>Use the deterministic subset construction in Section III, lock the untouched 1,000-image holdout, screen eight candidates per method on development data, and refit selected configurations across the reported seeds. Evaluate corruption and cross-generator transfer separately.</p><p><a href="../assets/Deepfake_Optimization_and_Explainability.pdf#page=2">Experimental protocol</a> (PDF pp. 2–3). The project page includes the report and figure sources.</p><p>The <a href="https://github.com/Roaa-838/NIC_Final_Project/blob/4b7694db0e01a9f481617bca168b36af39fe5369/Final_project_nature_(Main_Notebook)_combined_V2.ipynb">course notebook</a> and its <a href="https://github.com/Roaa-838/NIC_Final_Project/blob/4b7694db0e01a9f481617bca168b36af39fe5369/README.md">README</a> describe a different experiment. The README selects tabu search for Phase II and lists 89.67% accuracy. The PDF reports the equal-budget refit study and its 88.13% three-seed mean for simulated annealing. A matching run export for the PDF remains unverified.</p></section><section class="section" id="explore-more-work">
+<section class="section" id="reproduction"><h2>Reproducibility</h2><p>Use the deterministic CIFAKE subset from Section III. Reserve the 1,000-image holdout before the search, then refit each selected configuration across the three seeds. Evaluate corruption and cross-generator transfer separately.</p><p><a href="../assets/Deepfake_Optimization_and_Explainability.pdf#page=2">Experimental protocol</a></p><p><a href="https://github.com/Roaa-838/NIC_Final_Project/blob/4b7694db0e01a9f481617bca168b36af39fe5369/Final_project_nature_(Main_Notebook)_combined_V2.ipynb">Earlier course experiment</a> · <a href="https://github.com/Roaa-838/NIC_Final_Project/blob/4b7694db0e01a9f481617bca168b36af39fe5369/README.md">Tabu-search configuration</a></p></section><section class="section" id="explore-more-work">
 <h2>Explore more work</h2>
 <div class="actions">
 <a class="btn" href="../index.html#research">All research reports</a>
 <a class="btn" href="../index.html#selected">Selected work</a>
 </div>
 </section>
-<details class="source-notes"><summary>Evidence and source notes</summary><ul><li id="evidence-deepfake.design"><p>Balanced 7,000-image pixel-deduplicated CIFAKE subset with untouched 1,000-image holdout. Eight candidate evaluations per search method, three training epochs per candidate, three seeds for final refits.</p><p class="scope"><a href="../assets/Deepfake_Optimization_and_Explainability.pdf#page=1">Sections III–IV and Tables I–III (PDF 1, 2, 3, 4)</a></p></li><li id="evidence-deepfake.results"><p>Default 86.77 ± 0.81%, random 87.73 ± 0.15%, annealing 88.13 ± 1.63% clean accuracy. Difference +1.36 pp vs default. Gaussian blur 59.43% accuracy; BigGAN 47.50% and Midjourney 52.50% balanced accuracy.</p><p class="scope"><a href="../assets/Deepfake_Optimization_and_Explainability.pdf#page=3">Table III, Fig. 1 and §IV-C (PDF 3, 4, 5)</a></p></li><li id="evidence-deepfake.explanations"><p>Matched-cardinality ACO 77.80% vs random 81.90%; Grid-LIME stability +0.054 and R² +0.017; Grad-CAM deletion/insertion trade-off; Grid-SHAP query cost increased without significant fidelity gain.</p><p class="scope"><a href="../assets/Deepfake_Optimization_and_Explainability.pdf#page=4">Tables IV–V and Fig. 2 (PDF 4, 5)</a></p></li><li id="evidence-deepfake.ownership"><p>Implemented simulated annealing, tabu, hill climbing, PSO, ACO spatial selection, cuckoo tuning and whale/firefly/bat explanation optimization.</p><p class="scope"><a href="../assets/Deepfake_Optimization_and_Explainability.pdf#page=5">Author Contributions (PDF 5)</a></p></li><li id="evidence-deepfake.versions"><p>The course README selects tabu search and lists 89.67% accuracy. The report separately gives 88.13% for simulated annealing on its three-seed clean holdout. The two results have different documented protocols.</p><p class="scope"><a href="https://github.com/Roaa-838/NIC_Final_Project/blob/4b7694db0e01a9f481617bca168b36af39fe5369/README.md">Course README, Phase I and Phase II</a> · <a href="../assets/Deepfake_Optimization_and_Explainability.pdf#page=3">Final refit study and Table III (PDF 3, 4)</a></p></li></ul></details></main>
+<details class="source-notes"><summary>References</summary><ul><li id="evidence-deepfake.design"><a href="../assets/Deepfake_Optimization_and_Explainability.pdf#page=1">Study design</a></li><li id="evidence-deepfake.results"><a href="../assets/Deepfake_Optimization_and_Explainability.pdf#page=3">Clean and transfer accuracy</a></li><li id="evidence-deepfake.explanations"><a href="../assets/Deepfake_Optimization_and_Explainability.pdf#page=4">Explanation metrics</a></li><li id="evidence-deepfake.ownership"><a href="../assets/Deepfake_Optimization_and_Explainability.pdf#page=5">Author contributions, p. 5</a></li></ul></details></main>
 <footer class="footer">
 <div class="wrap footer-inner">
-<span>© Roaa Raafat · AI engineering &amp; applied research</span>
+<span>© Roaa Raafat Nasr · AI engineering &amp; applied research</span>
 <a href="#main">Back to top ↑</a>
 </div>
 </footer>

@@ -1,5 +1,9 @@
 # CV discrepancy matrix
 
+## Evidence coverage · 20 December 2026
+
+The industry CV now credits the CSAI 302 text RAG backend with FAISS integration. The team’s index builder and interface have separate authors. The visual project uses ColQwen2 and exact in-memory MaxSim. KnowledgeLens remains scoped to loaders and provider examples. Additional training still lacks independently confirmed credential links. See the [project audit and validation record](evidence-coverage.md) for the new claims and qualifications.
+
 ## Reconstructed editions · 13 December 2026
 
 The owner authorized reconstruction from the portfolio PDFs. Both editable LaTeX editions have been built, rendered and validated. The revised CVs use exact in-memory MaxSim, describe the KnowledgeLens loaders and standalone provider calls, qualify the CXR mock run and TrustRAG synthetic benchmark, and attribute the thesis outcomes to the team. Both include the two verified IBM certificates. The official transcript supports the rounded CGPA of 3.1/4.0. The reported 87/100 equivalence was omitted.

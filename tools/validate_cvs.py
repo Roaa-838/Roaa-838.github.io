@@ -1,4 +1,4 @@
-"""Validate CV page structure, text order, evidence-sensitive wording, fonts and links."""
+"""Check the CVs and research statement for readable text, evidence, fonts and links."""
 import argparse
 import json
 import re
@@ -10,12 +10,16 @@ import pymupdf
 
 
 ROOT = Path(__file__).resolve().parents[1]
-EDITIONS = ("Academic", "Industry")
+DOCUMENTS = {
+    "Academic": "Roaa_Raafat_Academic_CV.pdf",
+    "Industry": "Roaa_Raafat_Industry_CV.pdf",
+    "Statement": "Roaa_Raafat_Research_Statement.pdf",
+}
 # Page-ordered landmarks double as a regression check for ATS reading order.
 SECTIONS = {
     "Academic": [
         ("Roaa Raafat Nasr", "Research interests", "Education", "Bachelor’s thesis",
-         "Collaborative undergraduate research"),
+         "Individual research", "Collaborative undergraduate research"),
         ("Collaborative undergraduate research (continued)", "Research software",
          "Experience and tools", "Professional development", "Languages."),
     ],
@@ -23,6 +27,10 @@ SECTIONS = {
         ("Roaa Raafat Nasr", "Profile", "Engineering projects", "Professional experience",
          "Technical skills", "Foundational."),
         ("Scientific software and applied research", "Education", "Professional development", "Languages."),
+    ],
+    "Statement": [
+        ("Roaa Raafat Nasr", "Research question", "What counts as generalization?",
+         "From search to evidence-grounded answers", "Proposed graduate research"),
     ],
 }
 COMMON = (
@@ -32,17 +40,32 @@ COMMON = (
     "Additional training.",
 )
 SPECIFIC = {
-    "Academic": ("5–11 updates", "48–63", "24 CIFAR-10", "82.72%", "752 complete", "0.233"),
-    "Industry": ("End-to-end retrieval and grounded generation are unverified", "ten-sample comparison used mock mode",
-                 "six valid report-generation cases", "1,207 rows", "366.41 vehicles per 20-minute interval"),
+    "Academic": ("21.7%", "366.41", "468.13", "0.00383", "0.00874", "PyTerrier",
+                 "5–11 updates", "48–63", "24 CIFAR-10", "82.72%", "752 complete", "0.233"),
+    "Industry": ("Text RAG with FAISS", "Spark 3.5.8", "20.45, 11.21 and 8.83", "YOLOv8n",
+                 "Implemented LangChain loaders", "Separate examples call Gemini and Groq directly",
+                 "ten-sample comparison used mock mode", "six valid report-generation cases",
+                 "1,207 rows", "366.41 vehicles per 20-minute interval"),
+    "Statement": ("21.7%", "366.41", "468.13", "65 synthetic questions", "eight fictional PDFs",
+                  "exact in-memory MaxSim", "47.50% balanced accuracy"),
 }
 REQUIRED_LINKS = {
     "mailto:roaaraafatzahran2003@gmail.com", "https://roaa-838.github.io/",
     "https://github.com/Roaa-838", "https://www.linkedin.com/in/Roaa-Raafat",
     "https://github.com/Roaa-838/TrustRAG-Bench", "https://github.com/Roaa-838/Multimodal-RAG",
+    "https://github.com/Roaa-838/UrbanTwin-AI", "https://github.com/Roaa-838/SearchEngineWeb",
+}
+CV_LINKS = {
     "https://www.coursera.org/verify/professional-cert/WJV9WATTKIL1",
     "https://www.coursera.org/verify/professional-cert/KH5KA9B5U7AC",
     "https://roaa-838.github.io/assets/SUMOFlowAI_Thesis.pdf",
+}
+PROJECT_LINKS = {
+    "Academic": {"https://github.com/Roaa-838/GANS_Assignment1_AE_VAE"},
+    "Industry": {"https://github.com/Roaa-838/RAG-project-CSAI302",
+                 "https://github.com/Roaa-838/BigData-MiniProject2-SparkCaseStudy",
+                 "https://github.com/Roaa-838/ComputerVision_BowlingProject"},
+    "Statement": {"https://github.com/Roaa-838/RAG-project-CSAI302"},
 }
 
 
@@ -60,7 +83,7 @@ def inspect_cv(path, edition):
     fonts = set()
     body_sizes = []
     with pymupdf.open(path) as doc:
-        require(len(doc) == 2, "expected two pages")
+        require(len(doc) == len(SECTIONS[edition]), "unexpected page count")
         for page, headings in zip(doc, SECTIONS[edition]):
             text = normalized(page.get_text())
             pages.append(text)
@@ -96,11 +119,20 @@ def inspect_cv(path, edition):
             destinations.append(links)
 
     text = " ".join(pages)
-    for claim in COMMON + SPECIFIC[edition]:
+    required_claims = SPECIFIC[edition]
+    required_links = REQUIRED_LINKS | PROJECT_LINKS[edition]
+    if edition != "Statement":
+        required_claims += COMMON
+        required_links |= CV_LINKS
+    for claim in required_claims:
         require(claim in text, f"missing evidence or scope: {claim}")
-    require(not re.search(r"87\s*/\s*100|\bFAISS\b|\bChromaDB\b|\ufffd", text),
+    require(not re.search(r"87\s*/\s*100|\bChromaDB\b|\ufffd", text),
             "unsupported claim or broken Unicode")
-    require(REQUIRED_LINKS <= set(sum(destinations, [])), "missing required destination")
+    # FAISS belongs to the text backend. The visual project uses MaxSim.
+    if "FAISS" in text:
+        require(edition == "Industry" and text.count("FAISS") == text.count("Text RAG with FAISS") == 1,
+                "FAISS attribution must be scoped to the text project")
+    require(required_links <= set(sum(destinations, [])), "missing required destination")
     require(min(body_sizes) >= 9.5, "text smaller than the approved date-label size")
     report = {"pages": len(pages), "links_by_page": [len(v) for v in destinations],
               "embedded_unicode_fonts": len(fonts), "minimum_text_pt": round(min(body_sizes), 2)}
@@ -113,8 +145,7 @@ def main():
     parser.add_argument("--compare", type=Path, help="Compare selectable page text and link order to another build")
     args = parser.parse_args()
     results = {}
-    for edition in EDITIONS:
-        name = f"Roaa_Raafat_{edition}_CV.pdf"
+    for edition, name in DOCUMENTS.items():
         pages, links, results[edition] = inspect_cv(args.pdf_dir / name, edition)
         if args.compare:
             other_pages, other_links, _ = inspect_cv(args.compare / name, edition)
