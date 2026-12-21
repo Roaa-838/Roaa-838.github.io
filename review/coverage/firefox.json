@@ -1,0 +1,112 @@
+{
+  "browser": "firefox",
+  "version": "162.0",
+  "widths": [
+    320,
+    390,
+    768,
+    1440
+  ],
+  "pages": 23,
+  "images_checked": 128,
+  "media_checks": 3,
+  "video_metadata": {
+    "supported": true,
+    "width": 1680,
+    "height": 720,
+    "seconds": 60.666992
+  },
+  "first_viewport": {
+    "320": {
+      "portrait": {
+        "top": 109,
+        "bottom": 187,
+        "visible": true
+      },
+      "degree": {
+        "top": 209,
+        "bottom": 295,
+        "visible": true
+      },
+      "firstProject": {
+        "top": 746,
+        "bottom": 778,
+        "visible": true
+      },
+      "dashboard": {
+        "top": 884,
+        "bottom": 1006,
+        "visible": false
+      }
+    },
+    "390": {
+      "portrait": {
+        "top": 93,
+        "bottom": 171,
+        "visible": true
+      },
+      "degree": {
+        "top": 178,
+        "bottom": 221,
+        "visible": true
+      },
+      "firstProject": {
+        "top": 542,
+        "bottom": 573,
+        "visible": true
+      },
+      "dashboard": {
+        "top": 653,
+        "bottom": 809,
+        "visible": true
+      }
+    },
+    "768": {
+      "portrait": {
+        "top": 136,
+        "bottom": 376,
+        "visible": true
+      },
+      "degree": {
+        "top": 186,
+        "bottom": 228,
+        "visible": true
+      },
+      "firstProject": {
+        "top": 588,
+        "bottom": 620,
+        "visible": true
+      },
+      "dashboard": {
+        "top": 724,
+        "bottom": 878,
+        "visible": true
+      }
+    },
+    "1440": {
+      "portrait": {
+        "top": 173,
+        "bottom": 412,
+        "visible": true
+      },
+      "degree": {
+        "top": 235,
+        "bottom": 285,
+        "visible": true
+      },
+      "firstProject": {
+        "top": 700,
+        "bottom": 747,
+        "visible": true
+      },
+      "dashboard": {
+        "top": 752,
+        "bottom": 997,
+        "visible": true
+      }
+    }
+  },
+  "axe": false,
+  "functional_failures": [],
+  "axe_violations": []
+}

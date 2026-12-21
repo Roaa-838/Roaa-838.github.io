@@ -1,4 +1,4 @@
-"""Render the evidence disclosures from the reviewed claim manifest."""
+"""Publish selected reference links while keeping editorial notes in the manifest."""
 import argparse
 from html import escape
 import json
@@ -14,16 +14,19 @@ def disclosure(records, prefix):
     for record in records:
         links = []
         for source in record["sources"]:
+            label = source.get("public_label")
+            if not label:
+                continue
             artifact = source["artifact"]
             href = artifact if artifact.startswith("https://") else prefix + artifact
-            label = source["locator"]
             if pages := source.get("pages"):
                 href += f"#page={pages[0]}"
-                label += " (PDF " + ", ".join(str(page) for page in pages) + ")"
             links.append(f'<a href="{escape(href, quote=True)}">{escape(label)}</a>')
-        items.append(f'<li id="evidence-{escape(record["id"])}"><p>{escape(record["claim"])}</p>'
-                     f'<p class="scope">{" · ".join(links)}</p></li>')
-    return BeautifulSoup('<details class="source-notes"><summary>Evidence and source notes</summary><ul>'
+        if links:
+            items.append(f'<li id="evidence-{escape(record["id"])}">{" · ".join(links)}</li>')
+    if not items:
+        raise ValueError("Each reference list needs at least one public link")
+    return BeautifulSoup('<details class="source-notes"><summary>References</summary><ul>'
                          + "".join(items) + "</ul></details>", "html.parser").details
 
 

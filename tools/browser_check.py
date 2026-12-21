@@ -141,6 +141,11 @@ def run(args):
                     page.keyboard.press("Enter")
                     if not notes.evaluate("el => el.open"):
                         failures.append([width, rel, "evidence disclosure"])
+                for summary in page.locator(".run-note summary").all():
+                    summary.focus()
+                    page.keyboard.press("Enter")
+                    if not summary.evaluate("el => el.parentElement.open"):
+                        failures.append([width, rel, "project disclosure"])
                 if page.evaluate("document.documentElement.scrollWidth > innerWidth"):
                     failures.append([width, rel, "expanded evidence overflow"])
                 if page.evaluate("getComputedStyle(document.documentElement).scrollBehavior") != "auto":

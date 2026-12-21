@@ -4,12 +4,12 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>Glucose, BMI &amp; diabetes: statistical inference | Roaa Raafat</title>
-<meta content="In 768 Pima Indians Diabetes records, outcome-positive participants had higher mean glucose (31.68 mg/dL) and BMI (4.55 kg/m²); pooled correlation was weak (r = 0.233). Associations are not causal." name="description"/>
+<title>Glucose, BMI &amp; diabetes: statistical inference | Roaa Raafat Nasr</title>
+<meta content="I estimated glucose and BMI differences between diabetes outcome groups and compared pooled and within-group correlations." name="description"/>
 <link href="https://roaa-838.github.io/case-studies/glucose-bmi.html" rel="canonical"/>
 <meta content="article" property="og:type"/>
-<meta content="Glucose, BMI &amp; diabetes: statistical inference | Roaa Raafat" property="og:title"/>
-<meta content="In 768 Pima Indians Diabetes records, outcome-positive participants had higher mean glucose (31.68 mg/dL) and BMI (4.55 kg/m²); pooled correlation was weak (r = 0.233). Associations are not causal." property="og:description"/>
+<meta content="Glucose, BMI &amp; diabetes: statistical inference | Roaa Raafat Nasr" property="og:title"/>
+<meta content="I estimated glucose and BMI differences between diabetes outcome groups and compared pooled and within-group correlations." property="og:description"/>
 <meta content="https://roaa-838.github.io/case-studies/glucose-bmi.html" property="og:url"/>
 <meta content="https://roaa-838.github.io/assets/research-figures/curated/glucose-bmi-outcome-distributions.webp" property="og:image"/>
 <meta content="summary" name="twitter:card"/>
@@ -19,7 +19,7 @@
 <body>
 <a class="skip" href="#main" tabindex="0">Skip to main content</a>
 <header class="site-header"><nav aria-label="Main navigation" class="wrap nav">
-<a class="brand" href="../index.html">Roaa Raafat</a>
+<a class="brand" href="../index.html">Roaa Raafat Nasr</a>
 <div class="navlinks"><a href="../research.html">Research</a><a href="../engineering.html">Engineering</a><a href="../index.html#education">About</a><a href="../index.html#contact">Contact</a></div>
 </nav></header>
 <main class="wrap case-main" id="main">
@@ -28,16 +28,15 @@
 </p>
 <header class="case-hero">
 <p class="eyebrow">December 2024 · Collaborative undergraduate report</p>
-<p class="status">Collaborative undergraduate report</p>
 <h1>Glucose, BMI &amp; diabetes: statistical inference</h1>
-<p class="lead">How do glucose and BMI differ across observed diabetes outcome groups, and how strongly are they correlated?</p>
+<p class="lead">I estimated glucose and BMI differences between diabetes outcome groups and compared pooled and within-group correlations.</p>
 <div class="actions">
-<a class="btn primary" href="../assets/Glucose_BMI_Diabetes_Statistical_Inference.pdf">Original report PDF</a>
+<a class="btn primary" href="../assets/Glucose_BMI_Diabetes_Statistical_Inference.pdf">Read the report (PDF)</a>
 <a class="btn" href="../index.html#contact">Contact Roaa</a>
 </div>
-</header><nav aria-label="On this page" class="case-links"><a href="#research-question">Research question</a><a href="#reported-finding">Reported finding</a><a href="#my-individual-contribution">My individual contribution</a><a href="#original-report-figures">Original report figures</a><a href="#methods-tools">Methods &amp; tools</a><a href="#limitations-proposed-next-step">Limitations &amp; proposed next step</a><a href="#reproduction">Reproducibility</a></nav>
+</header><nav aria-label="On this page" class="case-links"><a href="#research-question">Research question</a><a href="#reported-finding">Results</a><a href="#my-individual-contribution">My contribution</a><a href="#original-report-figures">Figures</a><a href="#methods-tools">Methods &amp; tools</a><a href="#limitations-proposed-next-step">Limitations and next steps</a><a href="#reproduction">Reproducibility</a></nav>
 <section class="section" id="research-question"><h2>Research question</h2><p>How do glucose and BMI differ by recorded diabetes outcome, and does their pooled association persist within each group?</p></section><section class="section" id="reported-finding">
-<h2>Reported finding</h2>
+<h2>Results</h2>
 <div class="metrics">
 <div class="metric">
 <strong>768</strong>
@@ -56,41 +55,38 @@
 <span>Pooled correlation r</span>
 </div>
 </div>
-<p>In 768 Pima Indians Diabetes records, outcome-positive participants had higher mean glucose (31.68 mg/dL) and BMI (4.55 kg/m²); pooled correlation was weak (r = 0.233). Associations are not causal.</p>
-<div aria-label="Original report Tables II and IV; intervals are pointwise, with bootstrap intervals for correlations." class="table-wrap" role="region" tabindex="0"><table><caption>Original report Tables II and IV; intervals are pointwise, with bootstrap intervals for correlations.</caption><thead><tr><th scope="col">Estimate</th><th scope="col">Reported value</th><th scope="col">Pointwise 95% CI</th></tr></thead><tbody><tr><th scope="row">Glucose mean difference</th><td>31.68 mg/dL</td><td>27.49 to 35.86</td></tr><tr><th scope="row">BMI mean difference</th><td>4.55 kg/m²</td><td>3.56 to 5.53</td></tr><tr><th scope="row">Pooled Pearson r</th><td>0.233</td><td>0.169 to 0.299</td></tr><tr><th scope="row">Outcome 0 Pearson r</th><td>0.123</td><td>0.034 to 0.210</td></tr><tr><th scope="row">Outcome 1 Pearson r</th><td>0.057</td><td>−0.058 to 0.174</td></tr></tbody></table></div><p class="callout"><strong>Statistical interpretation:</strong> The weaker within-group correlations suggest that between-group separation partly drives the pooled association. The outcome-positive interval includes zero. These are descriptive associations, not a formal test of between-group correlation differences or evidence of causality.</p></section>
+<p>Across 768 records in the Pima Indians Diabetes dataset, the outcome-positive group had a mean glucose level 31.68 mg/dL higher and a mean BMI 4.55 kg/m² higher than the outcome-negative group.</p>
+<div aria-label="Pointwise 95% confidence intervals. Correlation intervals use bootstrap resampling. Tables II and IV." class="table-wrap" role="region" tabindex="0"><table><caption>Pointwise 95% confidence intervals. Correlation intervals use bootstrap resampling. Tables II and IV.</caption><thead><tr><th scope="col">Estimate</th><th scope="col">Value</th><th scope="col">Pointwise 95% CI</th></tr></thead><tbody><tr><th scope="row">Glucose mean difference</th><td>31.68 mg/dL</td><td>27.49 to 35.86</td></tr><tr><th scope="row">BMI mean difference</th><td>4.55 kg/m²</td><td>3.56 to 5.53</td></tr><tr><th scope="row">Pooled Pearson r</th><td>0.233</td><td>0.169 to 0.299</td></tr><tr><th scope="row">Outcome 0 Pearson r</th><td>0.123</td><td>0.034 to 0.210</td></tr><tr><th scope="row">Outcome 1 Pearson r</th><td>0.057</td><td>−0.058 to 0.174</td></tr></tbody></table></div><p class="callout">The pooled correlation was 0.233 across 752 complete pairs. Both within-group correlations were weaker, suggesting that group separation contributed to the pooled association. The interval for the outcome-positive group included zero.</p></section>
 <section class="section" id="my-individual-contribution">
-<h2>My individual contribution</h2>
-<p class="contribution">Executed cleaning, physiological zero recoding, skewness-guided imputation, IQR diagnostics, descriptive/comparative statistics, Welch tests and bootstrap correlations; shaped subgroup comparisons, distributional visualizations, assumptions and limitations.</p>
-<p class="scope">The study and results are collaborative. This section identifies my reported contribution without claiming sole authorship.</p>
-<p class="scope"><a href="../assets/Glucose_BMI_Diabetes_Statistical_Inference.pdf#page=4">Verify my work in the original author-contribution statement (p. 4).</a></p></section>
-<section class="section" id="original-report-figures"><h2>Original report figures</h2><p>Selected original figures, cropped only to remove surrounding prose or whitespace. The source PDF provides full context.</p><div class="evidence-gallery curated-gallery"><figure class="figure curated-figure wide-figure"><a href="../assets/research-figures/curated/glucose-bmi-outcome-distributions.webp"><img alt="Fig. 1 — Glucose distributions and BMI histograms by diabetes outcome." decoding="async" height="537" loading="lazy" src="../assets/research-figures/curated/glucose-bmi-outcome-distributions.webp" width="1575"/></a><figcaption>Fig. 1 — Glucose distributions and BMI histograms by diabetes outcome. <a href="../assets/Glucose_BMI_Diabetes_Statistical_Inference.pdf#page=3">Original PDF, p. 3</a> · <a href="../assets/research-figures/curated/glucose-bmi-outcome-distributions.webp">Full size</a></figcaption></figure><figure class="figure curated-figure wide-figure"><a href="../assets/research-figures/curated/glucose-bmi-bivariate-scatter.webp"><img alt="Fig. 2 — Age–glucose and BMI–glucose scatter plots, showing substantial group overlap." decoding="async" height="518" loading="lazy" src="../assets/research-figures/curated/glucose-bmi-bivariate-scatter.webp" width="1575"/></a><figcaption>Fig. 2 — Age–glucose and BMI–glucose scatter plots, showing substantial group overlap. <a href="../assets/Glucose_BMI_Diabetes_Statistical_Inference.pdf#page=4">Original PDF, p. 4</a> · <a href="../assets/research-figures/curated/glucose-bmi-bivariate-scatter.webp">Full size</a></figcaption></figure></div></section>
+<h2>My contribution</h2>
+<p class="contribution">I recoded physiologically implausible zeros, assessed skewness and outliers, and selected imputation methods. I ran Welch tests and bootstrap correlations, compared subgroups and plotted the distributions.</p>
+</section>
+<section class="section" id="original-report-figures"><h2>Figures</h2><div class="evidence-gallery curated-gallery"><figure class="figure curated-figure wide-figure"><a href="../assets/research-figures/curated/glucose-bmi-outcome-distributions.webp"><img alt="Fig. 1 — Glucose distributions and BMI histograms by diabetes outcome." decoding="async" height="537" loading="lazy" src="../assets/research-figures/curated/glucose-bmi-outcome-distributions.webp" width="1575"/></a><figcaption>Fig. 1 — Glucose distributions and BMI histograms by diabetes outcome. <a href="../assets/Glucose_BMI_Diabetes_Statistical_Inference.pdf#page=3">Report, p. 3</a> · <a href="../assets/research-figures/curated/glucose-bmi-outcome-distributions.webp">Full size</a></figcaption></figure><figure class="figure curated-figure wide-figure"><a href="../assets/research-figures/curated/glucose-bmi-bivariate-scatter.webp"><img alt="Fig. 2 — Age–glucose and BMI–glucose scatter plots, showing substantial group overlap." decoding="async" height="518" loading="lazy" src="../assets/research-figures/curated/glucose-bmi-bivariate-scatter.webp" width="1575"/></a><figcaption>Fig. 2 — Age–glucose and BMI–glucose scatter plots, showing substantial group overlap. <a href="../assets/Glucose_BMI_Diabetes_Statistical_Inference.pdf#page=4">Report, p. 4</a> · <a href="../assets/research-figures/curated/glucose-bmi-bivariate-scatter.webp">Full size</a></figcaption></figure></div></section>
 <section class="section" id="methods-tools">
 <h2>Methods &amp; tools</h2>
-<p>Confidence intervals, multiplicity adjustment, bootstrap correlation and sensitivity analysis.</p>
 <div class="tags">
 <span>Welch tests</span>
 <span>Bootstrap</span>
 <span>Confidence intervals</span>
 <span>Sensitivity analysis</span>
 </div>
-<p>The observed analysis uses 752 complete glucose–BMI pairs. Pooled and subgroup correlations have different denominators (752 pooled, 488 outcome-negative, 264 outcome-positive). Holm-adjusted hypothesis tests and pointwise confidence intervals answer different questions.</p></section>
+<p>The primary correlation analysis used 488 outcome-negative and 264 outcome-positive complete pairs. We adjusted hypothesis tests with Holm’s procedure and calculated pointwise confidence intervals.</p></section>
 <section class="section" id="limitations-proposed-next-step">
-<h2>Limitations &amp; proposed next step</h2>
-<p>Observational associations do not establish causality or diagnostic utility. Findings are dataset-specific and may depend on preprocessing and sample composition.</p>
-<p>
-<strong>Proposed follow-up:</strong> Repeat with alternative missing-data assumptions and independent populations; explicitly quantify uncertainty and subgroup robustness.</p>
+<h2>Limitations and next steps</h2>
+<p>This observational study estimates associations within one cohort. Missing-data assumptions and sample composition can affect the estimates. We did not formally test the difference between subgroup correlations.</p>
+<p>A sensitivity study could repeat the analysis under alternative missing-data assumptions and in independent populations.</p>
 </section>
-<section class="section" id="reproduction"><h2>Reproducibility</h2><p>Recode implausible measurement zeros as missing while retaining zero pregnancies. Use observed values for Welch contrasts and complete glucose–BMI pairs for the primary correlation, with Holm-adjusted tests and pointwise bootstrap intervals as specified.</p><p><a href="../assets/Glucose_BMI_Diabetes_Statistical_Inference.pdf#page=1">Experimental protocol</a> (PDF pp. 1–2). The project page includes the report and figure sources.</p></section><section class="section" id="explore-more-work">
+<section class="section" id="reproduction"><h2>Reproducibility</h2><p>Recode implausible measurement zeros as missing while retaining zero pregnancies. Use observed values for Welch contrasts and complete glucose–BMI pairs for the primary correlation, with Holm-adjusted tests and pointwise bootstrap intervals as specified.</p><p><a href="../assets/Glucose_BMI_Diabetes_Statistical_Inference.pdf#page=1">Experimental protocol</a></p></section><section class="section" id="explore-more-work">
 <h2>Explore more work</h2>
 <div class="actions">
 <a class="btn" href="../index.html#research">All research reports</a>
 <a class="btn" href="../index.html#selected">Selected work</a>
 </div>
 </section>
-<details class="source-notes"><summary>Evidence and source notes</summary><ul><li id="evidence-glucose.results"><p>768 records; outcome contrasts 31.68 mg/dL [27.49,35.86] and 4.55 kg/m² [3.56,5.53]. Observed pooled r 0.233 [0.169,0.299]; subgroup r 0.123 [0.034,0.210] and 0.057 [−0.058,0.174].</p><p class="scope"><a href="../assets/Glucose_BMI_Diabetes_Statistical_Inference.pdf#page=1">Tables II–IV, Figs. 1–2 (PDF 1, 2, 3, 4)</a></p></li><li id="evidence-glucose.ownership"><p>Cleaning, zero recoding, imputation, IQR diagnostics, Welch tests, bootstrap correlation, subgroup analysis and interpretation.</p><p class="scope"><a href="../assets/Glucose_BMI_Diabetes_Statistical_Inference.pdf#page=4">Author Contributions (PDF 4)</a></p></li></ul></details></main>
+<details class="source-notes"><summary>References</summary><ul><li id="evidence-glucose.results"><a href="../assets/Glucose_BMI_Diabetes_Statistical_Inference.pdf#page=1">Cohort and statistical methods</a></li><li id="evidence-glucose.ownership"><a href="../assets/Glucose_BMI_Diabetes_Statistical_Inference.pdf#page=4">Subgroup analysis and contributions</a></li></ul></details></main>
 <footer class="footer">
 <div class="wrap footer-inner">
-<span>© Roaa Raafat · AI engineering &amp; applied research</span>
+<span>© Roaa Raafat Nasr · AI engineering &amp; applied research</span>
 <a href="#main">Back to top ↑</a>
 </div>
 </footer>

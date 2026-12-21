@@ -1,0 +1,64 @@
+[
+  {
+    "width": 390,
+    "downloads": [
+      {
+        "from": "index.html",
+        "file": "assets/Roaa_Raafat_Academic_CV.pdf",
+        "sha256": "f5acfefd86b3db2fdb109da8ee91ed3d8c334dd0c40a04c05152ae10e3024952"
+      },
+      {
+        "from": "index.html",
+        "file": "assets/Roaa_Raafat_Industry_CV.pdf",
+        "sha256": "e9ca3f99c7cd636381c53dda5925e1fb5fb09d6b5485422a12291ce2203eab4d"
+      },
+      {
+        "from": "engineering.html",
+        "file": "assets/Roaa_Raafat_Industry_CV.pdf",
+        "sha256": "e9ca3f99c7cd636381c53dda5925e1fb5fb09d6b5485422a12291ce2203eab4d"
+      },
+      {
+        "from": "research.html",
+        "file": "assets/Roaa_Raafat_Academic_CV.pdf",
+        "sha256": "f5acfefd86b3db2fdb109da8ee91ed3d8c334dd0c40a04c05152ae10e3024952"
+      },
+      {
+        "from": "research.html",
+        "file": "assets/Roaa_Raafat_Research_Statement.pdf",
+        "sha256": "5688826e54a3ab7ef52209cee50b60c60122bb7d0d4be4a7a76930ac97cadfd1"
+      }
+    ],
+    "video_progress": true
+  },
+  {
+    "width": 1440,
+    "downloads": [
+      {
+        "from": "index.html",
+        "file": "assets/Roaa_Raafat_Academic_CV.pdf",
+        "sha256": "f5acfefd86b3db2fdb109da8ee91ed3d8c334dd0c40a04c05152ae10e3024952"
+      },
+      {
+        "from": "index.html",
+        "file": "assets/Roaa_Raafat_Industry_CV.pdf",
+        "sha256": "e9ca3f99c7cd636381c53dda5925e1fb5fb09d6b5485422a12291ce2203eab4d"
+      },
+      {
+        "from": "engineering.html",
+        "file": "assets/Roaa_Raafat_Industry_CV.pdf",
+        "sha256": "e9ca3f99c7cd636381c53dda5925e1fb5fb09d6b5485422a12291ce2203eab4d"
+      },
+      {
+        "from": "research.html",
+        "file": "assets/Roaa_Raafat_Academic_CV.pdf",
+        "sha256": "f5acfefd86b3db2fdb109da8ee91ed3d8c334dd0c40a04c05152ae10e3024952"
+      },
+      {
+        "from": "research.html",
+        "file": "assets/Roaa_Raafat_Research_Statement.pdf",
+        "sha256": "5688826e54a3ab7ef52209cee50b60c60122bb7d0d4be4a7a76930ac97cadfd1"
+      }
+    ],
+    "video_progress": true
+  }
+]

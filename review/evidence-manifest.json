@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "baseline_commit": "e7aec00",
-  "review_date": "2026-12-12",
+  "review_date": "2026-12-20",
   "page_numbering": "1-based physical PDF page numbers",
   "public_pages": {
     "profile": "index.html",
@@ -18,7 +18,13 @@
     "astats": "case-studies/astats.html",
     "knowledgelens": "case-studies/knowledgelens.html",
     "cxr-intelligence": "case-studies/cxr-intelligence.html",
-    "movement-loader": "case-studies/movement-loader.html"
+    "movement-loader": "case-studies/movement-loader.html",
+    "text-rag": "case-studies/text-rag.html",
+    "spark-analytics": "case-studies/spark-analytics.html",
+    "lexical-search": "case-studies/lexical-search.html",
+    "autoencoders": "case-studies/autoencoders.html",
+    "bowling-vision": "case-studies/bowling-vision.html",
+    "gtc-internship": "case-studies/gtc-internship.html"
   },
   "pdf_inventory": [
     {
@@ -43,7 +49,7 @@
     },
     {
       "path": "assets/Roaa_Raafat_Academic_CV.pdf",
-      "sha256": "01d95e73e1211385e056bc8857938fba724a964068c009148d13ef9d8fd4a0af",
+      "sha256": "f5acfefd86b3db2fdb109da8ee91ed3d8c334dd0c40a04c05152ae10e3024952",
       "reconstructed_from": {
         "commit": "0a37a2815a4828d7fbedacda65c68106f033aa06",
         "sha256": "20932b11461cfc4b866510b162c19c66e6e03dba7cc60d76b5b2f589f38667fc"
@@ -60,7 +66,11 @@
           "deepfake.ownership",
           "deepfake.explanations",
           "ip.results",
-          "ip.method-owner"
+          "ip.method-owner",
+          "urban.measured",
+          "urban.ownership",
+          "urban.relative-mae",
+          "autoencoders.scope"
         ],
         [
           "bp.results",
@@ -77,13 +87,18 @@
           "profile.skills",
           "profile.experience",
           "profile.ibm-credentials",
-          "profile.training"
+          "profile.training",
+          "lexical-search.scope"
         ]
-      ]
+      ],
+      "previous_release": {
+        "commit": "57a108ccd8eb6271a88646e3636042273dc93e71",
+        "sha256": "01d95e73e1211385e056bc8857938fba724a964068c009148d13ef9d8fd4a0af"
+      }
     },
     {
       "path": "assets/Roaa_Raafat_Industry_CV.pdf",
-      "sha256": "625f1750c021383a880cb3043fc56f2fd2b8ca13e0a24c9ba291882bf3178e98",
+      "sha256": "e9ca3f99c7cd636381c53dda5925e1fb5fb09d6b5485422a12291ce2203eab4d",
       "reconstructed_from": {
         "commit": "0a37a2815a4828d7fbedacda65c68106f033aa06",
         "sha256": "93dec8e9126dae59ff6abf93de3abc5e026e9d04dab1c5ceddd17b994eaad513"
@@ -98,7 +113,10 @@
           "comment.run",
           "knowledge.scope",
           "profile.experience",
-          "profile.skills"
+          "profile.skills",
+          "text-rag.scope",
+          "lexical-search.scope",
+          "spark-analytics.scope"
         ],
         [
           "sumo.design",
@@ -115,13 +133,40 @@
           "loan.ownership",
           "profile.education",
           "profile.ibm-credentials",
-          "profile.training"
+          "profile.training",
+          "spark-analytics.scope",
+          "bowling-vision.scope"
         ]
-      ]
+      ],
+      "previous_release": {
+        "commit": "57a108ccd8eb6271a88646e3636042273dc93e71",
+        "sha256": "625f1750c021383a880cb3043fc56f2fd2b8ca13e0a24c9ba291882bf3178e98"
+      }
     },
     {
       "path": "assets/SUMOFlowAI_Thesis.pdf",
       "sha256": "779188d1d6ca0d00854c708710551ea2a8d7409e49f0c381e4edfea280f1ffe9"
+    },
+    {
+      "path": "assets/Roaa_Raafat_Research_Statement.pdf",
+      "editable_source": "cv-source/Roaa_Raafat_Research_Statement.tex",
+      "page_claims": [
+        [
+          "urban.measured",
+          "urban.ownership",
+          "urban.relative-mae",
+          "deepfake.ownership",
+          "deepfake.results",
+          "lexical-search.scope",
+          "text-rag.scope",
+          "multimodal.system",
+          "multimodal.ownership",
+          "trustrag.scope",
+          "ip.method-owner",
+          "glucose.ownership"
+        ]
+      ],
+      "sha256": "5688826e54a3ab7ef52209cee50b60c60122bb7d0d4be4a7a76930ac97cadfd1"
     }
   ],
   "claims": [
@@ -136,14 +181,16 @@
           "pages": [
             1
           ],
-          "locator": "Education"
+          "locator": "Education",
+          "public_label": "Academic CV"
         },
         {
           "artifact": "assets/Roaa_Raafat_Industry_CV.pdf",
           "pages": [
             2
           ],
-          "locator": "Education"
+          "locator": "Education",
+          "public_label": "Industry CV"
         }
       ]
     },
@@ -194,13 +241,15 @@
           "artifact": "https://www.coursera.org/verify/professional-cert/WJV9WATTKIL1",
           "locator": "IBM RAG and Agentic AI credential",
           "issued": "2026-11-04",
-          "local_certificate_sha256": "cc8cb1f74be418bd821534acb65f078dc3088cab353127564b8b9c202984bece"
+          "local_certificate_sha256": "cc8cb1f74be418bd821534acb65f078dc3088cab353127564b8b9c202984bece",
+          "public_label": "IBM RAG and Agentic AI"
         },
         {
           "artifact": "https://www.coursera.org/verify/professional-cert/KH5KA9B5U7AC",
           "locator": "IBM Generative AI Engineering credential",
           "issued": "2026-10-21",
-          "local_certificate_sha256": "c0871165cc771d4a7bc63f6273a07928d6b3f1b092bcdac2fd57c1d8030f7f3b"
+          "local_certificate_sha256": "c0871165cc771d4a7bc63f6273a07928d6b3f1b092bcdac2fd57c1d8030f7f3b",
+          "public_label": "IBM Generative AI Engineering"
         },
         {
           "artifact": "assets/Roaa_Raafat_Academic_CV.pdf",
@@ -261,7 +310,8 @@
             54,
             55
           ],
-          "locator": "Cover, abstract, Chapters 4–6"
+          "locator": "Cover, abstract, Chapters 4–6",
+          "public_label": "Bachelor’s thesis"
         },
         {
           "artifact": "assets/SUMOFlowAI_Thesis.pdf",
@@ -269,7 +319,8 @@
             44,
             45
           ],
-          "locator": "State vector, reward and training configuration"
+          "locator": "State vector, reward and training configuration",
+          "public_label": "Agent state, reward and training"
         }
       ]
     },
@@ -287,11 +338,13 @@
             63,
             83
           ],
-          "locator": "Abstract, Table 7.1, Figs. 7.1–7.2, Table B.4"
+          "locator": "Abstract, Table 7.1, Figs. 7.1–7.2, Table B.4",
+          "public_label": "Traffic results"
         },
         {
           "artifact": "assets/sumoflow-demo.mp4",
-          "locator": "Around 00:30, comparison view displays profile deltas and mean wait cards"
+          "locator": "Around 00:30, comparison view displays profile deltas and mean wait cards",
+          "public_label": "Simulation demo"
         }
       ]
     },
@@ -317,7 +370,7 @@
     {
       "id": "sumo.detector",
       "project": "sumoflow",
-      "claim": "Thesis RetinaNet 41.7% mAP@0.5 and 13.4 FPS; authored DVC checkpoint 0.4130 mAP and 9.4 FPS. Protocol equivalence is unverified. Selected YOLOv8s: 48.3% mAP@0.5 and 208 FPS.",
+      "claim": "Thesis RetinaNet 41.7% mAP@0.5 and 13.4 FPS; authored DVC checkpoint 0.4130 mAP and 9.4 FPS. Protocol equivalence is unverified. Selected YOLOv8s: 48.3% mAP@0.5 and 208 FPS. Table 5.3 reports Faster R-CNN mAP@0.5 of 47.0% at 9.15 FPS. The three mAP@0.5:0.95 values are 34.4%, 34.2% and 28.8% for YOLOv8s, Faster R-CNN and RetinaNet respectively.",
       "scope": "Separate team benchmark and commit-reported checkpoint",
       "sources": [
         {
@@ -326,11 +379,13 @@
             40,
             61
           ],
-          "locator": "Table 5.3 and §7.1"
+          "locator": "Table 5.3 and §7.1",
+          "public_label": "Detector comparison, Table 5.3"
         },
         {
           "artifact": "https://github.com/ranna-waleed/sumoflow-ai-traffic-optimization/commit/a855e80d5c020599e58459f040d7adac0da32716",
-          "locator": "DVC checkpoint commit message"
+          "locator": "DVC checkpoint commit message",
+          "public_label": "RetinaNet checkpoint"
         }
       ]
     },
@@ -345,7 +400,8 @@
           "pages": [
             53
           ],
-          "locator": "Figure 5.8, team responsibilities"
+          "locator": "Figure 5.8, team responsibilities",
+          "public_label": "Team responsibilities, Figure 5.8"
         },
         {
           "artifact": "https://github.com/ranna-waleed/sumoflow-ai-traffic-optimization/commit/c7a0e3624052106e85492605d3fc40a3a7a2a7d1",
@@ -398,7 +454,8 @@
       "sources": [
         {
           "artifact": "https://github.com/Roaa-838/UrbanTwin-AI/blob/6486fae59b941a2d71a309b99ee45e64d2ef2ed5/docs/observed_traffic_case_study.md",
-          "locator": "Provenance, split, evaluation table and baselines"
+          "locator": "Provenance, split, evaluation table and baselines",
+          "public_label": "Traffic-count study and baseline comparisons"
         }
       ]
     },
@@ -410,15 +467,18 @@
       "sources": [
         {
           "artifact": "https://github.com/Roaa-838/UrbanTwin-AI/blob/6486fae59b941a2d71a309b99ee45e64d2ef2ed5/docs/geoai_spatial_validation.md",
-          "locator": "Grouped evaluation"
+          "locator": "Grouped evaluation",
+          "public_label": "Spatial evaluation"
         },
         {
           "artifact": "assets/urban-twin/geoai_worldcover_agreement.png",
-          "locator": "Original project plot"
+          "locator": "Original project plot",
+          "public_label": "WorldCover comparison"
         },
         {
           "artifact": "https://github.com/Roaa-838/UrbanTwin-AI/blob/6486fae59b941a2d71a309b99ee45e64d2ef2ed5/README.md",
-          "locator": "Original grouped split means and standard deviations"
+          "locator": "Original grouped split means and standard deviations",
+          "public_label": "Grouped split results"
         }
       ]
     },
@@ -430,11 +490,13 @@
       "sources": [
         {
           "artifact": "https://github.com/Roaa-838/UrbanTwin-AI/blob/6486fae59b941a2d71a309b99ee45e64d2ef2ed5/README.md",
-          "locator": "Controlled simulation study"
+          "locator": "Controlled simulation study",
+          "public_label": "Simulation protocol"
         },
         {
           "artifact": "assets/urban-twin/controlled_simulation_time_loss.png",
-          "locator": "Original project chart"
+          "locator": "Original project chart",
+          "public_label": "Time-loss chart"
         }
       ]
     },
@@ -468,7 +530,8 @@
             3,
             4
           ],
-          "locator": "Sections III–IV and Tables I–III"
+          "locator": "Sections III–IV and Tables I–III",
+          "public_label": "Study design"
         }
       ]
     },
@@ -485,7 +548,8 @@
             4,
             5
           ],
-          "locator": "Table III, Fig. 1 and §IV-C"
+          "locator": "Table III, Fig. 1 and §IV-C",
+          "public_label": "Clean and transfer accuracy"
         }
       ]
     },
@@ -501,7 +565,8 @@
             4,
             5
           ],
-          "locator": "Tables IV–V and Fig. 2"
+          "locator": "Tables IV–V and Fig. 2",
+          "public_label": "Explanation metrics"
         }
       ]
     },
@@ -516,7 +581,8 @@
           "pages": [
             5
           ],
-          "locator": "Author Contributions"
+          "locator": "Author Contributions",
+          "public_label": "Author contributions, p. 5"
         }
       ]
     },
@@ -528,15 +594,18 @@
       "sources": [
         {
           "artifact": "https://github.com/Roaa-838/Multimodal-RAG",
-          "locator": "Architecture, quick start and setup"
+          "locator": "Architecture, quick start and setup",
+          "public_label": "Code and setup"
         },
         {
           "artifact": "assets/multimodal-rag-architecture.png",
-          "locator": "Original project diagram"
+          "locator": "Original project diagram",
+          "public_label": "Architecture"
         },
         {
           "artifact": "https://github.com/Roaa-838/Multimodal-RAG/blob/109687d3cb5157228cb94588faf107effa9c5832/eval/benchmark_queries.json",
-          "locator": "Question fixture at the model-loading revision"
+          "locator": "Question fixture at the model-loading revision",
+          "public_label": "Evaluation questions"
         }
       ]
     },
@@ -548,15 +617,18 @@
       "sources": [
         {
           "artifact": "https://github.com/Roaa-838/Multimodal-RAG/commit/578d67a52651ed9c06698abaed45ce467e85f94d",
-          "locator": "app.py"
+          "locator": "app.py",
+          "public_label": "Streamlit interface"
         },
         {
           "artifact": "https://github.com/Roaa-838/Multimodal-RAG/commit/109687d3cb5157228cb94588faf107effa9c5832",
-          "locator": "retrieval/embedder.py"
+          "locator": "retrieval/embedder.py",
+          "public_label": "Offline model loading"
         },
         {
           "artifact": "https://github.com/Roaa-838/Multimodal-RAG/commit/cd5441183e6ba6ce9ccdd92209dd48aa415bc818",
-          "locator": "GitHub commit author and file changes for the initial course implementation"
+          "locator": "GitHub commit author and file changes for the initial course implementation",
+          "public_label": "Initial implementation"
         }
       ]
     },
@@ -568,7 +640,8 @@
       "sources": [
         {
           "artifact": "https://github.com/Roaa-838/TrustRAG-Bench",
-          "locator": "README: components, synthetic corpus and real benchmark protocol"
+          "locator": "README: components, synthetic corpus and real benchmark protocol",
+          "public_label": "Benchmark code, test data and study protocol"
         }
       ]
     },
@@ -585,7 +658,8 @@
             3,
             4
           ],
-          "locator": "Tables I–IV and Figs. 1–3"
+          "locator": "Tables I–IV and Figs. 1–3",
+          "public_label": "Training curves and test accuracy"
         }
       ]
     },
@@ -602,7 +676,8 @@
             2,
             4
           ],
-          "locator": "Equations 1–7, Author Contributions"
+          "locator": "Equations 1–7, Author Contributions",
+          "public_label": "Learning rule and derivation"
         }
       ]
     },
@@ -620,7 +695,8 @@
             3,
             4
           ],
-          "locator": "Table I, §§II–V, Figure 1"
+          "locator": "Table I, §§II–V, Figure 1",
+          "public_label": "Benchmark problems and results"
         }
       ]
     },
@@ -655,7 +731,8 @@
             3,
             4
           ],
-          "locator": "Table I footnote, §V-B, Figs. 1 and 3"
+          "locator": "Table I footnote, §V-B, Figs. 1 and 3",
+          "public_label": "Models and evaluation protocol"
         }
       ]
     },
@@ -671,7 +748,8 @@
             4,
             5
           ],
-          "locator": "Author Contributions"
+          "locator": "Author Contributions",
+          "public_label": "SHAP analysis and author contributions"
         }
       ]
     },
@@ -689,7 +767,8 @@
             3,
             4
           ],
-          "locator": "Tables II–IV, Figs. 1–2"
+          "locator": "Tables II–IV, Figs. 1–2",
+          "public_label": "Cohort and statistical methods"
         }
       ]
     },
@@ -704,7 +783,8 @@
           "pages": [
             4
           ],
-          "locator": "Author Contributions"
+          "locator": "Author Contributions",
+          "public_label": "Subgroup analysis and contributions"
         }
       ]
     },
@@ -716,19 +796,23 @@
       "sources": [
         {
           "artifact": "https://github.com/ahmed-khaled-4/ai-comment-generator/commit/61db3a74cd3c6dc3c524705d57bcec2d44a1a268",
-          "locator": "src/main.py and src/schemas.py"
+          "locator": "src/main.py and src/schemas.py",
+          "public_label": "API schemas"
         },
         {
           "artifact": "https://github.com/ahmed-khaled-4/ai-comment-generator/commit/54ba2d604bb35793a5fc0c2ce776cee1bddb53dc",
-          "locator": "Evaluation, experiments and removed historical reports"
+          "locator": "Evaluation, experiments and removed historical reports",
+          "public_label": "Batch evaluation"
         },
         {
           "artifact": "https://github.com/ahmed-khaled-4/ai-comment-generator/commit/01d17a287a1b622c51a62bf9e56dace98296355b",
-          "locator": "Evaluation pipeline and visualization"
+          "locator": "Evaluation pipeline and visualization",
+          "public_label": "Diagnostic plots"
         },
         {
           "artifact": "https://github.com/ahmed-khaled-4/ai-comment-generator/commit/320b16e6122e9caafa8136327a57e1f5a5b470bf",
-          "locator": "Dataset collection notebook"
+          "locator": "Dataset collection notebook",
+          "public_label": "Data collection"
         }
       ]
     },
@@ -752,7 +836,8 @@
       "sources": [
         {
           "artifact": "https://github.com/Roaa-838/INCF-AStats-cli-prototype",
-          "locator": "README: implemented tests, harness, examples and guardrails"
+          "locator": "README: implemented tests, harness, examples and guardrails",
+          "public_label": "Statistical tests, assumptions and examples"
         }
       ]
     },
@@ -764,11 +849,13 @@
       "sources": [
         {
           "artifact": "https://github.com/Roaa-838/knowledgelens-rag/commit/bc62eb5078d61620db96bf0c5135660362c8ed81",
-          "locator": "Loader groundwork"
+          "locator": "Loader groundwork",
+          "public_label": "Document loaders"
         },
         {
           "artifact": "https://github.com/Roaa-838/knowledgelens-rag/blob/bc62eb5078d61620db96bf0c5135660362c8ed81/main.py",
-          "locator": "Separate provider invocations"
+          "locator": "Separate provider invocations",
+          "public_label": "Provider examples"
         },
         {
           "artifact": "https://github.com/Roaa-838/knowledgelens-rag/blob/bc62eb5078d61620db96bf0c5135660362c8ed81/tests/test_loaders.py",
@@ -776,7 +863,8 @@
         },
         {
           "artifact": "https://github.com/Roaa-838/knowledgelens-rag/blob/bc62eb5078d61620db96bf0c5135660362c8ed81/pyproject.toml",
-          "locator": "Dependency list"
+          "locator": "Dependency list",
+          "public_label": "Dependencies"
         }
       ]
     },
@@ -788,15 +876,18 @@
       "sources": [
         {
           "artifact": "https://github.com/Roaa-838/cxr-intelligence2/commit/13374a42fd536c22317d5aca434e19fc74892b5e",
-          "locator": "Results and graphics"
+          "locator": "Results and graphics",
+          "public_label": "Comparison plots"
         },
         {
           "artifact": "https://github.com/Roaa-838/cxr-intelligence2/blob/13374a42fd536c22317d5aca434e19fc74892b5e/results/comparison_report.md",
-          "locator": "Mock mode metadata and report-generation table"
+          "locator": "Mock mode metadata and report-generation table",
+          "public_label": "Mock evaluation"
         },
         {
           "artifact": "https://github.com/Roaa-838/cxr-intelligence2/blob/13374a42fd536c22317d5aca434e19fc74892b5e/README.md",
-          "locator": "Architecture and setup"
+          "locator": "Architecture and setup",
+          "public_label": "Architecture and setup"
         }
       ]
     },
@@ -808,15 +899,18 @@
       "sources": [
         {
           "artifact": "https://github.com/Roaa-838/NIU-movement-segmentation-poc/commit/bbc5d70b2db3476fd89f25f6000f76be9467ef45",
-          "locator": "Loader and validation refactor"
+          "locator": "Loader and validation refactor",
+          "public_label": "Tracking loader"
         },
         {
           "artifact": "https://github.com/Roaa-838/NIU-movement-segmentation-poc/blob/bbc5d70b2db3476fd89f25f6000f76be9467ef45/README.md",
-          "locator": "Validation dataset and commands"
+          "locator": "Validation dataset and commands",
+          "public_label": "Test data and commands"
         },
         {
           "artifact": "https://github.com/Roaa-838/NIU-movement-segmentation-poc/blob/bbc5d70b2db3476fd89f25f6000f76be9467ef45/docs/visual_validation_frame0.png",
-          "locator": "Original first-frame centroid overlay"
+          "locator": "Original first-frame centroid overlay",
+          "public_label": "Centroid overlay"
         }
       ]
     },
@@ -839,24 +933,264 @@
           "locator": "Final refit study and Table III"
         }
       ]
+    },
+    {
+      "id": "text-rag.scope",
+      "project": "text-rag",
+      "claim": "Roaa integrated the backend with the team’s FAISS index and implemented persistent feedback. The project uses all-MiniLM-L6-v2, normalized 384-dimensional vectors, IndexFlatIP and Llama 3.1 through Groq. The feedback path updates retrieved knowledge without retraining the generator.",
+      "scope": "The team used normalized MiniLM embeddings. Roaa integrated the backend and persistent user corrections.",
+      "sources": [
+        {
+          "artifact": "https://github.com/Roaa-838/RAG-project-CSAI302/blob/2479f8b7af9d3d96683fbfeb0887ef1db13849a0/rag_backend.py",
+          "locator": "Retrieval, generation and correction ingestion",
+          "public_label": "RAG backend"
+        },
+        {
+          "artifact": "https://github.com/Roaa-838/RAG-project-CSAI302/blob/2479f8b7af9d3d96683fbfeb0887ef1db13849a0/src/embedding_vectorDB.py",
+          "locator": "Index construction and normalization",
+          "public_label": "FAISS index builder"
+        },
+        {
+          "artifact": "https://github.com/Roaa-838/RAG-project-CSAI302/commit/d2313696184c162287892704f7ccebb8b2df6775",
+          "locator": "Roaa’s backend integration commit",
+          "public_label": "Feedback integration"
+        },
+        {
+          "artifact": "https://github.com/Roaa-838/RAG-project-CSAI302/blob/2479f8b7af9d3d96683fbfeb0887ef1db13849a0/README.md",
+          "locator": "Team roles",
+          "public_label": "Team roles"
+        },
+        {
+          "artifact": "https://github.com/Roaa-838/RAG-project-CSAI302/blob/2479f8b7af9d3d96683fbfeb0887ef1db13849a0/app.py",
+          "locator": "Streamlit entry point",
+          "public_label": "Streamlit app"
+        },
+        {
+          "artifact": "https://github.com/Roaa-838/RAG-project-CSAI302/commit/84f43c8bacbcb89c9f37a01aa35711f03c60dd0b",
+          "locator": "Teammate’s original FAISS builder"
+        },
+        {
+          "artifact": "https://github.com/Roaa-838/RAG-project-CSAI302/commit/398f8f9c508c137c8effb8e6392fd5bef7b94e6c",
+          "locator": "Teammate’s application commit"
+        }
+      ]
+    },
+    {
+      "id": "spark-analytics.scope",
+      "project": "spark-analytics",
+      "claim": "Roaa contributed ingestion, Parquet conversion, queries 1–3, caching, partitioning and metrics. Rana committed the Spark 3.5.8 Q11 script and its log. One run took 20.4473, 11.2087 and 8.8256 seconds at 2, 4 and 8 partitions. The README describes about 7.7 million source records and 46 attributes. The cleaned count is unconfirmed.",
+      "scope": "One team log records 20.4473, 11.2087 and 8.8256 seconds for 2, 4 and 8 partitions in Spark 3.5.8. The processed row count remains unverified.",
+      "sources": [
+        {
+          "artifact": "https://github.com/Roaa-838/BigData-MiniProject2-SparkCaseStudy/blob/edad8763e2e9cd66f505b5978c467894fe719e35/report/q11_output.txt",
+          "locator": "Q11 runtime and three printed timings",
+          "public_label": "Execution log"
+        },
+        {
+          "artifact": "https://github.com/Roaa-838/BigData-MiniProject2-SparkCaseStudy/blob/edad8763e2e9cd66f505b5978c467894fe719e35/scripts/q11_scalability.py",
+          "locator": "Timed state aggregation",
+          "public_label": "Grouped count"
+        },
+        {
+          "artifact": "https://github.com/Roaa-838/BigData-MiniProject2-SparkCaseStudy/blob/edad8763e2e9cd66f505b5978c467894fe719e35/scripts/01_data_ingestion.py",
+          "locator": "Cleaning and row-count code",
+          "public_label": "Ingestion"
+        },
+        {
+          "artifact": "https://github.com/Roaa-838/BigData-MiniProject2-SparkCaseStudy/blob/edad8763e2e9cd66f505b5978c467894fe719e35/README.md",
+          "locator": "Dataset description, environment and assigned roles",
+          "public_label": "Dataset and team roles"
+        },
+        {
+          "artifact": "https://github.com/Roaa-838/BigData-MiniProject2-SparkCaseStudy/commit/03d55b8cac9674a1c32990e3e2624c070f440ea6",
+          "locator": "Roaa’s performance instrumentation",
+          "public_label": "Performance metrics"
+        },
+        {
+          "artifact": "https://github.com/Roaa-838/BigData-MiniProject2-SparkCaseStudy/commit/3a7d2f167dd2e5a2d4d18fac362ee7fb9bb2bbcf",
+          "locator": "Roaa’s ingestion commit",
+          "public_label": "Parquet conversion"
+        },
+        {
+          "artifact": "https://github.com/Roaa-838/BigData-MiniProject2-SparkCaseStudy/commit/83283502c1bca5e568ec6add1a4dd8db69f7d6a1",
+          "locator": "Roaa’s query, caching and partition scripts",
+          "public_label": "Caching and partitioning"
+        },
+        {
+          "artifact": "https://github.com/Roaa-838/BigData-MiniProject2-SparkCaseStudy/commit/331c5e5159a5448ea3625d6614b693a4cea2db2f",
+          "locator": "Rana’s Q11 script and log"
+        }
+      ]
+    },
+    {
+      "id": "lexical-search.scope",
+      "project": "lexical-search",
+      "claim": "A Flask search application compares TF-IDF, BM25 and WordNet query expansion using a Terrier index and relevance judgments. The nDCG ideal is restricted to retrieved documents, and empty results can drop out of the query denominator. No comparative score is published.",
+      "scope": "The nDCG ideal is restricted to retrieved documents, and empty results can drop out of the query denominator. No comparative score is published.",
+      "sources": [
+        {
+          "artifact": "https://github.com/Roaa-838/SearchEngineWeb/blob/dc3510ef0862febde4a1c15a48080defe57fa36f/search_functions.py",
+          "locator": "Retrievers and WordNet expansion",
+          "public_label": "Search functions"
+        },
+        {
+          "artifact": "https://github.com/Roaa-838/SearchEngineWeb/blob/dc3510ef0862febde4a1c15a48080defe57fa36f/evaluations.py",
+          "locator": "Per-query metrics and aggregation",
+          "public_label": "Ranking metrics"
+        },
+        {
+          "artifact": "https://github.com/Roaa-838/SearchEngineWeb/blob/dc3510ef0862febde4a1c15a48080defe57fa36f/app.py",
+          "locator": "Flask UI and routes",
+          "public_label": "Flask routes"
+        },
+        {
+          "artifact": "https://github.com/Roaa-838/SearchEngineWeb/commit/dc3510ef0862febde4a1c15a48080defe57fa36f",
+          "locator": "Authored implementation"
+        }
+      ]
+    },
+    {
+      "id": "autoencoders.scope",
+      "project": "autoencoders",
+      "claim": "Individual study of two 64-dimensional encoders over 20 epochs. Overall validation MSE was 0.00383 for the AE and 0.00874 for the VAE. The latter divides 35.8038 by 4,096 pixels. Per-class values are unusable at the printed precision.",
+      "scope": "Single-author report. Overall validation MSE 0.00383 (AE) and 0.00874 (VAE); no defensible per-class ranking.",
+      "sources": [
+        {
+          "artifact": "https://github.com/Roaa-838/GANS_Assignment1_AE_VAE/blob/cca534f291d877012b7d5f4ba30eda2fd579137f/GANS_A1_report.pdf",
+          "locator": "Technical report, pp. 1–3, Tables 1–2 and Figures 1, 3 and 5",
+          "public_label": "Study report"
+        },
+        {
+          "artifact": "https://github.com/Roaa-838/GANS_Assignment1_AE_VAE/blob/cca534f291d877012b7d5f4ba30eda2fd579137f/GANS_A1_AE_VAE.ipynb",
+          "locator": "Executed notebook and final validation losses",
+          "public_label": "Training notebook"
+        },
+        {
+          "artifact": "https://github.com/Roaa-838/GANS_Assignment1_AE_VAE/blob/cca534f291d877012b7d5f4ba30eda2fd579137f/models.py",
+          "locator": "Encoder and decoder implementation",
+          "public_label": "Model definitions"
+        },
+        {
+          "artifact": "https://github.com/Roaa-838/GANS_Assignment1_AE_VAE/commit/8de8f4f519e56c83c1d9c71e0952f5224f70e8b3",
+          "locator": "Authored notebook and model code"
+        }
+      ]
+    },
+    {
+      "id": "bowling-vision.scope",
+      "project": "bowling-vision",
+      "claim": "The tracker combines overlap and distance matching, a minimum of 10 observed frames, an eight-frame disappearance threshold and a 30 fps backdating assumption. The repository documents a pipeline with local weights and footage. Public accuracy and a downloadable recording are unavailable.",
+      "scope": "The published implementation produces annotated video when supplied with weights and input footage. No public recorded demonstration or measured accuracy is established.",
+      "sources": [
+        {
+          "artifact": "https://github.com/Roaa-838/ComputerVision_BowlingProject/blob/d6fce87abab7dd7fb6ac1bd8a55bd7cc1182491f/pipeline.py",
+          "locator": "Pipeline and command-line arguments",
+          "public_label": "Video pipeline"
+        },
+        {
+          "artifact": "https://github.com/Roaa-838/ComputerVision_BowlingProject/blob/d6fce87abab7dd7fb6ac1bd8a55bd7cc1182491f/tracker.py",
+          "locator": "Association, state and round logic",
+          "public_label": "Tracking logic"
+        },
+        {
+          "artifact": "https://github.com/Roaa-838/ComputerVision_BowlingProject/blob/d6fce87abab7dd7fb6ac1bd8a55bd7cc1182491f/train.py",
+          "locator": "YOLO training entry point",
+          "public_label": "Detector training"
+        },
+        {
+          "artifact": "https://github.com/Roaa-838/ComputerVision_BowlingProject/blob/d6fce87abab7dd7fb6ac1bd8a55bd7cc1182491f/README.md",
+          "locator": "Project structure and untracked recordings",
+          "public_label": "Setup"
+        },
+        {
+          "artifact": "https://github.com/Roaa-838/ComputerVision_BowlingProject/commit/0573bd80796e3f160f48cdc8f71c6e7246830cd2",
+          "locator": "Authored vision pipeline"
+        }
+      ]
+    },
+    {
+      "id": "gtc-internship.scope",
+      "project": "gtc-internship",
+      "claim": "Summer 2025, one month remote at GTC. Seven-person team, ten classes. Responsibilities included preprocessing, quality checks, model comparison, reporting and Streamlit inference support.",
+      "scope": "Public CV evidence only. No employer-issued performance figures or team deliverables are attributed to the intern.",
+      "sources": [
+        {
+          "artifact": "assets/Roaa_Raafat_Academic_CV.pdf",
+          "locator": "Academic CV, experience and tools",
+          "pages": [
+            2
+          ],
+          "public_label": "Academic CV"
+        },
+        {
+          "artifact": "assets/Roaa_Raafat_Industry_CV.pdf",
+          "locator": "Industry CV, professional experience",
+          "pages": [
+            1
+          ],
+          "public_label": "Industry CV"
+        }
+      ]
+    },
+    {
+      "id": "profile.edgeai-lab",
+      "project": "profile",
+      "claim": "EdgeAI-Lab. Protocol for comparing PyTorch FP32, ONNX FP32 and INT8 inference. Measured device latency and accuracy are pending.",
+      "scope": "Independent framework, November 2026 snapshot.",
+      "sources": [
+        {
+          "artifact": "https://github.com/Roaa-838/EdgeAI-Lab/blob/a74128adfb9f660046831b3470d5a7139f0e9da5/README.md",
+          "locator": "Pinned research protocol"
+        }
+      ]
+    },
+    {
+      "id": "profile.medtrust-rag",
+      "project": "profile",
+      "claim": "MedTrust-RAG. Protocol for studying retrieval and unsupported findings in chest X-ray reports. The public workflow uses synthetic examples. Clinical performance remains unmeasured.",
+      "scope": "Independent framework, November 2026 snapshot.",
+      "sources": [
+        {
+          "artifact": "https://github.com/Roaa-838/MedTrust-RAG/blob/80512720ad39ca6d1e084b7084e6b7a7e2c2600f/README.md",
+          "locator": "Pinned research protocol"
+        }
+      ]
+    },
+    {
+      "id": "urban.relative-mae",
+      "project": "urban-twin",
+      "claim": "The forest selected during development had MAE 366.41 versus 468.13 for the historical mean on 1,207 holdout rows. The relative point-estimate difference was 21.7%. The site-bootstrap intervals overlap.",
+      "scope": "100 × (468.13 − 366.41) / 468.13, rounded to one decimal. Histogram boosting (348.25) is descriptive.",
+      "sources": [
+        {
+          "artifact": "https://github.com/Roaa-838/UrbanTwin-AI/blob/6486fae59b941a2d71a309b99ee45e64d2ef2ed5/docs/observed_traffic_case_study.md",
+          "locator": "Provenance, split, evaluation table and baselines"
+        }
+      ]
+    },
+    {
+      "id": "sumo.forecast",
+      "project": "sumoflow",
+      "claim": "The four-direction forecast uses the last 20% of each profile for validation and training-only scaling. Figure 5.6 illustrates the forecast interface. Figure 7.3 shows team DQN training over 350 episodes.",
+      "scope": "The forecast display illustrates the application, and the learning curve describes training reward.",
+      "sources": [
+        {
+          "artifact": "assets/SUMOFlowAI_Thesis.pdf",
+          "locator": "Forecast protocol, dashboard and training curve",
+          "pages": [
+            43,
+            50,
+            63
+          ],
+          "public_label": "Forecast design and validation split"
+        }
+      ]
     }
   ],
   "open_issues": [
     {
       "id": "sumo-aggregation",
       "detail": "Mean of profile percentage changes differs from the percentage change between dashboard means. The thesis detector benchmark and DVC checkpoint also differ in score, throughput and protocol specificity."
-    },
-    {
-      "id": "multimodal-attribution",
-      "detail": "The CV mentions FAISS. The inspected implementation documents in-memory MaxSim. Initial course commit authorship was confirmed in GitHub commit metadata despite the standalone patch returning HTTP 403."
-    },
-    {
-      "id": "knowledge-cv",
-      "detail": "Industry CV describes Chroma retrieval and contextual generation. Pinned public repo supports document-loader groundwork, placeholder tests and independent provider examples. Portfolio copy follows the repository."
-    },
-    {
-      "id": "credentials",
-      "detail": "No issuer IDs, award dates or verification links in repository. Keep CV-listed training separate from issuer-verified credentials."
     },
     {
       "id": "cxr-scope",
@@ -877,6 +1211,30 @@
     {
       "id": "deepfake-versions",
       "detail": "Course notebook and README are available, but their named winning search, metrics and explanation conclusions differ from the PDF. The matched notebook/environment for the final report remains unresolved."
+    },
+    {
+      "id": "spark-input",
+      "detail": "README gives approximate source size; no archived cleaned count for Q11."
+    },
+    {
+      "id": "lexical-metrics",
+      "detail": "Full-qrels ideal and empty-query denominator require a future evaluation."
+    },
+    {
+      "id": "ae-class-mse",
+      "detail": "Per-class MSE prints as zero for both models in Table 1."
+    },
+    {
+      "id": "bowling-demo",
+      "detail": "No public clip, checkpoint or annotated recording identified."
+    },
+    {
+      "id": "additional-training",
+      "detail": "No further issuer-verified award is added for the two additional specializations."
+    },
+    {
+      "id": "ae-figure-label",
+      "detail": "Report p. 2, Figure 1 names AE and VAE in the caption but the panel is labeled AE. The paired reconstructions come from notebook cell index 5, saved image outputs 0 and 1."
     }
   ],
   "table_index": [
@@ -917,10 +1275,10 @@
       "page": "case-studies/deepfake.html",
       "table": 1,
       "evidence_id": "deepfake.results",
-      "heading": "Reported finding",
+      "heading": "Results",
       "columns": [
         "Configuration / test",
-        "Reported score"
+        "Score"
       ],
       "rows": [
         [
@@ -953,7 +1311,7 @@
       "page": "case-studies/bp-adam.html",
       "table": 1,
       "evidence_id": "bp.results",
-      "heading": "Reported finding",
+      "heading": "Results",
       "columns": [
         "Method",
         "MLP",
@@ -986,10 +1344,10 @@
       "page": "case-studies/glucose-bmi.html",
       "table": 1,
       "evidence_id": "glucose.results",
-      "heading": "Reported finding",
+      "heading": "Results",
       "columns": [
         "Estimate",
-        "Reported value",
+        "Value",
         "Pointwise 95% CI"
       ],
       "rows": [
@@ -1024,7 +1382,7 @@
       "page": "case-studies/interior-point.html",
       "table": 1,
       "evidence_id": "ip.results",
-      "heading": "Reported finding",
+      "heading": "Results",
       "columns": [
         "Benchmark",
         "Fixed",
@@ -1062,7 +1420,7 @@
       "page": "case-studies/urban-twin.html",
       "table": 1,
       "evidence_id": "urban.measured",
-      "heading": "Results: measured traffic",
+      "heading": "Traffic prediction across sites",
       "columns": [
         "Measurement-free estimator",
         "Holdout MAE",
@@ -1090,7 +1448,7 @@
       "page": "case-studies/urban-twin.html",
       "table": 2,
       "evidence_id": "urban.geo",
-      "heading": "Results: geospatial evaluation",
+      "heading": "Land-cover classification",
       "columns": [
         "Model / features",
         "Macro-F1",
@@ -1123,7 +1481,7 @@
       "page": "case-studies/urban-twin.html",
       "table": 3,
       "evidence_id": "urban.sim",
-      "heading": "Results: controlled simulation",
+      "heading": "Signal control in simulation",
       "columns": [
         "Demand",
         "Genetic algorithm",
@@ -1187,50 +1545,107 @@
       "page": "case-studies/trustrag.html",
       "table": 2,
       "evidence_id": "trustrag.scope",
-      "heading": "Implementation & scope",
+      "heading": "Retrieval and scoring",
       "columns": [
         "Component",
-        "Documented status"
+        "Evaluation method"
       ],
       "rows": [
         [
           "BM25, LSA, BM25 + LSA",
-          "Offline smoke-test paths implemented"
+          "Offline retrieval on synthetic documents"
         ],
         [
           "Neural dense retrieval",
-          "Adapter implemented; real-model execution required"
+          "Adapter for dense encoders with model weights"
         ],
         [
           "Visual MaxSim retrieval",
-          "Adapter implemented; heavy-model verification required"
+          "Adapter for multi-vector page embeddings"
         ],
         [
           "Neural hybrid retrieval",
-          "Requires real dense-model execution"
+          "Adapter for combining lexical retrieval with a neural encoder"
         ],
         [
           "Recall@k, MRR, nDCG",
-          "Retrieval metrics implemented"
+          "Rank supporting pages against reference labels"
         ],
         [
           "Answer and abstention metrics",
-          "Implemented for actual generator outputs; not measured in the generator-free smoke test"
+          "Score generated answers and refusals separately from retrieval"
         ],
         [
           "Citation agreement",
-          "Gold-page agreement; not claim-level factual grounding"
+          "Compare cited pages with labeled supporting pages"
         ],
         [
           "Human grounding review",
-          "Review template; manual validation pending"
+          "Review form for assessing whether evidence supports each claim"
+        ]
+      ]
+    },
+    {
+      "page": "case-studies/spark-analytics.html",
+      "table": 1,
+      "rows": [
+        [
+          "2",
+          "20.4473"
+        ],
+        [
+          "4",
+          "11.2087"
+        ],
+        [
+          "8",
+          "8.8256"
+        ]
+      ],
+      "evidence_id": "spark-analytics.scope",
+      "heading": "Partition timings",
+      "columns": [
+        "Partitions",
+        "Time (s)"
+      ]
+    },
+    {
+      "page": "case-studies/sumoflow.html",
+      "table": 2,
+      "evidence_id": "sumo.detector",
+      "heading": "Detector implementation and results",
+      "columns": [
+        "Detector",
+        "mAP@0.5",
+        "mAP@0.5:0.95",
+        "T4 FPS"
+      ],
+      "rows": [
+        [
+          "YOLOv8s",
+          "48.3%",
+          "34.4%",
+          "208"
+        ],
+        [
+          "Faster R-CNN",
+          "47.0%",
+          "34.2%",
+          "9.15"
+        ],
+        [
+          "RetinaNet",
+          "41.7%",
+          "28.8%",
+          "13.4"
         ]
       ]
     }
   ],
   "figure_manifests": [
     "assets/research-figures/manifest.json",
-    "assets/research-figures/curated/manifest.json"
+    "assets/research-figures/curated/manifest.json",
+    "assets/research-figures/coverage/manifest.json"
   ],
   "featured_media": [
     {
@@ -1262,6 +1677,49 @@
       "display": "index.html",
       "original": "https://github.com/Roaa-838/TrustRAG-Bench#offline-end-to-end-smoke-test-no-api-key-or-gpu",
       "locator": "Conceptual HTML diagram of the offline demo"
+    }
+  ],
+  "resolved_issues": [
+    {
+      "id": "multimodal-attribution",
+      "detail": "The CV mentions FAISS. The inspected implementation documents in-memory MaxSim. Initial course commit authorship was confirmed in GitHub commit metadata despite the standalone patch returning HTTP 403.",
+      "resolution": "CVs corrected to exact in-memory MaxSim for visual retrieval. Separate CSAI 302 evidence supports text FAISS.",
+      "reviewed_commit": "ff2d5b2c7bc564d00f30b2a9fa07f48a3dcb5c5c"
+    },
+    {
+      "id": "knowledge-cv",
+      "detail": "Industry CV describes Chroma retrieval and contextual generation. Pinned public repo supports document-loader groundwork, placeholder tests and independent provider examples. Portfolio copy follows the repository.",
+      "resolution": "Industry CV now describes document ingestion and separate provider examples.",
+      "reviewed_commit": "ff2d5b2c7bc564d00f30b2a9fa07f48a3dcb5c5c"
+    },
+    {
+      "id": "credentials",
+      "detail": "No issuer IDs, award dates or verification links in repository. Keep CV-listed training separate from issuer-verified credentials.",
+      "resolution": "Both IBM Professional Certificates now link to issuer verification. Additional specializations remain training.",
+      "reviewed_commit": "ff2d5b2c7bc564d00f30b2a9fa07f48a3dcb5c5c"
+    }
+  ],
+  "external_documents": [
+    {
+      "artifact": "https://github.com/Roaa-838/GANS_Assignment1_AE_VAE/blob/cca534f291d877012b7d5f4ba30eda2fd579137f/GANS_A1_report.pdf",
+      "sha256": "c5d51d1dce7dd1f58bdf744d1e88f0f36d36a17567054e88b5bf3ecba3482c43",
+      "pages": 3
+    },
+    {
+      "artifact": "https://github.com/Roaa-838/GANS_Assignment1_AE_VAE/blob/cca534f291d877012b7d5f4ba30eda2fd579137f/GANS_A1_AE_VAE.ipynb",
+      "sha256": "1c233c0bce414b2c880767ea670f19241727cf1a6db52ea9ad7e6d126c6dd81c"
+    }
+  ],
+  "review_only_figures": [
+    {
+      "display": "review/coverage/ae-report-panel.webp",
+      "original": "https://github.com/Roaa-838/GANS_Assignment1_AE_VAE/blob/cca534f291d877012b7d5f4ba30eda2fd579137f/GANS_A1_report.pdf",
+      "page": 2,
+      "figure": "1",
+      "caption": "Figure 1. Reconstruction comparison: original (top), reconstructed (middle), absolute error heatmap (bottom) for AE (left block) and VAE (right block).",
+      "width": 1744,
+      "height": 691,
+      "sha256": "e282542ff69ab92816297e7369cb0b6a11100cf9f26e477a8ab48d3a2a9f7ce2"
     }
   ]
 }

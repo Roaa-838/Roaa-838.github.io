@@ -4,12 +4,12 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
-<title>BP-Adam: biologically motivated learning | Roaa Raafat</title>
-<meta content="A 24-run CIFAR-10 experiment found architecture-dependent optimizer effects. Fixed random feedback supported above-chance generalization; no universal superiority is claimed." name="description"/>
+<title>BP-Adam: biologically motivated learning | Roaa Raafat Nasr</title>
+<meta content="I studied how the choice of optimizer affects learning with fixed random feedback in multilayer perceptrons and convolutional networks." name="description"/>
 <link href="https://roaa-838.github.io/case-studies/bp-adam.html" rel="canonical"/>
 <meta content="article" property="og:type"/>
-<meta content="BP-Adam: biologically motivated learning | Roaa Raafat" property="og:title"/>
-<meta content="A 24-run CIFAR-10 experiment found architecture-dependent optimizer effects. Fixed random feedback supported above-chance generalization; no universal superiority is claimed." property="og:description"/>
+<meta content="BP-Adam: biologically motivated learning | Roaa Raafat Nasr" property="og:title"/>
+<meta content="I studied how the choice of optimizer affects learning with fixed random feedback in multilayer perceptrons and convolutional networks." property="og:description"/>
 <meta content="https://roaa-838.github.io/case-studies/bp-adam.html" property="og:url"/>
 <meta content="https://roaa-838.github.io/assets/research-figures/bp-adam-p3-image-8.png" property="og:image"/>
 <meta content="summary" name="twitter:card"/>
@@ -19,7 +19,7 @@
 <body>
 <a class="skip" href="#main" tabindex="0">Skip to main content</a>
 <header class="site-header"><nav aria-label="Main navigation" class="wrap nav">
-<a class="brand" href="../index.html">Roaa Raafat</a>
+<a class="brand" href="../index.html">Roaa Raafat Nasr</a>
 <div class="navlinks"><a href="../research.html">Research</a><a href="../engineering.html">Engineering</a><a href="../index.html#education">About</a><a href="../index.html#contact">Contact</a></div>
 </nav></header>
 <main class="wrap case-main" id="main">
@@ -28,66 +28,63 @@
 </p>
 <header class="case-hero">
 <p class="eyebrow">December 2025 · Collaborative undergraduate report</p>
-<p class="status">Collaborative undergraduate report</p>
 <h1>BP-Adam: biologically motivated learning</h1>
-<p class="lead">How does combining error-modulated local learning with adaptive moments affect generalization across architectures and gradient mechanisms?</p>
+<p class="lead">I studied how the choice of optimizer affects learning with fixed random feedback in multilayer perceptrons and convolutional networks.</p>
 <div class="actions">
-<a class="btn primary" href="../assets/BP_Adam.pdf">Original report PDF</a>
+<a class="btn primary" href="../assets/BP_Adam.pdf">Read the report (PDF)</a>
 <a class="btn" href="../index.html#contact">Contact Roaa</a>
 </div>
-</header><nav aria-label="On this page" class="case-links"><a href="#research-question">Research question</a><a href="#reported-finding">Reported finding</a><a href="#my-individual-contribution">My individual contribution</a><a href="#original-report-figures">Original report figures</a><a href="#methods-tools">Methods &amp; tools</a><a href="#limitations-proposed-next-step">Limitations &amp; proposed next step</a><a href="#reproduction">Reproducibility</a></nav>
+</header><nav aria-label="On this page" class="case-links"><a href="#research-question">Research question</a><a href="#reported-finding">Results</a><a href="#my-individual-contribution">My contribution</a><a href="#original-report-figures">Figures</a><a href="#methods-tools">Methods &amp; tools</a><a href="#limitations-proposed-next-step">Limitations and next steps</a><a href="#reproduction">Reproducibility</a></nav>
 <section class="section" id="research-question"><h2>Research question</h2><p>How do adaptive moments affect learning when fixed random feedback replaces exact gradients in MLPs and CNNs?</p></section><section class="section" id="reported-finding">
-<h2>Reported finding</h2>
+<h2>Results</h2>
 <div class="metrics">
 <div class="metric">
 <strong>24</strong>
-<span>Reported CIFAR-10 runs</span>
+<span>CIFAR-10 training runs</span>
 </div>
 <div class="metric">
 <strong>Factorial</strong>
 <span>Experimental design</span>
 </div>
 </div>
-<p>A 24-run CIFAR-10 experiment found architecture-dependent optimizer effects. Fixed random feedback supported above-chance generalization; no universal superiority is claimed.</p>
-<p class="callout"><strong>Architecture matters:</strong> The original figures show that exact backpropagation with Adam is strongest in the CNN comparison, while exact backpropagation with SGD leads the MLP comparison. Feedback alignment with adaptive moments remains below the strongest exact-gradient configuration. The 24 runs compare two architectures, two gradient mechanisms, two optimizers and three seeds; no universal optimizer advantage is established.</p><div aria-label="Held-out CIFAR-10 accuracy at validation-selected checkpoints, mean ± sample SD over three seeds. Report Table II ." class="table-wrap" role="region" tabindex="0"><table><caption>Held-out CIFAR-10 accuracy at validation-selected checkpoints, mean ± sample SD over three seeds. <a href="../assets/BP_Adam.pdf#page=3">Report Table II</a>.</caption><thead><tr><th scope="col">Method</th><th scope="col">MLP</th><th scope="col">CNN</th></tr></thead><tbody>
+<p>With fixed feedback, Adam reached 42.50% mean test accuracy on the MLP and 49.65% on the CNN. Switching from SGD to Adam lowered accuracy for the MLP and raised it for the CNN.</p>
+<p class="callout">Exact backpropagation produced the highest test accuracy for both architectures. SGD led on the MLP at 49.45%, while Adam led on the CNN at 72.37%.</p><div aria-label="Held-out CIFAR-10 accuracy at validation-selected checkpoints, mean ± sample SD over three seeds. Report Table II ." class="table-wrap" role="region" tabindex="0"><table><caption>Held-out CIFAR-10 accuracy at validation-selected checkpoints, mean ± sample SD over three seeds. <a href="../assets/BP_Adam.pdf#page=3">Report Table II</a>.</caption><thead><tr><th scope="col">Method</th><th scope="col">MLP</th><th scope="col">CNN</th></tr></thead><tbody>
 <tr><th scope="row">Exact BP + SGD</th><td>49.45 ± 0.48%</td><td>62.18 ± 0.63%</td></tr>
 <tr><th scope="row">Exact BP + Adam</th><td>43.26 ± 1.50%</td><td>72.37 ± 0.39%</td></tr>
 <tr><th scope="row">Fixed feedback + SGD</th><td>45.77 ± 0.61%</td><td>46.31 ± 0.86%</td></tr>
 <tr><th scope="row">Fixed feedback + Adam</th><td>42.50 ± 0.83%</td><td>49.65 ± 3.01%</td></tr>
 </tbody></table></div></section>
 <section class="section" id="my-individual-contribution">
-<h2>My individual contribution</h2>
-<p class="contribution">Formulated an error-modulated local learning rule, integrated adaptive moment estimation, designed layer-wise training and conducted experiments and analysis.</p>
-<p class="scope">The study and results are collaborative. This section identifies my reported contribution without claiming sole authorship.</p>
-<p><a href="../assets/BP_Adam.pdf#page=4">Author contribution statement</a> (PDF p. 4).</p></section>
-<section class="section" id="original-report-figures"><h2>Original report figures</h2><p>Selected original figures, cropped only to remove surrounding prose or whitespace. The source PDF provides full context.</p><div class="evidence-gallery curated-gallery"><figure class="figure curated-figure wide-figure"><a href="../assets/research-figures/bp-adam-p3-image-8.png"><img alt="Validation accuracy over 20 epochs: MLP versus CNN under four learning configurations." decoding="async" height="432" loading="lazy" src="../assets/research-figures/bp-adam-p3-image-8.png" width="1101"/></a><figcaption>Validation accuracy over 20 epochs: MLP versus CNN under four learning configurations. <a href="../assets/BP_Adam.pdf#page=3">Original PDF, p. 3</a> · <a href="../assets/research-figures/bp-adam-p3-image-8.png">Full size</a></figcaption></figure><figure class="figure curated-figure wide-figure"><a href="../assets/research-figures/bp-adam-p3-image-9.png"><img alt="Held-out test accuracy by architecture and learning configuration; error bars shown in original figure." decoding="async" height="286" loading="lazy" src="../assets/research-figures/bp-adam-p3-image-9.png" width="725"/></a><figcaption>Held-out test accuracy by architecture and learning configuration; error bars shown in original figure. <a href="../assets/BP_Adam.pdf#page=3">Original PDF, p. 3</a> · <a href="../assets/research-figures/bp-adam-p3-image-9.png">Full size</a></figcaption></figure><figure class="figure curated-figure wide-figure"><a href="../assets/research-figures/bp-adam-p3-image-10.png"><img alt="Train–test accuracy gaps by architecture and learning configuration." decoding="async" height="286" loading="lazy" src="../assets/research-figures/bp-adam-p3-image-10.png" width="725"/></a><figcaption>Train–test accuracy gaps by architecture and learning configuration. <a href="../assets/BP_Adam.pdf#page=3">Original PDF, p. 3</a> · <a href="../assets/research-figures/bp-adam-p3-image-10.png">Full size</a></figcaption></figure></div></section>
+<h2>My contribution</h2>
+<p class="contribution">I formulated an error-modulated local learning rule, integrated Adam’s moment estimates and implemented layer-wise training. I ran the 24 CIFAR-10 experiments and analyzed the interaction between architecture and optimizer.</p>
+</section>
+<section class="section" id="original-report-figures"><h2>Figures</h2><div class="evidence-gallery curated-gallery"><figure class="figure curated-figure wide-figure"><a href="../assets/research-figures/bp-adam-p3-image-8.png"><img alt="Validation accuracy over 20 epochs: MLP versus CNN under four learning configurations." decoding="async" height="432" loading="lazy" src="../assets/research-figures/bp-adam-p3-image-8.png" width="1101"/></a><figcaption>Validation accuracy over 20 epochs: MLP versus CNN under four learning configurations. <a href="../assets/BP_Adam.pdf#page=3">Report, p. 3</a> · <a href="../assets/research-figures/bp-adam-p3-image-8.png">Full size</a></figcaption></figure><figure class="figure curated-figure wide-figure"><a href="../assets/research-figures/bp-adam-p3-image-9.png"><img alt="Held-out test accuracy by architecture and learning configuration; with error bars." decoding="async" height="286" loading="lazy" src="../assets/research-figures/bp-adam-p3-image-9.png" width="725"/></a><figcaption>Held-out test accuracy by architecture and learning configuration. <a href="../assets/BP_Adam.pdf#page=3">Report, p. 3</a> · <a href="../assets/research-figures/bp-adam-p3-image-9.png">Full size</a></figcaption></figure><figure class="figure curated-figure wide-figure"><a href="../assets/research-figures/bp-adam-p3-image-10.png"><img alt="Train–test accuracy gaps by architecture and learning configuration." decoding="async" height="286" loading="lazy" src="../assets/research-figures/bp-adam-p3-image-10.png" width="725"/></a><figcaption>Train–test accuracy gaps by architecture and learning configuration. <a href="../assets/BP_Adam.pdf#page=3">Report, p. 3</a> · <a href="../assets/research-figures/bp-adam-p3-image-10.png">Full size</a></figcaption></figure></div></section>
 <section class="section" id="methods-tools">
 <h2>Methods &amp; tools</h2>
-<p>Factorial comparison of optimizer, gradient mechanism, architecture and seed; Adam moment estimates with local pseudo-gradients and fixed random feedback alignment.</p>
+<p>We varied architecture, gradient mechanism and optimizer across eight conditions, with three seeds per condition.</p>
 <div class="tags">
 <span>CIFAR-10</span>
 <span>Adaptive moments</span>
 <span>Feedback alignment</span>
 <span>Local learning</span>
 </div>
-<p>For each hidden layer, the output error is projected through fixed random feedback and multiplied elementwise by the activation derivative. The batch mean of the activation–error outer product replaces the weight gradient in Adam’s moment updates. The experiment crosses feedback, optimizer and architecture.</p></section>
+<p>For each hidden layer, I projected the output error through a fixed random matrix and multiplied it elementwise by the activation derivative. I used the batch mean of the activation–error outer product in place of the weight gradient in Adam’s moment updates.</p></section>
 <section class="section" id="limitations-proposed-next-step">
-<h2>Limitations &amp; proposed next step</h2>
-<p>Architecture-dependent findings and a limited experimental design do not establish superiority over backpropagation. No unreported accuracy, speed or biological plausibility claim is made.</p>
-<p>
-<strong>Proposed follow-up:</strong> Evaluate additional architectures and seeds, report uncertainty and isolate the role of local feedback and adaptive moments.</p>
+<h2>Limitations and next steps</h2>
+<p>The optimizer ranking depends on architecture. Three seeds per condition give a limited estimate of run-to-run variability.</p>
+<p>A larger factorial study could isolate feedback effects across deeper networks and additional seeds.</p>
 </section>
-<section class="section" id="reproduction"><h2>Reproducibility</h2><p>Cross exact backpropagation and fixed feedback with SGD and Adam on the stated MLP and CNN. Use the 20-epoch budget, seeds 11, 22 and 33, validation-selected checkpoints and the official CIFAR-10 test set. Keep the separate 50-epoch training trajectory distinct.</p><p><a href="../assets/BP_Adam.pdf#page=2">Experimental protocol</a> (PDF pp. 2–4). The project page includes the report and figure sources.</p></section><section class="section" id="explore-more-work">
+<section class="section" id="reproduction"><h2>Reproducibility</h2><p>Train both architectures with SGD and Adam under exact backpropagation and fixed feedback. Use 20 epochs, seeds 11, 22 and 33, validation-selected checkpoints and the official CIFAR-10 test set. Analyze the 50-epoch training trajectory separately.</p><p><a href="../assets/BP_Adam.pdf#page=2">Experimental protocol</a></p></section><section class="section" id="explore-more-work">
 <h2>Explore more work</h2>
 <div class="actions">
 <a class="btn" href="../index.html#research">All research reports</a>
 <a class="btn" href="../index.html#selected">Selected work</a>
 </div>
 </section>
-<details class="source-notes"><summary>Evidence and source notes</summary><ul><li id="evidence-bp.results"><p>Eight conditions × three seeds over 20 epochs. MLP test means: exact SGD 49.45, exact Adam 43.26, FA SGD 45.77, FA Adam 42.50. CNN equivalents 62.18, 72.37, 46.31, 49.65 percent. Separate 50-epoch 98.19% is training accuracy.</p><p class="scope"><a href="../assets/BP_Adam.pdf#page=2">Tables I–IV and Figs. 1–3 (PDF 2, 3, 4)</a></p></li><li id="evidence-bp.method-owner"><p>Fixed random feedback substitutes a local error-modulated pseudo-gradient into Adam. Roaa formulated the rule, integrated adaptive moments, designed layer-wise training and ran CIFAR-10 experiments and analyses.</p><p class="scope"><a href="../assets/BP_Adam.pdf#page=1">Equations 1–7, Author Contributions (PDF 1, 2, 4)</a></p></li></ul></details></main>
+<details class="source-notes"><summary>References</summary><ul><li id="evidence-bp.results"><a href="../assets/BP_Adam.pdf#page=2">Training curves and test accuracy</a></li><li id="evidence-bp.method-owner"><a href="../assets/BP_Adam.pdf#page=1">Learning rule and derivation</a></li></ul></details></main>
 <footer class="footer">
 <div class="wrap footer-inner">
-<span>© Roaa Raafat · AI engineering &amp; applied research</span>
+<span>© Roaa Raafat Nasr · AI engineering &amp; applied research</span>
 <a href="#main">Back to top ↑</a>
 </div>
 </footer>

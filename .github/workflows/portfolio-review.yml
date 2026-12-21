@@ -34,11 +34,11 @@ jobs:
         run: |
           sudo apt-get update -qq
           sudo apt-get install -y --no-install-recommends texlive-latex-base texlive-latex-recommended lmodern
-      - name: Rebuild and compare both CVs
+      - name: Rebuild and compare both CVs and the research statement
         run: |
           mkdir "$RUNNER_TEMP/cvs"
           cd cv-source
-          for src in Roaa_Raafat_*_CV.tex; do
+          for src in Roaa_Raafat_*.tex; do
             for pass in 1 2; do
               pdflatex -no-shell-escape -halt-on-error -interaction=nonstopmode -output-directory="$RUNNER_TEMP/cvs" "$src"
             done
@@ -57,7 +57,7 @@ jobs:
           destination: ./_site
       - name: Check the publication file set
         run: |
-          for path in index.html engineering.html research.html case-studies/sumoflow.html assets/roaa-portfolio-social.jpg assets/Roaa_Raafat_Academic_CV.pdf assets/Roaa_Raafat_Industry_CV.pdf; do
+          for path in index.html engineering.html research.html case-studies/*.html assets/roaa-portfolio-social.jpg assets/Roaa_Raafat_*.pdf; do
             test -s "_site/$path" || exit 1
           done
           for path in cv-source review tools requirements.txt README.md DEPLOYMENT.md; do
