@@ -1,0 +1,10 @@
+system,top_k,category,n,evidence_retrieval_evaluable_n,answer_evaluable_n,all_required_evidence_retrieved_at_k
+bm25,1,all,65,55,0,0.818182
+bm25,3,all,65,55,0,1.0
+bm25,5,all,65,55,0,1.0
+hybrid_lsa,1,all,65,55,0,0.818182
+hybrid_lsa,3,all,65,55,0,0.963636
+hybrid_lsa,5,all,65,55,0,0.963636
+lsa,1,all,65,55,0,0.818182
+lsa,3,all,65,55,0,0.963636
+lsa,5,all,65,55,0,0.963636

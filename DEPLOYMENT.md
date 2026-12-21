@@ -1,9 +1,7 @@
-# Publication layout
+# GitHub Pages
 
-The canonical homepage is `/index.html`. The two project indexes, case-study HTML, `styles.css`, `favicon.svg`, `robots.txt`, `sitemap.xml` and referenced assets are served directly from the repository root. The `site/` HTML files forward visitors from the historical package layout.
+The root of main is the publication source. GitHub Pages builds it with Jekyll. The [exclusion list](_config.yml) keeps the editable LaTeX, review assets, scripts and development documentation out of the generated site. Repository files remain accessible on GitHub.
 
-The first review shipped at `57a108c`. The [evidence coverage update](review/evidence-coverage.md) builds on that release in `codex/portfolio-evidence-coverage`.
+The [pull request workflow](.github/workflows/portfolio-review.yml) uses read-only permissions. It builds a preview and checks both the required pages and the exclusions. Only an approved merge to main updates the site.
 
-For local preview, source regeneration and checks, see [the repository guide](README.md).
-
-GitHub Pages is configured for a branch-based Jekyll build from the root of `main`. [The exclusion list](_config.yml) keeps review screenshots, validation logs, scripts and development documentation in GitHub. The evidence disclosures in the public HTML and the linked original research assets are independent of these directories. The PR workflow has read-only repository permissions and contains no publication job.
+Before a release, record the production SHA. After deployment, compare the live PDF hashes with [the source inventory](review/evidence-manifest.json), check both audience indexes, follow the legacy URLs and test video playback. For a rollback, revert the release merge on a new branch and review that pull request before merging. Preserve the earlier commits and document versions.

@@ -5,11 +5,11 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>BP-Adam: biologically motivated learning | Roaa Raafat Nasr</title>
-<meta content="I studied how the choice of optimizer affects learning with fixed random feedback in multilayer perceptrons and convolutional networks." name="description"/>
+<meta content="I tested whether Adam improves learning with fixed random feedback. Across 24 CIFAR-10 runs, the effect of optimizer choice depended on the network architecture." name="description"/>
 <link href="https://roaa-838.github.io/case-studies/bp-adam.html" rel="canonical"/>
 <meta content="article" property="og:type"/>
 <meta content="BP-Adam: biologically motivated learning | Roaa Raafat Nasr" property="og:title"/>
-<meta content="I studied how the choice of optimizer affects learning with fixed random feedback in multilayer perceptrons and convolutional networks." property="og:description"/>
+<meta content="I tested whether Adam improves learning with fixed random feedback. Across 24 CIFAR-10 runs, the effect of optimizer choice depended on the network architecture." property="og:description"/>
 <meta content="https://roaa-838.github.io/case-studies/bp-adam.html" property="og:url"/>
 <meta content="https://roaa-838.github.io/assets/research-figures/bp-adam-p3-image-8.png" property="og:image"/>
 <meta content="summary" name="twitter:card"/>
@@ -29,13 +29,16 @@
 <header class="case-hero">
 <p class="eyebrow">December 2025 · Collaborative undergraduate report</p>
 <h1>BP-Adam: biologically motivated learning</h1>
-<p class="lead">I studied how the choice of optimizer affects learning with fixed random feedback in multilayer perceptrons and convolutional networks.</p>
+<p class="lead">I tested whether Adam improves learning with fixed random feedback. Across 24 CIFAR-10 runs, the effect of optimizer choice depended on the network architecture.</p>
 <div class="actions">
 <a class="btn primary" href="../assets/BP_Adam.pdf">Read the report (PDF)</a>
-<a class="btn" href="../index.html#contact">Contact Roaa</a>
+
 </div>
-</header><nav aria-label="On this page" class="case-links"><a href="#research-question">Research question</a><a href="#reported-finding">Results</a><a href="#my-individual-contribution">My contribution</a><a href="#original-report-figures">Figures</a><a href="#methods-tools">Methods &amp; tools</a><a href="#limitations-proposed-next-step">Limitations and next steps</a><a href="#reproduction">Reproducibility</a></nav>
-<section class="section" id="research-question"><h2>Research question</h2><p>How do adaptive moments affect learning when fixed random feedback replaces exact gradients in MLPs and CNNs?</p></section><section class="section" id="reported-finding">
+</header><nav aria-label="On this page" class="case-links"><a href="#research-question">Research question</a><a href="#my-individual-contribution">My contribution</a><a href="#reported-finding">Results</a><a href="#original-report-figures">Figures</a><a href="#methods-tools">Methods &amp; tools</a><a href="#limitations-proposed-next-step">Limitations and next steps</a><a href="#reproduction">Reproducibility</a></nav>
+<section class="section" id="research-question"><h2>Research question</h2><p>How do adaptive moments affect learning when fixed random feedback replaces exact gradients in MLPs and CNNs?</p></section><section class="section" id="my-individual-contribution">
+<h2>My contribution</h2>
+<p class="contribution">I formulated an error-modulated local learning rule, integrated Adam’s moment estimates and implemented layer-wise training. I ran the 24 CIFAR-10 experiments and analyzed the interaction between architecture and optimizer.</p>
+</section><section class="section" id="reported-finding">
 <h2>Results</h2>
 <div class="metrics">
 <div class="metric">
@@ -54,10 +57,7 @@
 <tr><th scope="row">Fixed feedback + SGD</th><td>45.77 ± 0.61%</td><td>46.31 ± 0.86%</td></tr>
 <tr><th scope="row">Fixed feedback + Adam</th><td>42.50 ± 0.83%</td><td>49.65 ± 3.01%</td></tr>
 </tbody></table></div></section>
-<section class="section" id="my-individual-contribution">
-<h2>My contribution</h2>
-<p class="contribution">I formulated an error-modulated local learning rule, integrated Adam’s moment estimates and implemented layer-wise training. I ran the 24 CIFAR-10 experiments and analyzed the interaction between architecture and optimizer.</p>
-</section>
+
 <section class="section" id="original-report-figures"><h2>Figures</h2><div class="evidence-gallery curated-gallery"><figure class="figure curated-figure wide-figure"><a href="../assets/research-figures/bp-adam-p3-image-8.png"><img alt="Validation accuracy over 20 epochs: MLP versus CNN under four learning configurations." decoding="async" height="432" loading="lazy" src="../assets/research-figures/bp-adam-p3-image-8.png" width="1101"/></a><figcaption>Validation accuracy over 20 epochs: MLP versus CNN under four learning configurations. <a href="../assets/BP_Adam.pdf#page=3">Report, p. 3</a> · <a href="../assets/research-figures/bp-adam-p3-image-8.png">Full size</a></figcaption></figure><figure class="figure curated-figure wide-figure"><a href="../assets/research-figures/bp-adam-p3-image-9.png"><img alt="Held-out test accuracy by architecture and learning configuration; with error bars." decoding="async" height="286" loading="lazy" src="../assets/research-figures/bp-adam-p3-image-9.png" width="725"/></a><figcaption>Held-out test accuracy by architecture and learning configuration. <a href="../assets/BP_Adam.pdf#page=3">Report, p. 3</a> · <a href="../assets/research-figures/bp-adam-p3-image-9.png">Full size</a></figcaption></figure><figure class="figure curated-figure wide-figure"><a href="../assets/research-figures/bp-adam-p3-image-10.png"><img alt="Train–test accuracy gaps by architecture and learning configuration." decoding="async" height="286" loading="lazy" src="../assets/research-figures/bp-adam-p3-image-10.png" width="725"/></a><figcaption>Train–test accuracy gaps by architecture and learning configuration. <a href="../assets/BP_Adam.pdf#page=3">Report, p. 3</a> · <a href="../assets/research-figures/bp-adam-p3-image-10.png">Full size</a></figcaption></figure></div></section>
 <section class="section" id="methods-tools">
 <h2>Methods &amp; tools</h2>

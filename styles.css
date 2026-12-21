@@ -177,11 +177,6 @@ summary { color: var(--green); cursor: pointer; padding: .35rem 0; font-weight: 
 .project-plate figcaption { font-size: .8rem; line-height: 1.45; padding-top: .27rem; }
 .work-card .project-plate > a { display: block; height: clamp(165px, 21vw, 230px); background: #f5f6f2; border: 1px solid var(--line); border-radius: 6px; }
 .work-card .project-plate img { height: 100%; max-height: 100%; width: 100%; object-fit: contain; border: 0; }
-.workflow { min-height: clamp(165px, 21vw, 230px); margin: 0; padding: 1rem; list-style: none; display: flex; align-items: center; justify-content: center; border-radius: 6px; background: #e8f0e7; border: 1px solid var(--line); }
-.workflow li { flex: 1; text-align: center; line-height: 1.35; margin: 0; }
-.workflow li + li { border-left: 1px solid #a3b7a5; }
-.workflow strong, .workflow span { display: block; }
-.workflow span { font-size: .8rem; padding: .3rem; }
 .index-shortcuts { padding-bottom: 2rem; font-weight: 650; }
 .skill-evidence { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 1.2rem 2rem; }
 .skill-evidence dt { font-weight: 700; }
@@ -229,3 +224,23 @@ summary { color: var(--green); cursor: pointer; padding: .35rem 0; font-weight: 
 .run-note code, .case-main p code { overflow-wrap: anywhere; white-space: normal; }
 
 .index-main header .case-links { margin-top: 1rem; }
+
+/* Featured evidence and recorded demonstration */
+.demo-plate > a { display: block; position: relative; }
+.play-label { display: inline-flex; align-items: center; gap: .45rem; position: absolute; bottom: .55rem; left: .55rem; padding: .35rem .75rem; border-radius: 5px; color: white; background: var(--green); font-size: .86rem; font-weight: 700; }
+.demo-plate > a:hover .play-label { text-decoration: underline; }
+.metric-sheet { background: var(--soft); border: 1px solid var(--line); border-radius: 6px; padding: clamp(.8rem, 2vw, 1.2rem); }
+.metric-sheet h4 { font-size: 1rem; margin-bottom: .3rem; }
+.metric-sheet p { color: var(--muted); font-size: .86rem; margin-bottom: .7rem; }
+.metric-sheet h4:not(:first-child) { margin-top: .85rem; }
+.score-line { display: flex; gap: .6rem; align-items: baseline; justify-content: space-between; font-size: .93rem; padding: .38rem 0; border-top: 1px solid var(--line); }
+.score-line strong { color: var(--green); white-space: nowrap; font-variant-numeric: tabular-nums; }
+.qa-shot { max-width: 494px; }
+.work-card .qa-shot > a { height: auto; }
+.work-card .qa-shot img { width: 100%; height: auto; }
+.work-card .interval-plot { width: 100%; }
+@media (min-width: 731px) {
+  .work-card .qa-shot { width: min(100%, 23rem); margin-inline: auto; }
+  .work-card .metric-sheet { padding-block: 1.35rem; }
+  .score-line { padding-block: .65rem; }
+}
