@@ -7,7 +7,7 @@ from pathlib import Path
 from threading import Thread
 import json
 
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import TimeoutError as PlaywrightTimeoutError, sync_playwright
 from RangeHTTPServer import RangeRequestHandler
 
 
@@ -132,8 +132,12 @@ def run(args):
                 if page.locator("a.skip:focus").count() != 1:
                     failures.append([width, rel, "keyboard skip link"])
                 else:
+                    target = f"{base}/{rel}#main"
                     page.keyboard.press("Enter")
-                    if not page.url.endswith("#main"):
+                    try:
+                        # Chromium can deliver the fragment navigation after keyup.
+                        page.wait_for_url(target, timeout=3000)
+                    except PlaywrightTimeoutError:
                         failures.append([width, rel, "skip link activation"])
                 notes = page.locator("details.source-notes")
                 if notes.count():
