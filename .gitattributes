@@ -1,0 +1,2 @@
+# Keep the benchmark digest reproducible across Windows and Linux checkouts.
+assets/benchmarks/*.csv text eol=lf

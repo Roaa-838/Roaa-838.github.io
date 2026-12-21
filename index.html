@@ -5,11 +5,11 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Roaa Raafat Nasr | AI Engineer &amp; Applied AI Researcher</title>
-<meta content="Roaa Raafat Nasr builds and evaluates multimodal retrieval, machine learning and AI tools. Explore project results, individual contributions, source code and CVs." name="description"/>
+<meta content="Roaa Raafat Nasr · Multimodal retrieval, generative AI and reproducible evaluation of machine learning systems." name="description"/>
 <link href="https://roaa-838.github.io/" rel="canonical"/>
 <meta content="website" property="og:type"/>
 <meta content="Roaa Raafat Nasr | AI Engineer &amp; Applied AI Researcher" property="og:title"/>
-<meta content="Multimodal retrieval, machine learning and AI evaluation. Project results, contributions and source code." property="og:description"/>
+<meta content="Roaa Raafat Nasr · Multimodal retrieval, generative AI and reproducible evaluation of machine learning systems." property="og:description"/>
 <meta content="https://roaa-838.github.io/" property="og:url"/>
 <meta content="https://roaa-838.github.io/assets/roaa-portfolio-social.jpg" property="og:image"/>
 <meta content="Roaa Raafat, AI engineering and applied research portfolio" property="og:image:alt"/>
@@ -30,7 +30,7 @@
 <section aria-labelledby="intro-title" class="hero-section">
 <div class="wrap home-hero"><div class="hero-identity"><p class="eyebrow">AI engineer · Applied AI researcher</p><h1 id="intro-title">Roaa Raafat Nasr</h1></div>
 <div class="hero-details"><p class="degree">B.Sc. in Data Science and Artificial Intelligence<br/>Zewail City of Science and Technology · 2026</p>
-<p class="description">I build multimodal retrieval systems and evaluate how models behave under distribution shift. My research spans traffic simulation, numerical optimization and statistical inference.</p>
+<p class="description">I build multimodal retrieval and generative AI systems. I use reproducible tests to evaluate page retrieval and how models generalize to new data.</p>
 <div class="actions"><a class="btn primary" href="engineering.html">Engineering projects</a><a class="btn" href="research.html">Research studies</a></div>
 <div class="profile-links"><a download="" href="assets/Roaa_Raafat_Academic_CV.pdf">Academic CV</a><a download="" href="assets/Roaa_Raafat_Industry_CV.pdf">Industry CV</a><a href="https://github.com/Roaa-838">GitHub</a><a href="https://www.linkedin.com/in/Roaa-Raafat">LinkedIn</a><a href="#contact">Contact</a></div></div><img alt="Portrait of Roaa Raafat" class="home-portrait" decoding="async" fetchpriority="high" height="700" sizes="(max-width: 530px) 74px, (max-width: 730px) 94px, 205px" src="assets/profile-web.webp" srcset="assets/profile-small.webp 180w, assets/profile-web.webp 600w" width="600"/></div>
 </section>
@@ -54,41 +54,41 @@
 <a class="text-link" href="case-studies/sumoflow.html#demo">Recorded demo</a>
 </div>
 </div>
-<figure class="figure project-plate demo-plate"><a href="case-studies/sumoflow.html#demo"><img alt="Recorded comparison dashboard showing fixed-time and DQN waiting times by traffic profile" decoding="async" fetchpriority="high" height="525" loading="eager" src="assets/sumoflow-demo-preview.webp" width="1080"/></a><figcaption>Fixed-time and DQN results at 00:30. <a href="case-studies/sumoflow.html#demo">Watch the demo</a> · <a href="assets/SUMOFlowAI_Thesis.pdf#page=62">Thesis results</a></figcaption></figure>
+<figure class="figure project-plate demo-plate"><a aria-label="Play the SUMOFlowAI dashboard demonstration, 61 seconds" href="case-studies/sumoflow.html#demo"><img alt="Recorded comparison dashboard showing fixed-time and DQN waiting times by traffic profile" decoding="async" fetchpriority="high" height="525" loading="eager" src="assets/sumoflow-demo-preview.webp" width="1080"/><span class="play-label"><span aria-hidden="true">▶</span> Watch demo · 1:01</span></a><figcaption>Fixed-time and DQN signals at 00:30 · <a href="assets/SUMOFlowAI_Thesis.pdf#page=62">Thesis results</a></figcaption></figure>
 </article>
-<div class="work-grid">
+<div class="work-grid"><article class="card work-card">
+<p class="meta">AI evaluation · Independent research software</p>
+<h3><a href="case-studies/trustrag.html">TrustRAG-Bench</a></h3><figure class="project-plate"><div class="metric-sheet"><h4>All required pages retrieved</h4><p>Top 5 · 55 answerable synthetic questions</p><div class="score-line"><span>BM25</span><strong>55 / 55</strong></div><div class="score-line"><span>Latent semantic analysis</span><strong>53 / 55</strong></div><div class="score-line"><span>BM25 + LSA</span><strong>53 / 55</strong></div></div><figcaption>Retrieval only · <a href="case-studies/trustrag.html#retrieval-results">Run chart and data</a></figcaption></figure>
+<p>I built a benchmark for 65 synthetic questions across eight fictional PDFs. Ten questions have no answer in the corpus.</p>
+<p>With one page, each method covered 45 of 55 answerable questions. At depth five, BM25 retrieved every required page for ten more questions and the other methods for eight more.</p>
+<div class="tags"><span>Retrieval metrics</span><span>Ablations</span><span>Provenance</span></div>
+<div class="actions"><a class="text-link" href="case-studies/trustrag.html">Case study</a><a class="text-link" href="https://github.com/Roaa-838/TrustRAG-Bench">Code</a></div>
+</article>
 <article class="card work-card">
 <p class="meta">Multimodal AI · Course prototype</p>
-<h3><a href="case-studies/multimodal.html">Visual document retrieval</a></h3><figure class="figure project-plate"><a href="assets/multimodal-rag-architecture.png"><img alt="Multimodal index construction" decoding="async" height="541" loading="lazy" src="assets/multimodal-index-detail.webp" width="820"/></a><figcaption>Index construction detail. <a href="assets/multimodal-rag-architecture.png">Full architecture</a></figcaption></figure>
-<p>Retrieves PDF pages as images and uses Gemini to answer questions with page citations, preserving charts and tables.</p>
-<p><strong>My contribution.</strong> Built the ColQwen2 retrieval pipeline, integrated Gemini citations and added offline model loading to the Streamlit app.</p>
+<h3><a href="case-studies/multimodal.html">Multimodal Document Intelligence</a></h3><figure class="project-plate figure qa-shot"><a href="assets/multimodal-demo.webp"><img alt="The Streamlit app answers a question about three dark matter classes and lists pages 5, 1, 8 and 2 as sources." decoding="async" height="476" loading="lazy" src="assets/multimodal-demo.webp" width="494"/></a><figcaption>Question, cited answer and source pages at 02:35 · <a href="assets/multimodal-demo.webp">Full image</a></figcaption></figure>
+<p>I built a visual search pipeline that keeps PDF tables and charts in context. ColQwen2 embeds page images and exact in-memory MaxSim ranks them.</p>
+<p>Gemini generates a response with page citations. The Streamlit interface lets readers inspect the retrieved evidence.</p>
 <div class="tags"><span>ColQwen2</span><span>MaxSim</span><span>Streamlit</span></div>
 <div class="actions"><a aria-label="Read the visual document retrieval case study" class="text-link" href="case-studies/multimodal.html">Case study</a><a aria-label="Visual document retrieval source code" class="text-link" href="https://github.com/Roaa-838/Multimodal-RAG">Code</a></div>
 </article>
 <article class="card work-card">
 <p class="meta">GeoAI · Independent research</p>
-<h3><a href="case-studies/urban-twin.html">UrbanTwin-AI</a></h3><figure class="figure project-plate"><a href="assets/urban-twin/controlled_simulation_time_loss.png"><img alt="Time loss across three synthetic demand levels for fixed time and three search methods" decoding="async" height="481" loading="lazy" src="assets/urban-time-loss-preview.webp" width="820"/></a><figcaption>Completed-trip time loss in synthetic traffic. <a href="assets/urban-twin/controlled_simulation_time_loss.png">Full-size chart</a></figcaption></figure>
-<p>On 1,207 held-out counts, the selected random forest had 21.7% lower mean absolute error than the historical mean. The site-bootstrap intervals overlap.</p>
-<p><strong>My contribution.</strong> Validated 6,618 measured traffic records and designed a holdout with zero inferred-site overlap.</p>
-<div class="tags"><span>Python</span><span>Grouped validation</span><span>SUMO</span></div>
+<h3><a href="case-studies/urban-twin.html">UrbanTwin-AI</a></h3><figure class="project-plate interval-plot"><svg aria-labelledby="holdout-title" role="img" viewbox="0 0 326 166"><title id="holdout-title">Holdout mean absolute error with 95% site-bootstrap intervals, in vehicles per 20-minute interval.</title><text x="12" y="27">Historical mean · 468.13</text><path d="M147.05,35 H303.97 m0,-4 v8 M147.05,31 v8"></path><circle cx="213.30" cy="35" r="3.5"></circle><text x="12" y="74">Selected random forest · 366.41</text><path d="M129.41,82 H218.03 m0,-4 v8 M129.41,78 v8"></path><circle cx="169.56" cy="82" r="3.5"></circle><text x="12" y="121">Histogram boosting · 348.25</text><path d="M114.97,129 H221.61 m0,-4 v8 M114.97,125 v8"></path><circle cx="161.75" cy="129" r="3.5"></circle><path d="M12,145 H313"></path><text x="12" y="160">0</text><text text-anchor="end" x="313" y="160">700 vehicles / interval</text></svg><figcaption>95% site-bootstrap intervals · <a href="case-studies/urban-twin.html#measured-traffic">Values and selection protocol</a></figcaption></figure>
+<p>I selected the random forest by grouped validation. Its mean absolute error was 21.7% lower than the historical mean on 1,207 holdout counts. The intervals overlap.</p>
+<p>The boosted model had a lower holdout error. I kept the development selection fixed and included boosting as a descriptive comparison.</p>
+<div class="tags"><span>Python</span><span>Grouped validation</span><span>Site bootstrap</span></div>
 <div class="actions"><a aria-label="Read the UrbanTwin-AI case study" class="text-link" href="case-studies/urban-twin.html">Case study</a><a aria-label="UrbanTwin-AI source code" class="text-link" href="https://github.com/Roaa-838/UrbanTwin-AI">Code</a></div>
 </article>
 <article class="card work-card">
 <p class="meta">Computer vision · Team report</p>
-<h3><a href="case-studies/deepfake.html">Deepfake detection under shift</a></h3><figure class="figure project-plate"><a href="assets/research-figures/curated/deepfake-gradcam-qualitative.webp"><img alt="Original input, Grad-CAM and WOA post-processing for two held-out examples" decoding="async" height="644" loading="lazy" src="assets/research-figures/curated/deepfake-gradcam-qualitative.webp" width="777"/></a><figcaption>Grad-CAM on two held-out examples. <a href="assets/Deepfake_Optimization_and_Explainability.pdf#page=5">Report Fig. 2, p. 5</a></figcaption></figure>
-<p>Simulated annealing reached 88.13% clean accuracy versus 86.77% for the default CNN. On BigGAN transfer, the detector reached 47.50% balanced accuracy.</p>
-<p><strong>My contribution.</strong> Implemented hyperparameter search and optimization for Grad-CAM, LIME and SHAP explanations.</p>
+<h3><a href="case-studies/deepfake.html">Deepfake detection under shift</a></h3><figure class="project-plate"><div class="metric-sheet"><h4>Clean holdout · Mean accuracy</h4><div class="score-line"><span>Baseline CNN</span><strong>86.77%</strong></div><div class="score-line"><span>Simulated annealing</span><strong>88.13%</strong></div><h4>Transfer · Balanced accuracy</h4><div class="score-line"><span>BigGAN</span><strong>47.50%</strong></div></div><figcaption>Three seeds on the clean holdout · <a href="case-studies/deepfake.html#reported-finding">Evaluation protocol</a></figcaption></figure>
+<p>I implemented matched-budget searches and optimized Grad-CAM, LIME and SHAP explanations in a two-person study.</p>
+<p>Simulated annealing improved clean accuracy by 1.36 percentage points. On images from a different generator, balanced accuracy fell below 50%.</p>
 <div class="tags"><span>Robustness</span><span>Optimization</span><span>Explainable AI</span></div>
-<div class="actions"><a aria-label="Read the deepfake detection case study" class="text-link" href="case-studies/deepfake.html">Case study</a><a class="text-link" href="assets/Deepfake_Optimization_and_Explainability.pdf#page=5">Team roles</a></div>
+<div class="actions"><a aria-label="Read the deepfake detection case study" class="text-link" href="case-studies/deepfake.html">Case study</a></div>
 </article>
-<article class="card work-card">
-<p class="meta">AI evaluation · Independent research software</p>
-<h3><a href="case-studies/trustrag.html">TrustRAG-Bench</a></h3><figure class="project-plate workflow-plate"><ol class="workflow"><li><strong>Corpus</strong><span>8 fictional PDFs</span></li><li><strong>Retrieval</strong><span>BM25, LSA, hybrid</span></li><li><strong>Evaluation</strong><span>65 synthetic questions</span></li></ol><figcaption>Offline benchmark design. <a href="https://github.com/Roaa-838/TrustRAG-Bench#offline-end-to-end-smoke-test-no-api-key-or-gpu">View the workflow</a></figcaption></figure>
-<p>I built a benchmark that compares BM25, latent semantic analysis and hybrid retrieval on 65 synthetic questions across eight fictional PDFs.</p>
-<p>The test set includes unanswerable questions to evaluate when a system should abstain.</p>
-<div class="tags"><span>Retrieval metrics</span><span>Ablations</span><span>Provenance</span></div>
-<div class="actions"><a class="text-link" href="case-studies/trustrag.html">TrustRAG case study</a></div>
-</article></div>
+</div>
 </div>
 </section>
 <nav aria-label="Complete project indexes" class="wrap index-shortcuts"><div class="index-shortcut" id="research"><a href="research.html">Browse all research reports →</a></div><div class="index-shortcut" id="engineering"><a href="engineering.html">Browse all engineering projects →</a></div></nav>
@@ -97,21 +97,21 @@
 <div class="section-head"><h2>Experience &amp; education</h2></div>
 <div class="background-grid">
 <article>
-<p class="meta">Summer 2025 · Remote</p>
-<h3>Data Science &amp; Machine Learning Intern, GTC</h3>
-<p>Helped a seven-person team evaluate CNN, ResNet-50 and Vision Transformer models for 10-class satellite land-cover classification. Contributed to data quality checks, evaluation, reporting and a Streamlit inference interface.</p>
-<p><a href="case-studies/gtc-internship.html">My role at GTC</a></p></article>
-<article>
 <p class="meta">2022–2026 · Egypt</p>
 <h3>B.Sc. Data Science and Artificial Intelligence</h3>
 <p>Zewail City of Science and Technology. Provost’s Honors Roll, Fall 2022.</p>
 </article>
-</div>
-<div class="toolkit" id="expertise"><h3>Technical competencies</h3><dl class="skill-evidence">
-<div><dt>Machine learning &amp; vision</dt><dd>PyTorch training, distribution-shift tests and explanation evaluation. <a href="case-studies/deepfake.html">Deepfake study</a></dd></div>
-<div><dt>Retrieval &amp; LLM systems</dt><dd>Lexical search, dense text retrieval and visual page ranking. <a href="case-studies/text-rag.html">FAISS backend</a> · <a href="research.html#retrieval">Retrieval research</a></dd></div>
-<div><dt>Scientific computing</dt><dd>Primal–dual optimization, numerical certificates and bootstrap inference. <a href="case-studies/interior-point.html">Solver comparison</a> · <a href="case-studies/glucose-bmi.html">Statistical inference</a></dd></div>
-<div><dt>Engineering &amp; reproducibility</dt><dd>FastAPI evaluation endpoints, experiment tracking and dataset versioning. <a href="case-studies/code-commenter.html">Evaluation API</a> · <a href="case-studies/sumoflow.html#contribution-evidence">Detector commits</a></dd></div><div><dt>Data engineering</dt><dd>PySpark ingestion, Parquet conversion and partition timing. <a href="case-studies/spark-analytics.html">Spark execution log</a></dd></div></dl></div>
+<article><p class="meta">Summer 2025 · One month · Remote</p><h3>Data Science &amp; Machine Learning Intern, GTC</h3><p>I helped a seven-person team check satellite images and compare three model families for ten land-cover classes.</p></article></div>
+<div class="toolkit" id="expertise"><h3>Technical competencies</h3><dl class="skill-evidence"><div><dt>Programming and data</dt><dd>Python, NumPy, pandas and SciPy. <a href="case-studies/glucose-bmi.html">Cohort analysis</a></dd></div>
+<div><dt>Machine learning</dt><dd>Grouped validation, tree ensembles and error analysis. <a href="case-studies/urban-twin.html">Traffic prediction</a></dd></div>
+<div><dt>Generative AI and RAG</dt><dd>Page citations and separate abstention tests. <a href="case-studies/trustrag.html">TrustRAG-Bench</a></dd></div>
+<div><dt>Information retrieval</dt><dd>PyTerrier, BM25, FAISS and visual MaxSim ranking. <a href="case-studies/text-rag.html">Dense retrieval</a></dd></div>
+<div><dt>Computer vision</dt><dd>RetinaNet, YOLOv8 and OpenCV tracking. <a href="case-studies/bowling-vision.html">Video analysis</a></dd></div>
+<div><dt>Application and software engineering</dt><dd>FastAPI, request schemas and batch evaluation. <a href="case-studies/code-commenter.html">Evaluation API</a></dd></div>
+<div><dt>Research engineering and reproducibility</dt><dd>MLflow, DVC and simulation protocols. <a href="case-studies/sumoflow.html">SUMOFlowAI</a></dd></div>
+<div><dt>Data engineering</dt><dd>PySpark, Parquet, caching and partitioning. <a href="case-studies/spark-analytics.html">Spark analytics</a></dd></div>
+<div><dt>Mathematical and statistical foundations</dt><dd>Constrained optimization, inference and bootstrap intervals. <a href="case-studies/interior-point.html">Primal–dual methods</a></dd></div>
+</dl></div>
 <div class="toolkit" id="certifications">
 <h3>Training and certifications</h3>
 <p>IBM Professional Certificates awarded through Coursera</p>

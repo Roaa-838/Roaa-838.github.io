@@ -2,35 +2,37 @@
 \documentclass[11pt,a4paper]{article}
 \usepackage{cv-layout}
 \hypersetup{pdftitle={Roaa Raafat Nasr - Industry CV},pdfauthor={Roaa Raafat Nasr}}
+\newcommand{\achievement}[1]{\par\hangindent=1.1em\hangafter=1\makebox[1.1em][l]{\textbullet}#1\par}
 \begin{document}
 \cvheader{AI / ML Engineer \enspace|\enspace Multimodal retrieval and evaluation}
 
 \cvsection{Profile}
-I build retrieval and evaluation systems in Python. My work spans document search, LLM evaluation APIs, distributed data processing and dataset leakage checks.
+I build multimodal retrieval systems, FastAPI evaluation services and PySpark pipelines. I use automated tests and failure analysis to isolate retrieval and generation errors.
 
 \cvsection{Engineering projects}
 \entry{\href{https://github.com/Roaa-838/Multimodal-RAG}{Multimodal Document Intelligence}}{2026}
-Built a PDF question-answering pipeline that renders pages with PyMuPDF, embeds visual patches with the ColPali-family ColQwen2 model and ranks pages by exact in-memory MaxSim. Each query token contributes its best patch match. Integrated Gemini answers with page citations and a Streamlit interface.
-\par Added offline loading from a saved model snapshot. The evaluation script processes eight questions labeled by category.
+\achievement{Rendered PDFs with PyMuPDF, embedded page images with ColQwen2 and ranked them by exact in-memory MaxSim. Integrated Gemini answers and page citations in Streamlit.}
+\achievement{Added offline loading from a saved model snapshot. The evaluation script processes eight questions labeled by category.}
 \entry{\href{https://github.com/Roaa-838/TrustRAG-Bench}{TrustRAG-Bench: Retrieval and abstention evaluation}}{2026}
-Built fixtures, provenance checks and retrieval metrics for 65 synthetic questions over eight fictional PDFs. Compared BM25, LSA and hybrid retrieval offline. Implemented Recall@k, MRR and nDCG, plus answer and abstention scoring for generator outputs.
+\achievement{Built fixtures and provenance checks for 65 synthetic questions over eight fictional PDFs. Implemented separate metrics for ranking, citation-page agreement, answer accuracy and abstention. Matching page IDs alone cannot establish factual grounding.}
+\achievement{Measured retrieval only in the synthetic comparison. BM25 returned all required pages in its top five for all 55 answerable questions. LSA and hybrid retrieval each covered 53.}
 \entry{\href{https://github.com/ahmed-khaled-4/ai-comment-generator}{AI Code Comment Generator: Agent evaluation API}}{2026}
-In a four-person team, built the FastAPI evaluation endpoint, schemas, heuristic checks, batch metrics and diagnostic plots for a CrewAI generator--validator service using DeepSeek-Coder via Ollama. The evaluator flagged seven empty or failed generations across 100 Python samples.
-\entry{\href{https://github.com/Roaa-838/knowledgelens-rag}{KnowledgeLens: Document ingestion}}{2026}
-Implemented LangChain loaders for PDF, CSV, text, directories and web pages. Added path checks and lazy directory iteration. Separate examples call Gemini and Groq directly.
-
+\achievement{Built the FastAPI evaluation endpoint, schemas and diagnostic plots for a four-person team's CrewAI service using DeepSeek-Coder via Ollama.}
+\achievement{Flagged seven empty or failed generations across 100 Python samples with batch checks.}
+\entry{\href{https://github.com/Roaa-838/BigData-MiniProject2-SparkCaseStudy}{PySpark accident analytics}}{2026}
+\achievement{Implemented ingestion, Parquet conversion and timing instrumentation in a two-person project. Our Spark 3.5.8 timings were 20.45, 11.21 and 8.83 seconds for a grouped count at 2, 4 and 8 partitions in one sequential run.}
 \entry{\href{https://github.com/Roaa-838/RAG-project-CSAI302}{Text RAG with FAISS}}{2025}
-Connected a shared text index to the RAG backend using normalized MiniLM embeddings and Groq-hosted Llama. Implemented persistent updates for user corrections.
+\achievement{Connected a shared text index to the RAG backend using normalized MiniLM embeddings and Groq-hosted Llama. Implemented persistent updates for user corrections.}
+
 
 \cvsection{Professional experience}
 \entry{Data Science and Machine Learning Intern, GTC (remote)}{Summer 2025}
-Worked on a seven-person team classifying satellite imagery into ten land-cover classes. Contributed preprocessing and data-quality checks, compared CNN, ResNet-50 and Vision Transformer approaches, and supported a Streamlit inference interface and technical reporting.
+During a one-month internship, helped a seven-person team check satellite images, compare three classifiers across ten land-cover classes and support Streamlit inference.
 
 \cvsection{Technical skills}
-\itemline{Programming and data}{Python, SQL, C++, Java, JavaScript, MySQL, pandas, NumPy, SciPy, PySpark and Parquet.}
-\itemline{ML and software}{PyTorch, TensorFlow/Keras, scikit-learn, FastAPI, REST APIs, Streamlit, React, Git, Docker, GitHub Actions, pytest, Postman, MLflow and DVC. Familiar with Agile/Scrum.}
-\itemline{Methods}{Prompt engineering, \href{https://github.com/Roaa-838/SearchEngineWeb}{PyTerrier search with TF-IDF and BM25}, visual document retrieval, model evaluation, time-series prediction and explainability with SHAP, LIME and Grad-CAM.}
-\itemline{Foundational}{LangGraph, Kubernetes, cloud infrastructure, Neo4j and GraphRAG.}
+\itemline{Programming and data}{Python, SQL, pandas, NumPy, SciPy, PySpark and Parquet.}
+\itemline{ML and software}{PyTorch, TensorFlow/Keras, scikit-learn, FastAPI, Streamlit, Docker, Git, GitHub Actions, pytest, MLflow and DVC.}
+\itemline{Methods}{\href{https://github.com/Roaa-838/SearchEngineWeb}{PyTerrier search with TF-IDF and BM25}, visual document retrieval, model evaluation, time-series prediction and explainability with SHAP, LIME and Grad-CAM.}
 
 \newpage
 \cvsection{Scientific software and applied research}
@@ -39,10 +41,8 @@ Three-student bachelor's thesis. Trained RetinaNet and a BiLSTM predictor with a
 \par The team shared DQN training and evaluation. Across four simulated traffic profiles, the unweighted mean of the profile-level changes versus fixed-time control was $-$25.2\% for waiting time and $-$17.9\% for CO2 emissions. Midday waiting time increased 17.3\%. \reportlink{SUMOFlowAI_Thesis}{Thesis}
 \entry{\href{https://github.com/Roaa-838/UrbanTwin-AI}{UrbanTwin-AI: Traffic-count estimation and reproducible evaluation}}{2026}
 Validated 6,618 observed traffic intervals, kept synthetic demand separate and configured offline tests and CI. The selected random forest achieved a holdout MAE of 366.41 vehicles per 20-minute interval across 1,207 rows with no inferred-site overlap.
-\entry{\href{https://github.com/Roaa-838/BigData-MiniProject2-SparkCaseStudy}{PySpark accident analytics}}{2026}
-Implemented ingestion, Parquet conversion and performance instrumentation in a two-person project. A team Spark 3.5.8 log records 20.45, 11.21 and 8.83 seconds for a grouped count at 2, 4 and 8 partitions in one sequential run.
 \entry{\href{https://github.com/Roaa-838/cxr-intelligence2}{CXR Intelligence: Chest X-ray research prototype}}{2026}
-Built comparison tables and visualizations for a pipeline with MedGemma, ColPali and BiomedCLIP paths. The ten-sample comparison used mock mode, with six valid report-generation cases.
+Built diagnostic tables and plots. The ten-sample comparison used mock mode, with six valid report-generation cases.
 \entry{\href{https://github.com/Roaa-838/INCF-AStats-cli-prototype}{AStats: Statistical decision support}}{2026}
 Built routing for 11 statistical tests with human overrides, effect sizes and multiplicity correction. Eight of eight synthetic routing scenarios passed.
 \entry{\href{https://github.com/Roaa-838/NIU-movement-segmentation-poc}{Movement Segmentation Loader}}{2026}
@@ -51,6 +51,8 @@ Refactored the results API integration to read tracking metadata separately from
 \itemline{\reportlink{Loan_Default_Prediction_Explainability}{Credit risk}}{Led SHAP, LIME and surrogate interpretation across 12 configurations on 50,000 records. Traced a strong predictor to a post-origination settlement field that leaked the target.}
 
 \itemline{\href{https://github.com/Roaa-838/ComputerVision_BowlingProject}{Bowling video analysis}}{Implemented a YOLOv8n and OpenCV pipeline for tracking pins, recording fall timestamps and detecting round boundaries.}
+
+\itemline{\href{https://github.com/Roaa-838/knowledgelens-rag}{KnowledgeLens}}{Implemented LangChain loaders for PDFs, CSV, text, directories and web pages, with path checks and lazy iteration. Separate examples call Gemini and Groq directly.}
 
 \cvsection{Education}
 \entry{B.Sc. in Data Science and Artificial Intelligence}{2022--June 2026}

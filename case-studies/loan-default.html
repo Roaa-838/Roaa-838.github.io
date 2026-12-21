@@ -5,11 +5,11 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Loan default prediction &amp; interpretable ML | Roaa Raafat Nasr</title>
-<meta content="I used model explanations to trace a strong default predictor to information recorded after loan origination." name="description"/>
+<meta content="I traced a strong loan-default predictor to a settlement flag recorded after origination. It leaked the target into the training data." name="description"/>
 <link href="https://roaa-838.github.io/case-studies/loan-default.html" rel="canonical"/>
 <meta content="article" property="og:type"/>
 <meta content="Loan default prediction &amp; interpretable ML | Roaa Raafat Nasr" property="og:title"/>
-<meta content="I used model explanations to trace a strong default predictor to information recorded after loan origination." property="og:description"/>
+<meta content="I traced a strong loan-default predictor to a settlement flag recorded after origination. It leaked the target into the training data." property="og:description"/>
 <meta content="https://roaa-838.github.io/case-studies/loan-default.html" property="og:url"/>
 <meta content="https://roaa-838.github.io/assets/research-figures/loan-default-p4-image-8.png" property="og:image"/>
 <meta content="summary" name="twitter:card"/>
@@ -29,13 +29,16 @@
 <header class="case-hero">
 <p class="eyebrow">May 2025 · Collaborative undergraduate report</p>
 <h1>Loan default prediction &amp; interpretable ML</h1>
-<p class="lead">I used model explanations to trace a strong default predictor to information recorded after loan origination.</p>
+<p class="lead">I traced a strong loan-default predictor to a settlement flag recorded after origination. It leaked the target into the training data.</p>
 <div class="actions">
 <a class="btn primary" href="../assets/Loan_Default_Prediction_Explainability.pdf">Read the report (PDF)</a>
-<a class="btn" href="../index.html#contact">Contact Roaa</a>
+
 </div>
-</header><nav aria-label="On this page" class="case-links"><a href="#research-question">Research question</a><a href="#reported-finding">Results</a><a href="#my-individual-contribution">My contribution</a><a href="#original-report-figures">Figures</a><a href="#methods-tools">Methods &amp; tools</a><a href="#limitations-proposed-next-step">Limitations and next steps</a><a href="#reproduction">Reproducibility</a></nav>
-<section class="section" id="research-question"><h2>Research question</h2><p>Can model explanations expose predictors that become available only after a loan is issued?</p></section><section class="section" id="reported-finding">
+</header><nav aria-label="On this page" class="case-links"><a href="#research-question">Research question</a><a href="#my-individual-contribution">My contribution</a><a href="#reported-finding">Results</a><a href="#original-report-figures">Figures</a><a href="#methods-tools">Methods &amp; tools</a><a href="#limitations-proposed-next-step">Limitations and next steps</a><a href="#reproduction">Reproducibility</a></nav>
+<section class="section" id="research-question"><h2>Research question</h2><p>Can model explanations expose predictors that become available only after a loan is issued?</p></section><section class="section" id="my-individual-contribution">
+<h2>My contribution</h2>
+<p class="contribution">I led the cross-model interpretation. I used SHAP, LIME and permutation importance to rank predictors, the Friedman H-statistic to examine interactions, and surrogate trees, partial dependence and ICE plots to compare feature effects.</p>
+</section><section class="section" id="reported-finding">
 <h2>Results</h2>
 <div class="metrics">
 <div class="metric">
@@ -53,10 +56,7 @@
 </div>
 <p>Across 12 model configurations on 50,000 LendingClub records, SHAP and surrogate trees identified the debt-settlement flag as a dominant predictor. The flag captures events that occur after the lending decision.</p>
 </section>
-<section class="section" id="my-individual-contribution">
-<h2>My contribution</h2>
-<p class="contribution">I led the cross-model interpretation. I used SHAP, LIME and permutation importance to rank predictors, the Friedman H-statistic to examine interactions, and surrogate trees, partial dependence and ICE plots to compare feature effects.</p>
-</section>
+
 <section class="section" id="original-report-figures"><h2>Figures</h2><div class="evidence-gallery curated-gallery"><figure class="figure curated-figure"><a href="../assets/research-figures/loan-default-p4-image-8.png"><img alt="SHAP summary: the post-origination debt-settlement flag dominates the model explanation." decoding="async" height="713" loading="lazy" src="../assets/research-figures/loan-default-p4-image-8.png" width="757"/></a><figcaption>The debt-settlement flag dominates the SHAP summary. <a href="../assets/Loan_Default_Prediction_Explainability.pdf#page=4">Report, p. 4</a> · <a href="../assets/research-figures/loan-default-p4-image-8.png">Full size</a></figcaption></figure><figure class="figure curated-figure"><a href="../assets/research-figures/loan-default-p4-image-11.png"><img alt="Gaussian naive Bayes surrogate tree: debt-settlement flag is the first split." decoding="async" height="393" loading="lazy" src="../assets/research-figures/loan-default-p4-image-11.png" width="739"/></a><figcaption>The Gaussian naive Bayes surrogate tree splits first on the debt-settlement flag. <a href="../assets/Loan_Default_Prediction_Explainability.pdf#page=4">Report, p. 4</a> · <a href="../assets/research-figures/loan-default-p4-image-11.png">Full size</a></figcaption></figure><figure class="figure curated-figure"><a href="../assets/research-figures/loan-default-p4-image-9.png"><img alt="Second SHAP summary: dominance of the debt-settlement flag is again visible." decoding="async" height="713" loading="lazy" src="../assets/research-figures/loan-default-p4-image-9.png" width="757"/></a><figcaption>The second SHAP analysis also ranks the settlement flag first. <a href="../assets/Loan_Default_Prediction_Explainability.pdf#page=4">Report, p. 4</a> · <a href="../assets/research-figures/loan-default-p4-image-9.png">Full size</a></figcaption></figure></div></section>
 <section class="section" id="methods-tools">
 <h2>Methods &amp; tools</h2>

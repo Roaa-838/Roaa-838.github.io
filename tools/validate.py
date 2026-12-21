@@ -6,6 +6,7 @@ from pathlib import Path
 from urllib.parse import urlsplit, unquote
 from xml.etree import ElementTree
 import argparse
+import csv
 import json
 import re
 
@@ -27,15 +28,46 @@ EDITORIAL_COPY = re.compile(
 
 def check_archive(documents, manifest, failures):
     studies = {path.relative_to(ROOT).as_posix() for path in documents if path.parent == ROOT / "case-studies"}
+    # The month-long internship retains its historical page outside the project lists.
+    internship = "case-studies/gtc-internship.html"
     listed = set()
     for name in ("engineering.html", "research.html"):
         links = documents[ROOT / name].select('main a[href^="case-studies/"]')
         listed.update(urlsplit(link["href"]).path for link in links)
+    if internship in listed:
+        failures.append("Internship belongs in Experience, outside the project catalogs")
+    if not (ROOT / internship).is_file():
+        failures.append("Missing historical internship URL")
+    project_pages = studies - {internship}
+    if len(project_pages) != 19:
+        failures.append("Expected 19 project pages")
+    home = documents[ROOT / "index.html"]
+    featured = [Path(a["href"]).stem for a in home.select("#selected h3 a")]
+    if featured != ["sumoflow", "trustrag", "multimodal", "urban-twin", "deepfake"]:
+        failures.append("Unexpected featured project order")
+    for name, digest in manifest["artifact_hashes"].items():
+        source = ROOT / name
+        if not source.is_file() or sha256(source.read_bytes()).hexdigest() != digest:
+            failures.append(f"Changed benchmark artifact: {name}")
+    with (ROOT / "assets/benchmarks/synthetic-retrieval.csv").open(encoding="utf8") as data:
+        rows = list(csv.DictReader(data))
+    # Reconstruct complete-evidence counts from the answerable subset only.
+    counts = {(row["system"], int(row["top_k"])):
+              round(float(row["all_required_evidence_retrieved_at_k"]) * 55) for row in rows}
+    expected = {(system, k): 45 if k == 1 else 55 if system == "bm25" else 53
+                for system in ("bm25", "lsa", "hybrid_lsa") for k in (1, 3, 5)}
+    if counts != expected or len(rows) != 9 or any(
+            (row["n"], row["evidence_retrieval_evaluable_n"], row["answer_evaluable_n"])
+            != ("65", "55", "0") for row in rows):
+        failures.append("Unexpected synthetic retrieval counts or scope")
+    values = [node.get_text(strip=True) for node in home.select(".work-card:first-child .score-line strong")]
+    if values != ["55 / 55", "53 / 55", "53 / 55"]:
+        failures.append("Synthetic retrieval card differs from benchmark")
     sitemap = ElementTree.parse(ROOT / "sitemap.xml")
     published = {urlsplit(loc.text).path.lstrip("/") for loc in sitemap.iterfind(".//{*}loc")}
     for name, covered in (("indexes", listed), ("sitemap", published),
                           ("evidence manifest", set(manifest["public_pages"].values()))):
-        if missing := studies - covered:
+        if missing := (project_pages if name == "indexes" else studies) - covered:
             failures.append(f"Case studies missing from {name}: {sorted(missing)}")
 
     figures = ROOT / "assets/research-figures/coverage/manifest.json"

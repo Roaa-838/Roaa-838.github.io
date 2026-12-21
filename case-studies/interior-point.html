@@ -5,11 +5,11 @@
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1" name="viewport"/>
 <title>Primal–dual interior-point optimization | Roaa Raafat Nasr</title>
-<meta content="I implemented three primal–dual solvers and used analytic dual certificates to assess convergence on linear programs." name="description"/>
+<meta content="I implemented three primal–dual solvers. On four bounded linear programs, adaptive methods converged in 5–11 updates versus 48–63 for fixed centering." name="description"/>
 <link href="https://roaa-838.github.io/case-studies/interior-point.html" rel="canonical"/>
 <meta content="article" property="og:type"/>
 <meta content="Primal–dual interior-point optimization | Roaa Raafat Nasr" property="og:title"/>
-<meta content="I implemented three primal–dual solvers and used analytic dual certificates to assess convergence on linear programs." property="og:description"/>
+<meta content="I implemented three primal–dual solvers. On four bounded linear programs, adaptive methods converged in 5–11 updates versus 48–63 for fixed centering." property="og:description"/>
 <meta content="https://roaa-838.github.io/case-studies/interior-point.html" property="og:url"/>
 <meta content="https://roaa-838.github.io/assets/research-figures/curated/interior-point-convergence-trajectories.webp" property="og:image"/>
 <meta content="summary" name="twitter:card"/>
@@ -29,13 +29,16 @@
 <header class="case-hero">
 <p class="eyebrow">December 2025 · Collaborative undergraduate report</p>
 <h1>Primal–dual interior-point optimization</h1>
-<p class="lead">I implemented three primal–dual solvers and used analytic dual certificates to assess convergence on linear programs.</p>
+<p class="lead">I implemented three primal–dual solvers. On four bounded linear programs, adaptive methods converged in 5–11 updates versus 48–63 for fixed centering.</p>
 <div class="actions">
 <a class="btn primary" href="../assets/Primal_Dual_Interior_Point_Algorithms.pdf">Read the report (PDF)</a>
-<a class="btn" href="../index.html#contact">Contact Roaa</a>
+
 </div>
-</header><nav aria-label="On this page" class="case-links"><a href="#research-question">Research question</a><a href="#reported-finding">Results</a><a href="#my-individual-contribution">My contribution</a><a href="#original-report-figures">Figures</a><a href="#methods-tools">Methods &amp; tools</a><a href="#limitations-proposed-next-step">Limitations and next steps</a><a href="#reproduction">Reproducibility</a></nav>
-<section class="section" id="research-question"><h2>Research question</h2><p>How do centering and step selection affect the number of Newton updates required to reach a certified LP optimum?</p></section><section class="section" id="reported-finding">
+</header><nav aria-label="On this page" class="case-links"><a href="#research-question">Research question</a><a href="#my-individual-contribution">My contribution</a><a href="#reported-finding">Results</a><a href="#original-report-figures">Figures</a><a href="#methods-tools">Methods &amp; tools</a><a href="#limitations-proposed-next-step">Limitations and next steps</a><a href="#reproduction">Reproducibility</a></nav>
+<section class="section" id="research-question"><h2>Research question</h2><p>How do centering and step selection affect the number of Newton updates required to reach a certified LP optimum?</p></section><section class="section" id="my-individual-contribution">
+<h2>My contribution</h2>
+<p class="contribution">I designed benchmark problems and analytic dual certificates, implemented fixed and adaptive centering and Mehrotra’s predictor–corrector, and applied a common 10⁻⁸ stopping tolerance. I tested pathological cases and plotted the convergence trajectories.</p>
+</section><section class="section" id="reported-finding">
 <h2>Results</h2>
 <div class="metrics">
 <div class="metric">
@@ -73,10 +76,7 @@
 <figcaption>Each range spans four bounded problems. The table gives paired counts for each problem.</figcaption>
 </figure>
 <p class="callout">Solutions matched the analytic certificates within 1.12 × 10⁻⁶. Both exceptional problems triggered the same divergence guard after 61 fixed-centering updates, six adaptive updates and six predictor–corrector updates. <a href="../assets/Primal_Dual_Interior_Point_Algorithms.pdf#page=3">Convergence analysis</a></p><div aria-label="Newton updates on the four bounded LPs. Report Table I ." class="table-wrap" role="region" tabindex="0"><table><caption>Newton updates on the four bounded LPs. <a href="../assets/Primal_Dual_Interior_Point_Algorithms.pdf#page=2">Report Table I</a>.</caption><thead><tr><th scope="col">Benchmark</th><th scope="col">Fixed</th><th scope="col">Adaptive</th><th scope="col">Mehrotra</th></tr></thead><tbody><tr><th scope="row">Simple</th><td>54</td><td>6</td><td>6</td></tr><tr><th scope="row">Scheduling</th><td>48</td><td>7</td><td>11</td></tr><tr><th scope="row">Three-constraint</th><td>54</td><td>6</td><td>6</td></tr><tr><th scope="row">Degenerate</th><td>63</td><td>6</td><td>5</td></tr></tbody></table></div></section>
-<section class="section" id="my-individual-contribution">
-<h2>My contribution</h2>
-<p class="contribution">I designed benchmark problems and analytic dual certificates, implemented fixed and adaptive centering and Mehrotra’s predictor–corrector, and applied a common 10⁻⁸ stopping tolerance. I tested pathological cases and plotted the convergence trajectories.</p>
-</section>
+
 <section class="section" id="original-report-figures"><h2>Figures</h2><div class="evidence-gallery curated-gallery"><figure class="figure curated-figure wide-figure"><a href="../assets/research-figures/curated/interior-point-convergence-trajectories.webp"><img alt="Fig. 1 — Convergence trajectories, duality gap, complementarity and primal iterates for three bounded LPs." decoding="async" height="1132" loading="lazy" src="../assets/research-figures/curated/interior-point-convergence-trajectories.webp" width="1575"/></a><figcaption>Fig. 1 — Convergence trajectories, duality gap, complementarity and primal iterates for three bounded LPs. <a href="../assets/Primal_Dual_Interior_Point_Algorithms.pdf#page=4">Report, p. 4</a> · <a href="../assets/research-figures/curated/interior-point-convergence-trajectories.webp">Full size</a></figcaption></figure></div></section>
 <section class="section" id="methods-tools">
 <h2>Methods &amp; tools</h2>

@@ -18,19 +18,19 @@ DOCUMENTS = {
 # Page-ordered landmarks double as a regression check for ATS reading order.
 SECTIONS = {
     "Academic": [
-        ("Roaa Raafat Nasr", "Research interests", "Education", "Bachelor’s thesis",
-         "Individual research", "Collaborative undergraduate research"),
-        ("Collaborative undergraduate research (continued)", "Research software",
+        ("Roaa Raafat Nasr", "Research interests", "Education", "Independent research and software",
+         "TrustRAG-Bench", "UrbanTwin-AI", "Bachelor’s thesis", "Collaborative undergraduate reports"),
+        ("Collaborative undergraduate reports (continued)", "Retrieval and scientific software",
          "Experience and tools", "Professional development", "Languages."),
     ],
     "Industry": [
         ("Roaa Raafat Nasr", "Profile", "Engineering projects", "Professional experience",
-         "Technical skills", "Foundational."),
+         "Technical skills", "Methods."),
         ("Scientific software and applied research", "Education", "Professional development", "Languages."),
     ],
     "Statement": [
-        ("Roaa Raafat Nasr", "Research question", "What counts as generalization?",
-         "From search to evidence-grounded answers", "Proposed graduate research"),
+        ("Roaa Raafat Nasr", "Research question", "From search to evidence-grounded answers",
+         "What counts as generalization?", "Proposed graduate research"),
     ],
 }
 COMMON = (
@@ -41,7 +41,7 @@ COMMON = (
 )
 SPECIFIC = {
     "Academic": ("21.7%", "366.41", "468.13", "0.00383", "0.00874", "PyTerrier",
-                 "5–11 updates", "48–63", "24 CIFAR-10", "82.72%", "752 complete", "0.233"),
+                 "5–11 updates", "48–63", "24 CIFAR-10", "post-origination settlement flag", "752 complete", "0.233"),
     "Industry": ("Text RAG with FAISS", "Spark 3.5.8", "20.45, 11.21 and 8.83", "YOLOv8n",
                  "Implemented LangChain loaders", "Separate examples call Gemini and Groq directly",
                  "ten-sample comparison used mock mode", "six valid report-generation cases",
@@ -119,6 +119,7 @@ def inspect_cv(path, edition):
             destinations.append(links)
 
     text = " ".join(pages)
+    require("82.72%" not in text and "Foundational." not in text, "outdated credit score or skills list")
     required_claims = SPECIFIC[edition]
     required_links = REQUIRED_LINKS | PROJECT_LINKS[edition]
     if edition != "Statement":
