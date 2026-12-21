@@ -49,7 +49,7 @@
     },
     {
       "path": "assets/Roaa_Raafat_Academic_CV.pdf",
-      "sha256": "a4882b026e9dbacbc4c9a9b5f488181537354c5ca24c66c1de4ffe63efb217dc",
+      "sha256": "ca2913fb87e376cf242f0b4d059a47ed5e6e85fd4194739d94b530b2bbbbc23f",
       "reconstructed_from": {
         "commit": "0a37a2815a4828d7fbedacda65c68106f033aa06",
         "sha256": "20932b11461cfc4b866510b162c19c66e6e03dba7cc60d76b5b2f589f38667fc"
@@ -99,7 +99,7 @@
     },
     {
       "path": "assets/Roaa_Raafat_Industry_CV.pdf",
-      "sha256": "90357c9815f8fd2f987e307c179e669bc523f9935bfa20b4058a8750ada062f4",
+      "sha256": "990325c557158cd411739f86657d0dba2cb6c0603a2371dc68ddfc8a27f36ae9",
       "reconstructed_from": {
         "commit": "0a37a2815a4828d7fbedacda65c68106f033aa06",
         "sha256": "93dec8e9126dae59ff6abf93de3abc5e026e9d04dab1c5ceddd17b994eaad513"
@@ -168,7 +168,7 @@
           "trustrag.synthetic"
         ]
       ],
-      "sha256": "cb9bca56dd8412bf14d580fcc35694e2fb9d3ddbbea8766f08114f31188f9d30",
+      "sha256": "49b90cdb2fc42ea6789877bd53ae25e38b56376e244bcf715037fcc7f0faa00d",
       "previous_release": {
         "commit": "de0307753086c241c6abb8382bfba35ac3557969",
         "sha256": "5688826e54a3ab7ef52209cee50b60c60122bb7d0d4be4a7a76930ac97cadfd1"
@@ -645,7 +645,7 @@
     {
       "id": "trustrag.scope",
       "project": "trustrag",
-      "claim": "65 synthetic QA items across eight fictional PDFs; offline BM25, LSA and hybrid LSA exercise the pipeline. Recall, MRR, nDCG, answer and abstention metrics are implemented; real-document assessment is a proposed study. The fixture contains 15 text, 15 table, 15 figure, 10 multi-section and 10 unanswerable items.",
+      "claim": "Eight fictional PDFs and 65 synthetic questions (15 text, 15 table, 15 figure, 10 multi-section, 10 unanswerable). BM25, LSA and hybrid retrieval. Separate tools score ranking, citation-page agreement, answer accuracy and abstention. Factual grounding requires checking the content supporting each claim.",
       "scope": "Independent benchmark framework and smoke corpus, not model performance",
       "sources": [
         {
@@ -1204,7 +1204,7 @@
       "id": "trustrag.synthetic",
       "project": "trustrag",
       "claim": "In the saved synthetic run, all required pages were retrieved at depth five for 55/55 BM25, 53/55 LSA and 53/55 hybrid queries. At depth one all three covered 45/55. Ten unanswerable items are excluded.",
-      "scope": "Retrieval only. The CSV contains the all-category rows and retrieval columns from depth_summary.csv, SHA-256 d74d2a9ab1b54aeba53188974484b9671864aba1a3bc1013cc720d3c053acb24. Counts equal round(rate × 55) and match the saved per-question rankings.",
+      "scope": "Retrieval only. This run does not measure generated-answer accuracy, citation-page agreement, factual grounding or abstention performance. The CSV contains the all-category rows and retrieval columns from depth_summary.csv, SHA-256 d74d2a9ab1b54aeba53188974484b9671864aba1a3bc1013cc720d3c053acb24. Counts equal round(rate × 55) and match the saved per-question rankings.",
       "sources": [
         {
           "artifact": "assets/benchmarks/synthetic-retrieval.csv",
@@ -1220,8 +1220,8 @@
     {
       "id": "urban.buffer",
       "project": "urban-twin",
-      "claim": "Nine spatial tiles and 36,193 pixels across three eligible classes. At a 500 m buffer, forest plus indices macro-F1 went from 0.7829 to 0.7955 and balanced accuracy fell by 0.0266. Balanced accuracy declined in all four configurations.",
-      "scope": "Paired tile comparison against WorldCover 2021 pseudo-labels",
+      "claim": "The separate three-class study scored the same 36,193 pixels in nine tiles. The forest with indices had macro-F1 of 0.7829 without the buffer and 0.7955 with it. Balanced accuracy was 0.0266 lower under the buffered protocol. All four configurations had higher macro-F1 and lower balanced accuracy in the buffered comparison.",
+      "scope": "WorldCover pseudo-label agreement on three classes. The training set changed in size and composition under the 500 m protocol, so the comparison cannot isolate the effect of distance alone. The original grouped benchmark uses a different class set and split design.",
       "sources": [
         {
           "artifact": "https://github.com/Roaa-838/UrbanTwin-AI/blob/6486fae59b941a2d71a309b99ee45e64d2ef2ed5/docs/geoai_spatial_validation.md",
@@ -1625,16 +1625,20 @@
           "Rank supporting pages against reference labels"
         ],
         [
-          "Answer and abstention metrics",
-          "Score generated answers and refusals separately from retrieval"
+          "Generated-answer accuracy",
+          "Compare generated answers with reference answers using exact match and token F1"
         ],
         [
-          "Citation agreement",
-          "Compare cited pages with labeled supporting pages"
+          "Abstention performance",
+          "Check whether the system declines to answer when evidence is missing and answers when it is available"
         ],
         [
-          "Human grounding review",
-          "Review form for assessing whether evidence supports each claim"
+          "Citation-page agreement",
+          "Compare cited page IDs with the annotated supporting pages"
+        ],
+        [
+          "Factual grounding",
+          "Use a human review rubric to check each claim against the cited content"
         ]
       ]
     },

@@ -14,8 +14,8 @@ I build multimodal retrieval systems, FastAPI evaluation services and PySpark pi
 \achievement{Rendered PDFs with PyMuPDF, embedded page images with ColQwen2 and ranked them by exact in-memory MaxSim. Integrated Gemini answers and page citations in Streamlit.}
 \achievement{Added offline loading from a saved model snapshot. The evaluation script processes eight questions labeled by category.}
 \entry{\href{https://github.com/Roaa-838/TrustRAG-Bench}{TrustRAG-Bench: Retrieval and abstention evaluation}}{2026}
-\achievement{Built fixtures and provenance checks for 65 synthetic questions over eight fictional PDFs. Implemented ranking metrics and separate scoring for answers and abstention.}
-\achievement{Checked the top five results against the required pages. BM25 covered all 55 answerable questions. LSA and hybrid retrieval each covered 53.}
+\achievement{Built fixtures and provenance checks for 65 synthetic questions over eight fictional PDFs. Implemented separate metrics for ranking, citation-page agreement, answer accuracy and abstention. Matching page IDs alone cannot establish factual grounding.}
+\achievement{Measured retrieval only in the synthetic comparison. BM25 returned all required pages in its top five for all 55 answerable questions. LSA and hybrid retrieval each covered 53.}
 \entry{\href{https://github.com/ahmed-khaled-4/ai-comment-generator}{AI Code Comment Generator: Agent evaluation API}}{2026}
 \achievement{Built the FastAPI evaluation endpoint, schemas and diagnostic plots for a four-person team's CrewAI service using DeepSeek-Coder via Ollama.}
 \achievement{Flagged seven empty or failed generations across 100 Python samples with batch checks.}

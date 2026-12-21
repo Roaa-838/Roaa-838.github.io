@@ -16,8 +16,8 @@ University of Science and Technology, Zewail City, Egypt. CGPA \textbf{3.1/4.0}.
 
 \cvsection{Independent research and software}
 \entry{\href{https://github.com/Roaa-838/TrustRAG-Bench}{TrustRAG-Bench: Evidence retrieval and abstention}}{2026}
-Built a benchmark with 65 synthetic questions across eight fictional PDFs. Implemented Recall@k, MRR, nDCG, citation and abstention scoring, and tests that remove supporting pages.
-\par BM25 retrieved all required pages within the top five for all 55 answerable questions. LSA and the hybrid each covered 53. This comparison measures retrieval only.
+Built a benchmark with 65 synthetic questions across eight fictional PDFs. Implemented Recall@k, MRR, nDCG and evidence-removal tests. I score citation-page agreement, answer accuracy and abstention separately. Assessing factual grounding requires checking each claim against the cited content.
+\par At depth five, BM25 retrieved all required pages for all 55 answerable questions. LSA and the hybrid each covered 53. This comparison measures retrieval only.
 \entry{\href{https://github.com/Roaa-838/UrbanTwin-AI}{UrbanTwin-AI: Traffic prediction across sites}}{2026}
 Selected a random forest by grouped validation. On 1,207 held-out counts, MAE was 366.41 versus 468.13 vehicles per directional 20-minute interval for the historical mean. The point estimate was 21.7\% lower. Site-bootstrap intervals overlap.
 \itemline{\href{https://github.com/Roaa-838/GANS_Assignment1_AE_VAE}{Representation learning}}{Compared convolutional AE and VAE models on Medical MNIST. Per-pixel validation MSE was 0.00383 and 0.00874, respectively.}
